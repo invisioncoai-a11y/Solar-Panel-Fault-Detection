@@ -1,0 +1,30 @@
+id,group,year,orig_n,retained_n,readme_note,split_protocol,aug_timing,split_files,dup_handled,conflict_handled,leakage_risk
+Millendorf2020,A,2020,20000,20000,Table 1 sums to 20006,Not Applicable (no model evaluated),Not Applicable,No,No,No,Low (no ML run)
+Duranay2023,A,2023,20000,20000,"Exact 20,000",80:20 CNN fine-tune + 10-fold CV SVM on extracted features,None,No,No,No,High (CNN trained on 80:20 before 10-fold CV + supervised NCA)
+SuarezGomez2024,A,2024,20000,20000,"Exact 20,000",80/20 per-label train/test (Edge Impulse),None,No,No,No,Moderate (duplicates unaddressed)
+Nichida2024,A,2024,20000,20000,"Verified 20,000 counts in Table 1",Scen 1: Not Reported; Scen 2-4: K-fold CV (K Not Reported),Before CV in Scen 2-4,No,No,No,High in Scen 2-4 (aug before CV); Unclear in Scen 1
+Ayunts2025,A,2025,20000,20000,"Text 20,000; Table 2 sums 20,006","80/10/10 (16,000 / 2,000 / 2,000)",Strictly AFTER split (train-only),No,No,No,Low-Moderate (train-only aug; duplicates unaddressed)
+Qader2025,A,2025,20000,20000,"Exact 20,000",70/15/15 stratified (seed 42; 3 independent runs),Strictly AFTER split (train-only),No,No,No,"Low-Moderate (train-only norm/aug, 3 runs; duplicates unaddressed)"
+Azimidokht2026,A,2026,20000,20000,"Exact 20,000","81/9/10 stratified (16,200/1,800/2,000), 10 runs",Strictly AFTER split (train-only),GitHub code,No,No,"Low-Moderate (10 runs, train-only aug; duplicates unaddressed)"
+Rahman2026,A,2026,20000,20000,"Table 4 sums 20,006","80/20 held-out real test (4,000 test); train pool split 80/20 train/val; 5 seeds",Strictly AFTER split (train-only),No,No,No,"Low-Moderate (strict holdout, 5 seeds; duplicates unaddressed)"
+Herve2026,A,2026,20000,20000,"Table 1 sums 20,006",Not Reported,Not Reported,No,No,No,Unable to Verify (protocol omitted)
+Acikgoz2022,B,2022,20000,10495,495 Hotspot + 10000 No-Anomaly,70/15/15 (test = 74+74 = 148),After split (train-only per Sec. 2),No,No,No,Moderate (tiny 148-img test set; 495 hotspot includes 249+246)
+Bharathi2022,B,2022,20000,60000,"Verified 20,000 raw counts",80/20 + 5-fold CV on balanced 40k/60k,BEFORE split (high leakage),No,No,No,Critical (GAN balancing before split)
+Dhamale2023,B,2023,20000,3640,4-class subset (2310/665/665),"2,310 train / 665 val / 665 test",Unclear/contradictory,No,No,No,Moderate (unclear aug/split)
+Lee2023,B,2023,20000,20000,"20,000 raw -> K-means merged to 8",8:2 train:val,BEFORE split (Phase 1 before Phase 2),No,No,No,High (Phase 1 resampling before 8:2 split; no separate test)
+Pamungkas2023,B,2023,20000,120000,"Raw 20,000; aug 88k/110k/120k","70/20/10, 75/20/5, 80/10/10",BEFORE split (for GT/GAN); Raw also reported,No,No,No,Critical for GT/GAN (aug before split); Moderate for Raw
+Bharathi2023,B,2023,20000,45000,11 fault classes; No-Anomaly excluded,"80/20 + val_split 0.1 (43,956/44/1,000 in Table 4)",BEFORE split,No,No,No,Critical (DCGAN before split)
+Zhang2023,B,2023,1394,1394,"6 ISM-named classes, 24x40 (ambiguous source)",9:1 train:test; 20/class val,None,No,No,No,Moderate (provenance ambiguous; pair sampling)
+Ayunts2024,B,2024,20000,100000,10k normal vs 10k anomaly,80/10/10 (val & test also multiplied 5x to 10k/10k!),Multiplied val & test sets (Table 2),No,No,No,High in A1-A4 (augmented test set); Low in A0
+Eristi2024,B,2024,20000,995,495 Hotspot + 500 No-Anomaly (text says 998),70/15/15 (697/149/149),Strictly train-only,No,No,No,Moderate (small 149-img test set)
+Aksoy2025,B,2025,20000,10000,"20,000 binary; 10,000 11-class fault-only",70/15/15 stratified (14k/3k/3k; 7k/1.5k/1.5k),None (omitted),No,No,No,Low-Moderate (clean protocol; duplicates unaddressed)
+Dekhandji2025,B,2025,20000,20000,No-Anomaly undersampled to 6k + minority oversampled,80/20 train/val + unseen test (counts & order unreported),Unclear (likely before split),No,No,No,High (random oversampling order unclear)
+Kim2025,B,2025,20000,10682,"7,675 Normal + 3,007 Defective","80/20 train/test (8,545 / 2,137)",None reported,No,No,No,"Moderate (unexplained 10,682 subset)"
+Silveira2025,B,2025,20000,33000,20k+40k binary; 10k+23k 11-cl,75/25 with 4-fold or 5-fold CV,BEFORE split (WGAN/DDPM/GT trained on entire 10k/20k dataset),No,No,No,Critical (WGAN/DDPM/GT trained on entire dataset before CV)
+Abdulkhaleq2026,B,2026,20000,40000,"Table 1 sums to 40,000 (exact 2x)","70/20/10 stated vs 40,000 test in Table 1",Unexplained 2x doubling,No,No (dataset doubled),No,"Critical (40,000 exact 2x duplication + contradictions)"
+Agbonifo2026,B,2026,20000,20000,"Verified 20,000 counts in Table 1","80/20 train/val (16k/4k) + 4,000 test reported",Contradictory (Sec 3.2 vs 4.2),No,No,Mentions borderline class overlap,High (val/test contradiction in split)
+Ayunts2026,B,2026,20000,19173,Removed Offline-Module (827); merged multi-variants,"80/10/10 stratified (15,337/1,916/1,920)",Strictly AFTER split (train-only),No,No,Quantified 92% SSIM overlap,Low (strictly post-split; explicitly notes missing site/flight IDs)
+Disken2026,B,2026,20000,20000,"Table 2 sums 20,006; test=994 fault",80/10/10 fixed seed + 10-fold CV,Strictly AFTER split (online train-only),No,No,No,Low-Moderate (train-only aug; duplicates unaddressed)
+Khaleeq2026,B,2026,20000,13965,"Table 1 sums 20,006 + contiguous IDs; ~2,793 test imgs (~13,965 implied)","80/20 stratified (~2,793 test)",Unclear,No,Yes (removed train-test duplicates),No,Moderate (deduped train-test; internal text/table contradictions)
+Wang2026,B,2026,20000,20000,11 fault classes merged into Abnormal,Held-out test split (exact %/seed unreported),Not Reported,No,No,No,Unable to Verify (ISM split ratios omitted)
+Yu2026,B,2026,20000,20000,"Table 1 sums 20,006",8:1:1 train/val/test,BEFORE split (Mixup & 10k/10k selection before 8:1:1),No,No,No,Critical (Mixup before 8:1:1 split)

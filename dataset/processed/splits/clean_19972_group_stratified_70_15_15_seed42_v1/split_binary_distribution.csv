@@ -1,0 +1,3 @@
+binary_label_id,binary_class_name,total,train_count,validation_count,test_count,train_pct,validation_pct,test_pct
+0,Normal,10000,7001,1499,1500,70.01,14.99,15.0
+1,Anomaly,9972,6964,1506,1502,69.8355,15.1023,15.0622

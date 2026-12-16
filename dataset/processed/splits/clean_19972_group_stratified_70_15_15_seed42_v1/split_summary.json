@@ -1,0 +1,78 @@
+{
+  "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+  "total_eligible": 19972,
+  "partition_counts": {
+    "train": 13965,
+    "validation": 3005,
+    "test": 3002
+  },
+  "actual_ratios": {
+    "train": 0.699229,
+    "validation": 0.150461,
+    "test": 0.15031
+  },
+  "max_class_proportion_deviation": 0.002436,
+  "binary_distribution_by_split": {
+    "train": {
+      "Normal": 7001,
+      "Anomaly": 6964
+    },
+    "validation": {
+      "Normal": 1499,
+      "Anomaly": 1506
+    },
+    "test": {
+      "Normal": 1500,
+      "Anomaly": 1502
+    }
+  },
+  "class_distribution_by_split": {
+    "train": {
+      "Cell": 1309,
+      "Cell-Multi": 898,
+      "Cracking": 654,
+      "Hot-Spot": 174,
+      "Hot-Spot-Multi": 172,
+      "Shadowing": 729,
+      "Diode": 1045,
+      "Diode-Multi": 123,
+      "Vegetation": 1144,
+      "Soiling": 143,
+      "Offline-Module": 573,
+      "No-Anomaly": 7001
+    },
+    "validation": {
+      "Cell": 284,
+      "Cell-Multi": 194,
+      "Cracking": 142,
+      "Hot-Spot": 37,
+      "Hot-Spot-Multi": 37,
+      "Shadowing": 158,
+      "Diode": 226,
+      "Diode-Multi": 26,
+      "Vegetation": 247,
+      "Soiling": 31,
+      "Offline-Module": 124,
+      "No-Anomaly": 1499
+    },
+    "test": {
+      "Cell": 283,
+      "Cell-Multi": 194,
+      "Cracking": 141,
+      "Hot-Spot": 37,
+      "Hot-Spot-Multi": 37,
+      "Shadowing": 158,
+      "Diode": 225,
+      "Diode-Multi": 26,
+      "Vegetation": 247,
+      "Soiling": 30,
+      "Offline-Module": 124,
+      "No-Anomaly": 1500
+    }
+  },
+  "leakage_validation_passed": true,
+  "cv_validation_passed": true,
+  "test_set_locked": true,
+  "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+  "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6"
+}

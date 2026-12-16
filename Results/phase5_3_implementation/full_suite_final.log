@@ -1,0 +1,605 @@
+test_all_21_contracts_instantiate_cleanly (test_architecture_contracts.TestPhase3Architecture.test_all_21_contracts_instantiate_cleanly) ... ok
+test_phase_guard_locks_future_phases (test_architecture_contracts.TestPhase3Architecture.test_phase_guard_locks_future_phases) ... ok
+test_required_config_files_exist (test_architecture_contracts.TestPhase3Architecture.test_required_config_files_exist) ... ok
+test_01_test_set_lock_blocks_all_pre_eval_leakage_operations (test_dal_leakage_invariants.TestDALLleakageInvariants.test_01_test_set_lock_blocks_all_pre_eval_leakage_operations) ... ok
+test_02_real_materialized_clean_version_and_splits_invariants_if_present (test_dal_leakage_invariants.TestDALLleakageInvariants.test_02_real_materialized_clean_version_and_splits_invariants_if_present)
+Audit actual dataset/processed/clean_19972 and splits when materialized. ... ok
+test_01_valid_configuration_loading_and_relative_resolution (test_phase4_1_acquisition.TestPhase41DatasetAcquisition.test_01_valid_configuration_loading_and_relative_resolution) ... ok
+test_02_missing_and_invalid_configurations (test_phase4_1_acquisition.TestPhase41DatasetAcquisition.test_02_missing_and_invalid_configurations) ... ok
+test_03_phase_guard_subphase_restrictions (test_phase4_1_acquisition.TestPhase41DatasetAcquisition.test_03_phase_guard_subphase_restrictions) ... ok
+test_04_discovery_and_checksum_negative_cases_using_temp_fixtures (test_phase4_1_acquisition.TestPhase41DatasetAcquisition.test_04_discovery_and_checksum_negative_cases_using_temp_fixtures) ... 2026-12-05 06:30:45 | ERROR | DALCore | Annotation file missing or not a regular file: C:\Users\seyas\AppData\Local\Temp\tmp56s9x6yp\dataset\InfraredSolarModules\extracted\InfraredSolarModules\module_metadata.json.
+2026-12-05 06:30:45 | ERROR | DALCore | Image directory missing or not a directory: C:\Users\seyas\AppData\Local\Temp\tmp56s9x6yp\dataset\InfraredSolarModules\extracted\InfraredSolarModules\images.
+2026-12-05 06:30:45 | ERROR | DALCore | Annotation file missing or not a regular file: C:\Users\seyas\AppData\Local\Temp\tmp56s9x6yp\dataset\InfraredSolarModules\extracted\InfraredSolarModules\module_metadata.json.
+2026-12-05 06:30:45 | ERROR | DALCore | Original dataset archive not found: C:\Users\seyas\AppData\Local\Temp\tmp56s9x6yp\dataset\InfraredSolarModules\2020-02-14_InfraredSolarModules.zip.
+2026-12-05 06:30:45 | ERROR | DALCore | Image directory missing or not a directory: C:\Users\seyas\AppData\Local\Temp\tmp56s9x6yp\dataset\InfraredSolarModules\extracted\InfraredSolarModules\images.
+2026-12-05 06:30:45 | ERROR | DALCore | Annotation file missing or not a regular file: C:\Users\seyas\AppData\Local\Temp\tmp56s9x6yp\dataset\InfraredSolarModules\extracted\InfraredSolarModules\module_metadata.json.
+2026-12-05 06:30:45 | ERROR | DALCore | Cannot compute SHA-256: archive unavailable or unreadable at C:\Users\seyas\AppData\Local\Temp\tmp56s9x6yp\dataset\InfraredSolarModules\2020-02-14_InfraredSolarModules.zip.
+ok
+test_05_real_dataset_dal_orchestration_read_only_and_cli (test_phase4_1_acquisition.TestPhase41DatasetAcquisition.test_05_real_dataset_dal_orchestration_read_only_and_cli) ... [PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+[PHASE GUARD] Execution blocked: Phase 6 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+[ACQUISITION ERROR] Configuration file not found: A:\first semester 2027\pattern recognition\project\Configuration\missing_cfg.yaml
+ok
+test_01_metadata_json_parsing_malformed_duplicate_and_schema (test_phase4_2_dataset_loading.TestPhase42DatasetLoading.test_01_metadata_json_parsing_malformed_duplicate_and_schema) ... ok
+test_02_path_traversal_unannotated_and_missing_image_detection (test_phase4_2_dataset_loading.TestPhase42DatasetLoading.test_02_path_traversal_unannotated_and_missing_image_detection) ... ok
+test_03_native_image_loader_and_invalid_image_properties (test_phase4_2_dataset_loading.TestPhase42DatasetLoading.test_03_native_image_loader_and_invalid_image_properties) ... 2026-12-05 06:30:46 | ERROR | DALCore | Dataset manifest contains 2 invalid sample record(s).
+2026-12-05 06:30:46 | ERROR | DALCore | [0] Unexpected dimensions (32x32) in 0.jpg (expected 24x40).
+2026-12-05 06:30:46 | ERROR | DALCore | [0] Unexpected channels/mode (3, 'RGB') in 0.jpg (expected 1, 'L').
+2026-12-05 06:30:46 | ERROR | DALCore | [1] Unexpected format 'PNG' (expected 'JPEG') in 1.jpg.
+2026-12-05 06:30:46 | ERROR | DALCore | [1] Unexpected channels/mode (1, 'I;16') in 1.jpg (expected 1, 'L').
+2026-12-05 06:30:46 | ERROR | DALCore | [1] Unexpected dtype/depth (uint16, 16-bit) in 1.jpg.
+ok
+test_04_deterministic_encoding_manifest_fingerprint_and_overwrite_guard (test_phase4_2_dataset_loading.TestPhase42DatasetLoading.test_04_deterministic_encoding_manifest_fingerprint_and_overwrite_guard) ... 2026-12-05 06:30:46 | ERROR | DALCore | Refusing silent overwrite of incompatible persisted manifest: manifest_schema_version: existing='1.0.0' != current='2.0.0'
+ok
+test_05_archive_member_comparison_and_semantic_diff_stop (test_phase4_2_dataset_loading.TestPhase42DatasetLoading.test_05_archive_member_comparison_and_semantic_diff_stop) ... 2026-12-05 06:30:46 | ERROR | DALCore | Extracted module_metadata.json is semantically different from original ZIP archive member.
+ok
+test_06_phase_guard_and_cli_execution (test_phase4_2_dataset_loading.TestPhase42DatasetLoading.test_06_phase_guard_and_cli_execution) ... === Phase 4.1 Dataset Acquisition & Integrity Summary ===
+Dataset Name        : InfraredSolarModules
+Dataset Source      : Raptor Maps (local archive and extracted copy)
+Repository URL      : https://github.com/RaptorMaps/InfraredSolarModules
+Availability Status : AVAILABLE_AND_VERIFIED
+Read-Only Policy    : True
+Archive Path        : A:\first semester 2027\pattern recognition\project\dataset\InfraredSolarModules\2020-02-14_InfraredSolarModules.zip
+Archive Size (bytes): 15495990
+Expected SHA-256    : b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e
+Computed SHA-256    : b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e
+Checksum Status     : VERIFIED
+Extracted Path      : A:\first semester 2027\pattern recognition\project\dataset\InfraredSolarModules\extracted\InfraredSolarModules
+Images Directory    : A:\first semester 2027\pattern recognition\project\dataset\InfraredSolarModules\extracted\InfraredSolarModules\images
+Annotation File     : A:\first semester 2027\pattern recognition\project\dataset\InfraredSolarModules\extracted\InfraredSolarModules\module_metadata.json
+Warnings (0)        : None
+Errors (0)          : None
+[Phase 4.2 Progress] Inspected 2/2 images...
+[PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+[DATASET LOADING ERROR] Configuration file not found: C:\Users\seyas\AppData\Local\Temp\tmpetjkw3yh\Configuration\nonexistent.yaml
+ok
+test_01_pixel_statistics_and_numerical_stability (test_phase4_3_inspection.TestPhase43DatasetInspection.test_01_pixel_statistics_and_numerical_stability) ... ok
+test_02_image_quality_indicators_on_synthetic_arrays (test_phase4_3_inspection.TestPhase43DatasetInspection.test_02_image_quality_indicators_on_synthetic_arrays) ... ok
+test_03_class_imbalance_and_spatial_stats (test_phase4_3_inspection.TestPhase43DatasetInspection.test_03_class_imbalance_and_spatial_stats) ... ok
+test_04_manifest_corruption_detection_and_end_to_end_pipeline (test_phase4_3_inspection.TestPhase43DatasetInspection.test_04_manifest_corruption_detection_and_end_to_end_pipeline) ... === Phase 4.2 Dataset Loading & Immutable Manifest Summary ===
+Dataset Name             : InfraredSolarModules (original_20000)
+Execution Status         : COMPLETED_AND_VERIFIED
+Archive Integrity        : VERIFIED
+Annotation Integrity     : BYTE_IDENTICAL
+Annotations (valid/total): 2 / 2
+Disk Images Discovered   : 2
+Images Decoded / Valid   : 2 / 2
+Matched Mapped Records   : 2
+Native Grayscale (L,1ch) : 2
+Resolution Distribution  : {'24x40': 2}
+Binary Distribution      : {'Normal': 1, 'Anomaly': 1}
+Class Distribution       : {'Cell': 1, 'Cell-Multi': 0, 'Cracking': 0, 'Hot-Spot': 0, 'Hot-Spot-Multi': 0, 'Shadowing': 0, 'Diode': 0, 'Diode-Multi': 0, 'Vegetation': 0, 'Soiling': 0, 'Offline-Module': 0, 'No-Anomaly': 1}
+Config Fingerprint       : c72e69afbe50816b103e62175c1465c40f59429badabc2befbd9e4661a1117c3
+Manifest Fingerprint     : a367df101fba103f741f6e8c80ce0238b0e68a747a635dcefeda36cd66860dbc
+Manifest Output Dir      : C:\Users\seyas\AppData\Local\Temp\tmpetjkw3yh\dataset\processed\manifests\original_20000
+Artifacts Written (8)   : ['dataset_manifest.csv', 'dataset_summary.json', 'class_mapping.json', 'class_distribution.csv', 'annotation_validation.csv', 'image_validation.csv', 'integrity_verification.json', 'manifest_fingerprint.sha256']
+Runtime / Peak Memory    : 0.095 s / 1.02 MB
+Warnings (0)            : None
+Errors (0)              : None
+[Phase 4.3 Progress] Inspected 2/4 images...
+[Phase 4.3 Progress] Inspected 4/4 images...
+[PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+2026-12-05 06:31:19 | ERROR | DALCore | Canonical manifest fingerprint mismatch: computed=142371f3e1cea76b1b9b21eb07db6dacd7b3e0aead94b8c611ba17fe36ecb07e, recorded=deadbeef, expected=142371f3e1cea76b1b9b21eb07db6dacd7b3e0aead94b8c611ba17fe36ecb07e.
+ok
+test_05_phase_guard_and_zero_circular_dependency_between_visualization_and_dal (test_phase4_3_inspection.TestPhase43DatasetInspection.test_05_phase_guard_and_zero_circular_dependency_between_visualization_and_dal) ... ok
+test_01_zero_duplicates_distinct_images_and_shape_guard (test_phase4_4_exact_duplicates.TestPhase44ExactDuplicates.test_01_zero_duplicates_distinct_images_and_shape_guard) ... ok
+test_02_multi_member_group_categories_a_b_c_and_policy_preview (test_phase4_4_exact_duplicates.TestPhase44ExactDuplicates.test_02_multi_member_group_categories_a_b_c_and_policy_preview) ... ok
+test_03_pixel_identical_but_binary_different_detection (test_phase4_4_exact_duplicates.TestPhase44ExactDuplicates.test_03_pixel_identical_but_binary_different_detection) ... ok
+test_04_simulated_hash_collision_and_manifest_corruption_stop_safely (test_phase4_4_exact_duplicates.TestPhase44ExactDuplicates.test_04_simulated_hash_collision_and_manifest_corruption_stop_safely) ... 2026-12-05 06:31:34 | ERROR | DALCore | CRITICAL: Candidate group BIN_b772b7fb4fef (binary) failed exact match verification: Byte content mismatch between ISM_1 and ISM_0
+2026-12-05 06:31:34 | ERROR | DALCore | CRITICAL: Candidate group PIX_e8723d29abdf (pixel) failed exact match verification: Pixel array mismatch between ISM_1 and ISM_0
+ok
+test_05_config_audit_only_guard_phase_lock_and_cli (test_phase4_4_exact_duplicates.TestPhase44ExactDuplicates.test_05_config_audit_only_guard_phase_lock_and_cli) ... === Phase 4.3 Dataset Inspection & EDA Summary ===
+Dataset Name               : InfraredSolarModules (original_20000)
+Status                     : COMPLETED_AND_VERIFIED
+Inspected Samples          : 4
+Valid Images / Annotations : 4 / 4
+Structural Errors          : 0
+Quality Warnings / Issues  : 6 qual / 1 stat / 10 total
+Pooled Intensity (DN 0-255): mean=114.444531 std=59.546122 entropy=4.305528 bits
+Multiclass Imbalance Ratio : 2.0:1
+ID Block Leakage Risk      : True
+Output Directory           : C:\Users\seyas\AppData\Local\Temp\tmpqdzsub0k\dataset\processed\inspection\original_20000
+Artifacts / Visualizations : 15 artifacts, 18 plots
+Inspection Fingerprint     : c381077435b3a8633d44259aaab5c21ca549713f0cc7fb407b553aed03620b4d
+Runtime / Peak Memory      : 15.493 s / 19.75 MB (tracemalloc.get_traced_memory()[1])
+Errors (0)                 : None
+[Phase 4.4] Detecting binary and decoded pixel duplicate candidates...
+[Phase 4.4] Verifying 1 binary & 1 pixel candidate groups byte-for-byte...
+[PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+ok
+test_01_config_validation_and_forbidden_flags (test_phase4_5_resolution.TestPhase45ExactDuplicateResolution.test_01_config_validation_and_forbidden_flags) ... ok
+test_02_deterministic_representative_selector_order_independence (test_phase4_5_resolution.TestPhase45ExactDuplicateResolution.test_02_deterministic_representative_selector_order_independence) ... ok
+test_03_end_to_end_resolution_all_categories_determinism_and_immutability (test_phase4_5_resolution.TestPhase45ExactDuplicateResolution.test_03_end_to_end_resolution_all_categories_determinism_and_immutability) ... C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2010: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.space          = oneOf(self._space_widths)("space")
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2012: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.style_literal  = oneOf(
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2020: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  )("sym").leaveWhitespace()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2024: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.start_group    = Optional(r"\math" + oneOf(self._fontnames)("font")) + "{"
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2027: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.delim          = oneOf(self._delims)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:1984: PyparsingDeprecationWarning: 'setName' deprecated - use 'set_name'
+  val.setName(key)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:1987: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  val.setParseAction(getattr(self, key))
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:1748: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  return Empty().setParseAction(raise_error)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2088: PyparsingDeprecationWarning: 'endQuoteChar' argument is deprecated, use 'end_quote_char'
+  p.text = cmd(r"\text", QuotedString('{', '\\', endQuoteChar="}"))
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2097: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  + OneOrMore(oneOf(["_", "^"]) - p.placeable)("subsuper")
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2146: PyparsingDeprecationWarning: 'unquoteResults' argument is deprecated, use 'unquote_results'
+  p.math_string   = QuotedString('$', '\\', unquoteResults=False)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2147: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  p.non_math      = Regex(r"(?:(?:\\[$])|[^$])*").leaveWhitespace()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+ok
+test_04_negative_corrupt_audit_and_incompatible_overwrite_guard (test_phase4_5_resolution.TestPhase45ExactDuplicateResolution.test_04_negative_corrupt_audit_and_incompatible_overwrite_guard) ... C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+2026-12-05 06:31:58 | ERROR | DALCore | Phase 4.4 duplicate verification contains failed checks: ['binary:BIN_0001:injected verification failure']
+2026-12-05 06:31:58 | ERROR | DALCore | Phase 4.4 audit_fingerprint.sha256 ('ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff') does not match exact_duplicate_summary.json audit_fingerprint ('17d605bce576177360a1a5f1f811d1e9c64ab774489f920dfb0654cac553e143').
+2026-12-05 06:31:58 | ERROR | DALCore | Phase 4.4 duplicate verification contains failed checks: ['binary:BIN_0001:injected verification failure']
+ok
+test_05_visualization_decoupling_and_cli_execution (test_phase4_5_resolution.TestPhase45ExactDuplicateResolution.test_05_visualization_decoupling_and_cli_execution) ... === Phase 4.4 Exact Duplicate Detection & Audit Summary ===
+Dataset Version                : original_20000
+Status                         : COMPLETED_AND_VERIFIED
+Verified Sample Count          : 3
+Unique Hashes (File / Pixel)   : 2 / 2
+Binary / Pixel / Unified Groups: 1 / 1 / 1
+Images / Pairs / Excess Copies : 2 / 1 / 1
+Same / Cross-Class / Cross-Bin : 1 / 0 / 0
+Verification Failures          : 0
+Proposed Clean Count (Shared)  : 2 (Binary Alt: 2)
+Output Directory               : C:\Users\seyas\AppData\Local\Temp\tmp2lnpgutn\dataset\processed\duplicate_audit\original_20000\exact
+Artifacts / Visualizations     : 18 artifacts, 8 plots
+Audit Fingerprint              : 2b9a90ca62c07ae1d5e5b61a2552a1ce44a977ab5dc37a99d03f9674f57f05a3
+Runtime / Peak Memory          : 3.313 s / 8.13 MB (tracemalloc.get_traced_memory()[1])
+Warnings (0)                 : None
+Errors (0)                   : None
+[Phase 4.5] Validating Phase 4.2 manifest and Phase 4.4 exact duplicate audit...
+[Phase 4.5] Resolving Category A same-class groups and quarantining conflicts...
+[Phase 4.5] Generating decoupled Phase 4.5 resolution visualizations...
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+[Phase 4.5] Persisting Phase 4.5 manifests and audit reports...
+[PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+ok
+test_01_config_validation_forbidden_flags_and_phase_guard (test_phase4_6_near_duplicates.TestPhase46NearDuplicateDetection.test_01_config_validation_forbidden_flags_and_phase_guard) ... ok
+test_02_pixel_structural_and_perceptual_hash_mathematical_correctness (test_phase4_6_near_duplicates.TestPhase46NearDuplicateDetection.test_02_pixel_structural_and_perceptual_hash_mathematical_correctness) ... ok
+test_03_exhaustive_discovery_chaining_bridges_hflip_and_determinism (test_phase4_6_near_duplicates.TestPhase46NearDuplicateDetection.test_03_exhaustive_discovery_chaining_bridges_hflip_and_determinism) ... C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+ok
+test_04_negative_bad_fingerprints_missing_inputs_and_overwrite_guard (test_phase4_6_near_duplicates.TestPhase46NearDuplicateDetection.test_04_negative_bad_fingerprints_missing_inputs_and_overwrite_guard) ... C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+2026-12-05 06:32:54 | ERROR | DALCore | Phase 4.5 policy_fingerprint.sha256 disagrees with duplicate_resolution_summary.json.
+2026-12-05 06:32:54 | ERROR | DALCore | Missing required Phase 4.5 decision files: ['eligible_samples_manifest.csv']
+ok
+test_05_visualization_decoupling_and_cli_execution (test_phase4_6_near_duplicates.TestPhase46NearDuplicateDetection.test_05_visualization_decoupling_and_cli_execution) ... Phase 4.5 Exact Duplicate Resolution Status : COMPLETED
+Dataset Version                             : original_20000
+Policy Version                              : ism_exact_cleaning_shared_v1
+Original Samples                            : 21
+Exact Duplicate Groups Processed            : 4
+Unaffected Retained                         : 12
+Same-Class Representatives Retained         : 2
+Redundant Exact Copies Excluded             : 3
+Multiclass Conflict Samples Quarantined     : 2
+Binary Conflict Samples Quarantined         : 2
+Total Eligible Samples Retained             : 14
+Total Excluded                              : 7
+Remaining Verified Exact Duplicates         : 0
+Policy Fingerprint (SHA-256)                : 77a2c0223768889d6806a949c0cec12e01f734cc80845231c3d397fa645a34d9
+Output Directory                            : C:\Users\seyas\AppData\Local\Temp\tmpfezz5rbb\dataset\processed\cleaning_decisions\original_20000\exact
+Artifacts Written                           : 14
+Visualizations Generated                    : 8
+Runtime / Peak Traced Memory                : 4.4787s / 6.0670 MB
+[Phase 4.6] Validating Phases 4.1-4.5 manifests, fingerprints, and retention decisions...
+[Phase 4.6] Caching 25 native (40x24) uint8 grayscale images...
+[Phase 4.6] Running exhaustive blocked float64 candidate pair search...
+[Phase 4.6] Precomputing 64-bit hashes and verifying 9 candidates across multi-signal metrics...
+[Phase 4.6] Running isolated transformation-aware audit (flips, rot180, offset, 1px shift)...
+[Phase 4.6] Evaluating RMSE/SSIM/pHash threshold sensitivity and policy comparison...
+[Phase 4.6] Constructing primary & alternative similarity graphs and connected components...
+[Phase 4.6] Generating 18 decoupled Phase 4.6 diagnostic visualizations...
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+[Phase 4.6] Persisting 28 Phase 4.6 audit reports and candidate group manifests...
+[PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+ok
+test_01_forbidden_versioning_flags_rejected (test_phase4_7_versioning.TestPhase47DatasetVersioning.test_01_forbidden_versioning_flags_rejected) ... ok
+test_02_end_to_end_versioning_determinism_and_overwrite_guard (test_phase4_7_versioning.TestPhase47DatasetVersioning.test_02_end_to_end_versioning_determinism_and_overwrite_guard) ... ok
+test_03_cli_materialize_dataset_mode (test_phase4_7_versioning.TestPhase47DatasetVersioning.test_03_cli_materialize_dataset_mode) ... Phase 4.6 Near-Duplicate Audit Status       : COMPLETED
+Dataset Version                             : original_20000
+Grouping Policy Version / Primary Policy    : ism_near_grouping_candidate_v1 / conservative_multisignal_v1
+Original / Eligible Samples                 : 25 / 22
+Search Method (Exhaustive)                  : exhaustive_blocked_float64_gemm (exhaustive=True)
+Possible Pairs (Original / Eligible)        : 300 / 231
+Evaluated Non-Exact Pairs (Orig / Elig)     : 9 / 5
+Verified Tiers (Elig T1 / T2 / T3)          : 3 / 0 / 2
+Cross-Class / Cross-Binary Pairs (Elig)     : 1 / 1
+Transformation Audit Matches (Isolated)     : 1
+Similarity Groups (Total / Singletons / >1) : 19 / 17 / 2
+Largest Group / Mixed-Label Groups          : 3 / 1
+Excluded-Sample Bridges Detected            : 2
+Group Consistency Validation Passed         : True
+Audit / Grouping Fingerprints               : 5de3338152ac26ba... / 7000c0cb31b15a8d...
+Output Directory                            : C:\Users\seyas\AppData\Local\Temp\tmpsmh79qpb\dataset\processed\duplicate_audit\original_20000\near
+Artifacts / Visualizations                  : 28 artifacts, 18 plots
+Execution Device / Runtime / Peak Memory    : cpu / 11.1683s / 13.5286 MB
+Chaining Warnings (1):
+  - Policy 'conservative_multisignal_v1' group NDG_b07f55cec6db exhibits transitive chaining (size=3, edges=2, density=0.667, diameter=2, bridges=2).
+[Phase 4.7] Validating Phase 4.1-4.6 source manifests, audits, and fingerprints...
+[Phase 4.7] Resolving retention/exclusion lineage and integrating similarity groups...
+[Phase 4.7] Persisting clean_19972 artifacts and updating dataset version registry...
+ok
+test_01_forbidden_splitting_flags_rejected (test_phase4_8_splitting.TestPhase48DatasetSplitting.test_01_forbidden_splitting_flags_rejected) ... ok
+test_02_test_set_lock_blocks_fitting_and_hpo (test_phase4_8_splitting.TestPhase48DatasetSplitting.test_02_test_set_lock_blocks_fitting_and_hpo) ... ok
+test_03_visualization_decoupling_from_dal (test_phase4_8_splitting.TestPhase48DatasetSplitting.test_03_visualization_decoupling_from_dal) ... ok
+test_04_end_to_end_splitting_zero_leakage_cv_and_determinism (test_phase4_8_splitting.TestPhase48DatasetSplitting.test_04_end_to_end_splitting_zero_leakage_cv_and_determinism) ... C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+Phase 4.7 Dataset Versioning Status : COMPLETED
+Target / Source Version             : clean_19972 <- original_20000
+Approved Grouping Policy            : conservative_multisignal_v1
+Original / Retained / Excluded      : 39 / 36 / 3
+Similarity Groups (Sing / >1 / Mix) : 35 (34 / 1 / 1)
+Accepted Similarity Edges           : 1
+Validation Passed                   : True
+Version Fingerprint (SHA-256)       : 6927e857d8b1dbbb9e038e9db0b5668f59ff033739163ed5512780871c872e2f
+Output Directory                    : C:\Users\seyas\AppData\Local\Temp\tmpu9o1mmos\dataset\processed\clean_19972
+Artifacts Written                   : 17
+Runtime / Peak Traced Memory        : 0.1492s / 0.3700 MB
+[Phase 4.8] Validating clean_19972 manifest and similarity group invariants...
+[Phase 4.8] Running constrained stratified group allocation (70/15/15, seed=42)...
+[Phase 4.8] Constructing training-only 5-fold StratifiedGroupKFold CV splits...
+[Phase 4.8] Generating 10 decoupled Phase 4.8 split & CV visualizations...
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyparsing\util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+[Phase 4.8] Persisting split manifests, CV folds, and held-out test lock...
+ok
+test_01_phase_guards_and_forbidden_foundation_flags (test_phase4_9_foundation.TestPhase49FoundationIntegration.test_01_phase_guards_and_forbidden_foundation_flags) ... [PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+ok
+test_02_end_to_end_foundation_orchestration_and_reproducibility (test_phase4_9_foundation.TestPhase49FoundationIntegration.test_02_end_to_end_foundation_orchestration_and_reproducibility) ... Phase 4.8 Dataset Splitting Status : COMPLETED
+Split Version / Source Version     : clean_19972_group_stratified_70_15_15_seed42_v1 <- clean_19972
+Algorithm / Seed                   : constrained_greedy_stratified_group_balancer_v1 (seed=42)
+Train / Validation / Test Counts   : 252 / 60 / 48
+Leakage Validation Passed          : True
+CV Validation Passed (5-Fold Train): True
+Held-Out Test Set Locked           : True (48 samples)
+Split Fingerprint (SHA-256)        : 648c07f44921f43f56dcde3ac76ab0c98e6d0eb9c367037c7b15051915a7671f
+CV Fingerprint (SHA-256)           : 7b91c39b34fbbfd1de8df875d8ab0bcdb943765aa8867832713daa5f84203b7a
+Output Directory                   : C:\Users\seyas\AppData\Local\Temp\tmptx1eesgh\dataset\processed\splits\clean_19972_group_stratified_70_15_15_seed42_v1
+Artifacts / Visualizations         : 33 artifacts, 10 plots
+Runtime / Peak Traced Memory       : 7.1372s / 15.5192 MB
+[Phase 4.9] Inspecting Phase 4.1-4.8 persisted artifacts...
+[Phase 4.9] Verifying outer partitions, 5-fold Train CV, and TestSetLock...
+ok
+test_01_phase_guards_and_locked_future_subpackages (test_phase5_1_preprocessing.TestPhase51PreprocessingFoundation.test_01_phase_guards_and_locked_future_subpackages) ... [PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+[PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+[PHASE GUARD] Execution blocked: Phase 6 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.3 are approved; Phase 5 as a whole, 5.4-5.9 and 6-13 require explicit authorization. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3'].
+ok
+test_02_visualization_ast_decoupled_from_dal (test_phase5_1_preprocessing.TestPhase51PreprocessingFoundation.test_02_visualization_ast_decoupled_from_dal) ... ok
+test_03_forbidden_config_flags_and_fit_scope_safeguards (test_phase5_1_preprocessing.TestPhase51PreprocessingFoundation.test_03_forbidden_config_flags_and_fit_scope_safeguards) ... ok
+test_04_end_to_end_p0_baseline_determinism_cli_and_overwrite_guard (test_phase5_1_preprocessing.TestPhase51PreprocessingFoundation.test_04_end_to_end_p0_baseline_determinism_cli_and_overwrite_guard) ... ========================================================================
+PHASE 4.9 - COMPLETE DAL FOUNDATION VERIFICATION SUMMARY
+========================================================================
+Status                       : COMPLETED_AND_VERIFIED
+Clean Dataset Version        : clean_19972 (360 eligible / 3 excluded)
+Split Version                : clean_19972_group_stratified_70_15_15_seed42_v1 (train=252, val=60, test=48)
+CV Folds Verified            : 5 (train-only StratifiedGroupKFold)
+Source Integrity             : True
+Cleaning & Version Integrity : True
+Grouping Integrity           : True
+Splitting Integrity          : True
+CV Integrity                 : True
+TestSetLock Active           : True
+Reproducibility Verified     : True
+Dataset Version Fingerprint  : f874022061480540368cf91b4683b59b4c5cad74f3a291c332fd48135b30d143
+Split Fingerprint            : e985a643edb9b86770dfd570dcf5e9df66a33c60226e70368fc743dc72bb2db7
+CV Fingerprint               : 7b91c39b34fbbfd1de8df875d8ab0bcdb943765aa8867832713daa5f84203b7a
+Foundation Fingerprint       : 35c9f76b3151bd72d430e6b2e40edb210a02b4e3c212a1fd27fe42ee95d562dd
+Artifacts Written            : 13 in C:\Users\seyas\AppData\Local\Temp\tmpdariflp3\dataset\processed\foundation_verification
+Runtime / Peak Memory        : 0.29s / 4.24 MB
+========================================================================
+[Phase 5.1] Validating Phase 4.7-4.9 source fingerprints and authorized split manifests...
+[Phase 5.1] Verifying training-only fit scope & TestSetLock protection...
+[Phase 5.1] Processing authorized 'train' partition through P0 raw baseline...
+[Phase 5.1] Processing authorized 'validation' partition through P0 raw baseline...
+[Phase 5.1] Generating 5 decoupled training-only Phase 5.1 baseline visualizations...
+[Phase 5.1] Persisting Phase 5.1 preprocessing manifests and audit artifacts...
+ok
+test_01_histogram_statistics_match_numpy_linear_exactly (test_phase5_2_normalization.TestPhase52NormalizationAlgorithms.test_01_histogram_statistics_match_numpy_linear_exactly) ... ok
+test_02_all_seven_algorithms_math_constants_and_invertibility (test_phase5_2_normalization.TestPhase52NormalizationAlgorithms.test_02_all_seven_algorithms_math_constants_and_invertibility) ... ok
+test_03_phase_guard_and_forbidden_config_locks (test_phase5_2_normalization.TestPhase52NormalizationAlgorithms.test_03_phase_guard_and_forbidden_config_locks) ... ok
+test_04_end_to_end_seven_pipelines_state_counts_determinism_and_cli (test_phase5_2_normalization.TestPhase52NormalizationAlgorithms.test_04_end_to_end_seven_pipelines_state_counts_determinism_and_cli) ... ========================================================================
+PHASE 5.1 - P0 NATIVE RAW-PIXEL BASELINE SUMMARY
+========================================================================
+Status                       : COMPLETED_AND_VERIFIED
+Dataset / Split Version      : clean_19972 / clean_19972_group_stratified_70_15_15_seed42_v1
+Pipeline ID / Auth Partitions: P0 / ['train', 'validation']
+Processed (Train / Val / Tot): 252 / 60 / 312
+Test Images Accessed         : 0 (TestLockVerified=True)
+Fit Scope Verified           : True
+Shapes (In -> Out)           : {'40x24': 312} -> {'40x24': 312}
+Channels (In -> Out)         : {'1': 312} -> {'1': 312}
+Dtype (In -> Out)            : uint8 -> float32
+Max MAE / RMSE / AbsDiff     : 0.0 / 0.0 / 0.0
+Min Pixel Equality Ratio     : 1.0
+Invalid Samples              : 0
+Pipeline Fingerprint         : ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c
+Preprocessing Fingerprint    : feae407df3e32de39c8d2249ad64d6c8c55497adbbde79fcb2defc6282bb5701
+Artifacts / Visualizations   : 11 files, 5 plots
+Output Directory             : C:\Users\seyas\AppData\Local\Temp\tmp1nhuzuzq\dataset\processed\preprocessing\clean_19972\P0_raw_baseline
+Runtime / Peak Memory        : 5.4710s / 12.3469 MB (python_tracemalloc_peak)
+Warnings (0) / Errors (0)
+========================================================================
+[Phase 5.2] Verifying Phase 4.7-4.9 & P0 baseline immutable fingerprints...
+[Phase 5.2] Loading authorized train (252) & validation (60) images once into uint8 cache (0 test images)...
+[Phase 5.2] Executing independent normalization pipeline 'N4_global_zscore'...
+[Phase 5.2] Generating 12 training-only Phase 5.2 normalization comparison visualizations...
+[Phase 5.2] Persisting Phase 5.2 comparison tables and report...
+============================================================================
+PHASE 5.2 - INDEPENDENT NORMALIZATION & STANDARDIZATION SUMMARY
+============================================================================
+Status                      : COMPLETED_AND_VERIFIED
+Dataset / Split Version     : clean_19972 / clean_19972_group_stratified_70_15_15_seed42_v1
+Executed Pipelines (1)      : ['N4_global_zscore']
+Total Transformations       : 0 (0 test images accessed)
+Verified Coverage / Reused  : 312 / 1 pipelines
+Stateful Fitted Artifacts   : 6
+Comparison Directory        : C:\Users\seyas\AppData\Local\Temp\tmp_xfg8sk8\dataset\processed\preprocessing\clean_19972\normalization_comparison\selected\N4_global_zscore
+Comparison Fingerprint      : 672931647a7ed25c32d0199d946db81ec2bc2eed8062035813bfcef75d26d282
+Visualizations Generated    : 12
+Total Runtime / Peak Memory : 12.4995s / 16.6148 MB (python_tracemalloc_peak)
+----------------------------------------------------------------------------
+  N4_global_zscore     | tr_mean=   0.0000 tr_std= 1.0000 | clip=      0 | fb=0 | COMPLETED_AND_VERIFIED
+============================================================================
+[Phase 5.1] Validating Phase 4.7-4.9 source fingerprints and authorized split manifests...
+[Phase 5.1] Verifying training-only fit scope & TestSetLock protection...
+[Phase 5.1] Processing authorized 'train' partition through P0 raw baseline...
+[Phase 5.1] Processing authorized 'validation' partition through P0 raw baseline...
+[Phase 5.1] Persisting Phase 5.1 preprocessing manifests and audit artifacts...
+ok
+test_changed_cv_membership_and_label_metadata_fail_before_decode (test_phase5_2_recovery.TestNormalizationRecoveryIntegration.test_changed_cv_membership_and_label_metadata_fail_before_decode) ... ok
+test_pipeline_parameters_are_independent_and_chains_rejected (test_phase5_2_recovery.TestNormalizationRecoveryIntegration.test_pipeline_parameters_are_independent_and_chains_rejected) ... ok
+test_test_partition_loader_blocks_before_decode (test_phase5_2_recovery.TestNormalizationRecoveryIntegration.test_test_partition_loader_blocks_before_decode) ... ok
+test_all_fold_leakage_boundaries (test_phase5_2_recovery.TestNormalizationRecoveryMath.test_all_fold_leakage_boundaries) ... ok
+test_all_formulas_extremes_near_constants_and_immutability (test_phase5_2_recovery.TestNormalizationRecoveryMath.test_all_formulas_extremes_near_constants_and_immutability) ... ok
+test_fresh_process_imports_preserve_cli_and_package_exports (test_phase5_2_recovery.TestNormalizationRecoveryMath.test_fresh_process_imports_preserve_cli_and_package_exports) ... ok
+test_histogram_interpolation_all_supported_methods_and_rank_ties (test_phase5_2_recovery.TestNormalizationRecoveryMath.test_histogram_interpolation_all_supported_methods_and_rank_ties) ... ok
+test_population_std_and_nonfinite_parameters_rejected (test_phase5_2_recovery.TestNormalizationRecoveryMath.test_population_std_and_nonfinite_parameters_rejected) ... ok
+test_stateful_zero_denominators_and_unauthorized_fit_inputs (test_phase5_2_recovery.TestNormalizationRecoveryMath.test_stateful_zero_denominators_and_unauthorized_fit_inputs) ... ok
+test_corruption_and_incompatible_overwrite_rejected_before_decode (test_phase5_3_contrast.TestContrastIntegration.test_corruption_and_incompatible_overwrite_rejected_before_decode) ... ok
+test_forbidden_config_and_chained_pipeline_rejected (test_phase5_3_contrast.TestContrastIntegration.test_forbidden_config_and_chained_pipeline_rejected) ... ok
+test_missing_compatible_artifact_is_repaired_without_fitted_states (test_phase5_3_contrast.TestContrastIntegration.test_missing_compatible_artifact_is_repaired_without_fitted_states) ... ok
+test_nine_independent_pipelines_coverage_hashes_and_visualizations (test_phase5_3_contrast.TestContrastIntegration.test_nine_independent_pipelines_coverage_hashes_and_visualizations) ... ok
+test_reuse_core_and_cli_preserve_bundles (test_phase5_3_contrast.TestContrastIntegration.test_reuse_core_and_cli_preserve_bundles) ... ========================================================================
+PHASE 5.1 - P0 NATIVE RAW-PIXEL BASELINE SUMMARY
+========================================================================
+Status                       : COMPLETED_AND_VERIFIED
+Dataset / Split Version      : clean_19972 / clean_19972_group_stratified_70_15_15_seed42_v1
+Pipeline ID / Auth Partitions: P0 / ['train', 'validation']
+Processed (Train / Val / Tot): 252 / 60 / 312
+Test Images Accessed         : 0 (TestLockVerified=True)
+Fit Scope Verified           : True
+Shapes (In -> Out)           : {'40x24': 312} -> {'40x24': 312}
+Channels (In -> Out)         : {'1': 312} -> {'1': 312}
+Dtype (In -> Out)            : uint8 -> float32
+Max MAE / RMSE / AbsDiff     : 0.0 / 0.0 / 0.0
+Min Pixel Equality Ratio     : 1.0
+Invalid Samples              : 0
+Pipeline Fingerprint         : ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c
+Preprocessing Fingerprint    : 99052be8a33ae71e5ab4f0bb8870c3abaec36a182a60b9560207f3ebe3972b9c
+Artifacts / Visualizations   : 11 files, 0 plots
+Output Directory             : C:\Users\seyas\AppData\Local\Temp\tmp_xfg8sk8\dataset\processed\preprocessing\clean_19972\P0_raw_baseline
+Runtime / Peak Memory        : 1.3067s / 2.1083 MB (python_tracemalloc_peak)
+Warnings (0) / Errors (0)
+========================================================================
+[Phase 5.3] Verifying original sources, P0, seven normalization bundles and eighteen fitted states...
+[Phase 5.3] Loading verified training and validation uint8 images once; test decoding remains blocked...
+[Phase 5.3] C2A_clahe_grid2x2_clip2: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] Rendering fourteen deterministic training-only contrast comparisons...
+ok
+test_test_loader_and_tampered_source_block_before_decode (test_phase5_3_contrast.TestContrastIntegration.test_test_loader_and_tampered_source_block_before_decode) ... ok
+test_all_outputs_native_finite_immutable_and_repeatable (test_phase5_3_contrast.TestContrastMath.test_all_outputs_native_finite_immutable_and_repeatable) ... ok
+test_atomic_json_failed_replace_preserves_previous_file (test_phase5_3_contrast.TestContrastMath.test_atomic_json_failed_replace_preserves_previous_file) ... ok
+test_clahe_independent_reference_all_prespecified_grids (test_phase5_3_contrast.TestContrastMath.test_clahe_independent_reference_all_prespecified_grids) ... ok
+test_clahe_padding_and_small_tile_counts (test_phase5_3_contrast.TestContrastMath.test_clahe_padding_and_small_tile_counts) ... ok
+test_diagnostics_entropy_scale_and_signed_michelson (test_phase5_3_contrast.TestContrastMath.test_diagnostics_entropy_scale_and_signed_michelson) ... ok
+test_equalization_cdf_min_and_constant_policy (test_phase5_3_contrast.TestContrastMath.test_equalization_cdf_min_and_constant_policy) ... ok
+test_gamma_formula_identity_and_endpoints (test_phase5_3_contrast.TestContrastMath.test_gamma_formula_identity_and_endpoints) ... ok
+test_gamma_strict_monotonicity_without_quantization (test_phase5_3_contrast.TestContrastMath.test_gamma_strict_monotonicity_without_quantization) ... ok
+test_import_order_fresh_process (test_phase5_3_contrast.TestContrastMath.test_import_order_fresh_process) ... ok
+test_invalid_inputs_and_parameters_fail (test_phase5_3_contrast.TestContrastMath.test_invalid_inputs_and_parameters_fail) ... ok
+test_local_mean_and_population_variance_against_explicit_neighborhoods (test_phase5_3_contrast.TestContrastMath.test_local_mean_and_population_variance_against_explicit_neighborhoods) ... ok
+test_local_uniform_near_uniform_and_negative_outputs (test_phase5_3_contrast.TestContrastMath.test_local_uniform_near_uniform_and_negative_outputs) ... ok
+test_previous_pipeline_definitions_and_normalization_config_unchanged (test_phase5_3_contrast.TestContrastMath.test_previous_pipeline_definitions_and_normalization_config_unchanged) ... ok
+test_registry_ids_and_later_phase_locks (test_phase5_3_contrast.TestContrastMath.test_registry_ids_and_later_phase_locks) ... ok
+test_variant_parameters_are_independent (test_phase5_3_contrast.TestContrastMath.test_variant_parameters_are_independent) ... ok
+test_01_p0_determinism_shape_dtype_and_pixel_preservation (test_preprocessing_and_features.TestTier3PreprocessingContracts.test_01_p0_determinism_shape_dtype_and_pixel_preservation) ... ok
+test_02_invalid_inputs_rejected_strictly (test_preprocessing_and_features.TestTier3PreprocessingContracts.test_02_invalid_inputs_rejected_strictly) ... ok
+test_03_operation_serialization_and_locked_registry (test_preprocessing_and_features.TestTier3PreprocessingContracts.test_03_operation_serialization_and_locked_registry) ... ok
+
+----------------------------------------------------------------------
+Ran 86 tests in 576.318s
+
+OK
+PHASE 5.3 INDEPENDENT CONTRAST ENHANCEMENT
+Status: COMPLETED_AND_VERIFIED
+Configurations: 1; new transformations: 0; coverage: 312; reused: 1
+Test accesses: 0; fitted states: 0
+C2A_clahe_grid2x2_clip2: train=252, validation=60, range=[0.027451, 1.0], invalid=0, reused=True
+Comparison fingerprint: 6a61380dfa2d228e9ab2f2730d8879b2ae57ed049f9def70ec5c8ba2a7340834
+Runtime: 16.042s; process peak traced memory: 16.684 MiB
+Artifacts: C:\Users\seyas\AppData\Local\Temp\tmpzr_krqas\dataset\processed\preprocessing\clean_19972\contrast_enhancement_comparison\selected\C2A_clahe_grid2x2_clip2

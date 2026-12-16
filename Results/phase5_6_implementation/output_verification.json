@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "mask_hashes_verified": 118790,
+  "independent_mathematical_reference_hashes_bound": 118790,
+  "independent_component_hashes_recomputed": 237580,
+  "pipelines": [
+    {
+      "pipeline_id": "R1_bright_p95_v1",
+      "mask_hashes_verified": 16970,
+      "independent_mathematical_reference_hashes_bound": 16970,
+      "independent_component_hashes_recomputed": 33940,
+      "preprocessing_fingerprint": "7c00f2730aeaf204854156620dbf6549554f8d0af400bee020e4a11403211b32"
+    },
+    {
+      "pipeline_id": "R2_dark_p5_v1",
+      "mask_hashes_verified": 16970,
+      "independent_mathematical_reference_hashes_bound": 16970,
+      "independent_component_hashes_recomputed": 33940,
+      "preprocessing_fingerprint": "86d2b82b498d1af316a117c84ed6e53c217386b6bbf4f1d63e66b67e355378f8"
+    },
+    {
+      "pipeline_id": "R3_positive_local_median9_v1",
+      "mask_hashes_verified": 16970,
+      "independent_mathematical_reference_hashes_bound": 16970,
+      "independent_component_hashes_recomputed": 33940,
+      "preprocessing_fingerprint": "4ab7c8891d6d6dbf53339219f6bf04989bfae45fa1e247865dbe97ed5a99d7cc"
+    },
+    {
+      "pipeline_id": "R4_negative_local_median9_v1",
+      "mask_hashes_verified": 16970,
+      "independent_mathematical_reference_hashes_bound": 16970,
+      "independent_component_hashes_recomputed": 33940,
+      "preprocessing_fingerprint": "985e96283a1084f702aca25414746b318cfdf223cfe0bf1241fa69b2618822c6"
+    },
+    {
+      "pipeline_id": "R5_otsu_high_partition_v1",
+      "mask_hashes_verified": 16970,
+      "independent_mathematical_reference_hashes_bound": 16970,
+      "independent_component_hashes_recomputed": 33940,
+      "preprocessing_fingerprint": "bd3a0f7d8c2403b390f76ac3ea29566c6cc2d2cc7475a2c0b33a003042d19443"
+    },
+    {
+      "pipeline_id": "R6B_white_tophat_candidates_v1",
+      "mask_hashes_verified": 16970,
+      "independent_mathematical_reference_hashes_bound": 16970,
+      "independent_component_hashes_recomputed": 33940,
+      "preprocessing_fingerprint": "7f88be33880c98ebac5623815d2ac4e11966b7b83605e869cd9ca9a46a32bae3"
+    },
+    {
+      "pipeline_id": "R6D_black_tophat_candidates_v1",
+      "mask_hashes_verified": 16970,
+      "independent_mathematical_reference_hashes_bound": 16970,
+      "independent_component_hashes_recomputed": 33940,
+      "preprocessing_fingerprint": "988f2a9653194c016630086be8cf0692f5491a3045245b9bb1eba408c51f65fd"
+    }
+  ],
+  "runtime_seconds": 92.50765689997934,
+  "native_image_decodes_in_second_artifact_audit": 0,
+  "method": "Initial production independently calculates every mask from native input, compares both component connectivities and repeats each production mask. This separate audit validates persisted bytes, binds exact oracle hashes and independently recomputes component labels from each persisted mask."
+}

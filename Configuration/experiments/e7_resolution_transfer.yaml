@@ -1,0 +1,7 @@
+experiment_id: "E7"
+experiment_name: "Resolution & Transfer Learning Study"
+target_phase: 8
+focus: "Native vs 224x224 Warp vs Aspect-Pad"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

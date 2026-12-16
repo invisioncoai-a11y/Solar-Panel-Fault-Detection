@@ -1,0 +1,23 @@
+{
+  "manifest_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\manifests\\original_20000",
+  "manifest_exists": true,
+  "dataset_version": "original_20000",
+  "manifest_schema_version": "1.0.0",
+  "label_mapping_version": "ism_12class_v1",
+  "sample_count": 20000,
+  "unique_sample_ids": true,
+  "unique_image_ids": true,
+  "unique_filepaths": true,
+  "class_mapping_consistent": true,
+  "binary_mapping_consistent": true,
+  "archive_sha256_matched": true,
+  "annotation_sha256_matched": true,
+  "computed_manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+  "recorded_manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+  "fingerprint_matched": true,
+  "csv_json_consistent": true,
+  "all_referenced_images_exist": true,
+  "valid": true,
+  "errors": [],
+  "warnings": []
+}

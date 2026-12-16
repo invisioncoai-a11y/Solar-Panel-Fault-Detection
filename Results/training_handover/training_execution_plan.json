@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "recommended_order": [
+    {
+      "step": 1,
+      "command": ".\\Scripts\\setup_environment.ps1 -PyTorchMode cu121",
+      "purpose": "Create .venv and install CUDA PyTorch + dependencies (use cpu if no GPU)"
+    },
+    {
+      "step": 2,
+      "command": ".\\Scripts\\download_dataset.ps1",
+      "purpose": "Verify/extract InfraredSolarModules (20,000 images) and verify DAL manifests"
+    },
+    {
+      "step": 3,
+      "command": ".\\Scripts\\check_training_environment.ps1 -Profile training_auto",
+      "purpose": "Verify CPU/CUDA hardware and disk/memory capacity"
+    },
+    {
+      "step": 4,
+      "command": ".\\Scripts\\verify_project.ps1",
+      "purpose": "Run lightweight unit tests and verify transfer integrity"
+    },
+    {
+      "step": 5,
+      "command": ".\\Scripts\\prepare_features.ps1 -Profile training_auto -AuthorizeTraining",
+      "purpose": "Reuse P1 caches and extract P0_unit/P2/P3/P4 feature matrices (train/val only)"
+    },
+    {
+      "step": 6,
+      "command": ".\\Scripts\\run_classical_training.ps1 -Profile training_auto -AuthorizeTraining",
+      "purpose": "Resume E1 (4 remaining multiclass runs) and run E0, E2, E3, E4, E5, E9"
+    },
+    {
+      "step": 7,
+      "command": ".\\Scripts\\run_deep_learning_training.ps1 -Profile training_cuda -AuthorizeTraining",
+      "purpose": "Run E6 native DL (1x40x24) and E7 upsampled ResNet18/MobileNetV3/SolarAttnApprox"
+    },
+    {
+      "step": 8,
+      "command": "python -B RUN.py --mode experiment --experiment FREEZE_E8 --profile training_auto --authorize-training",
+      "purpose": "Freeze validation finalists strictly prior to unlocking test partition"
+    },
+    {
+      "step": 9,
+      "command": ".\\Scripts\\run_final_evaluation.ps1 -Profile training_auto -AuthorizeTraining -AuthorizeFinalEvaluation",
+      "purpose": "Unlock held-out test set (N=3,002) once for final Phase 10 evaluation & figures"
+    },
+    {
+      "step": 10,
+      "command": ".\\Scripts\\launch_ui.ps1",
+      "purpose": "Launch interactive 6-tab Streamlit dashboard"
+    }
+  ]
+}

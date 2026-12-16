@@ -1,0 +1,38 @@
+{
+  "previous_test_methods": 86,
+  "current_test_methods": 115,
+  "removed": {},
+  "new_methods": {
+    "Tests/test_phase5_4_noise_reduction.py": [
+      "test_all_constant_images_preserved",
+      "test_all_coverage_synthetic_isolation_and_figures",
+      "test_bilateral_manual_disk_weights_and_reflected_corner",
+      "test_corruption_and_incompatible_config_before_decode",
+      "test_every_fixture_production_hash_and_reference",
+      "test_forbidden_config_and_chaining",
+      "test_gaussian_normalized_coefficients_and_reference",
+      "test_import_order_and_atomic_writer",
+      "test_impulse_and_thin_line_attenuation_are_measured",
+      "test_independent_audit_distinguishes_hash_and_numeric_agreement",
+      "test_independent_references_random_and_boundary_fixtures",
+      "test_invalid_inputs_and_parameter_rejection",
+      "test_known_noise_suppression_does_not_erase_all_patterns",
+      "test_mean_explicit_neighborhoods_and_fractional_output",
+      "test_median_order_statistic_and_edges",
+      "test_missing_completion_marker_repaired_with_stable_fingerprint",
+      "test_native_outputs_immutable_convex_and_deterministic",
+      "test_nlm_patch_search_convention_and_reference",
+      "test_persistence_direct_incompatible_overwrite_rejected",
+      "test_previous_processed_artifacts_unchanged",
+      "test_prior_definitions_and_hash_bound_sources_preserved",
+      "test_real_metrics_use_native_scale_and_no_quality_claim",
+      "test_reference_error_metrics_and_infinite_psnr",
+      "test_registry_independence_and_later_locks",
+      "test_ssim_independent_uniform_population_calculation",
+      "test_synthetic_seed_isolation_and_protocol",
+      "test_test_access_and_changed_source_labels_blocked",
+      "test_verified_reuse_and_standalone_cli",
+      "test_wiener_zero_variance_and_adaptive_formula"
+    ]
+  }
+}

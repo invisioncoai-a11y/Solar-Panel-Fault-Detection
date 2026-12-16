@@ -1,0 +1,14 @@
+[Phase 5.5] Verifying original sources and all 25 previous pipeline bundles...
+[Phase 5.5] Loading authorized native training/validation inputs; test remains locked.
+[Phase 5.5] B1A_gaussian_k9_sigma2_v1: 13965 train + 3005 validation transformations.
+[Phase 5.5] B1B_gaussian_k15_sigma3_v1: 13965 train + 3005 validation transformations.
+[Phase 5.5] B2_median_k9_v1: 13965 train + 3005 validation transformations.
+[Phase 5.5] B3_white_tophat_square7_v1: 13965 train + 3005 validation transformations.
+[Phase 5.5] B4_black_tophat_square7_v1: 13965 train + 3005 validation transformations.
+[Phase 5.5] B5_plane_first_order_v1: 13965 train + 3005 validation transformations.
+PHASE 5.5 INDEPENDENT BACKGROUND CORRECTION
+Status: COMPLETED_AND_VERIFIED
+Configurations: 6; coverage: 101820; new: 101820; reused: 0
+Synthetic outputs: 78; test decodes: 0; dataset fits: 0
+Runtime: 811.647s; peak Python-traced memory: 312.934 MiB
+Artifacts: A:\first semester 2027\pattern recognition\project\dataset\processed\preprocessing\clean_19972\background_correction_comparison

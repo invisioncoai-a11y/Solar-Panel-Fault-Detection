@@ -1,0 +1,7 @@
+experiment_id: "E2"
+experiment_name: "Domain-Specific Feature Baselines"
+target_phase: 7
+focus: "F_all_core"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

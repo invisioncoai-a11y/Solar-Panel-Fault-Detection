@@ -1,0 +1,1074 @@
+{
+  "pipelines": {
+    "P0": {
+      "description": "Native raw-pixel baseline preserving original 0-255 intensities (uint8 -> float32 cast, scale=1.0)",
+      "authorized_phase": "5.1",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "preserve_pixel_values": true,
+      "steps": [
+        {
+          "op_id": "OP-01A",
+          "op": "raw_identity",
+          "op_version": "1.0.0"
+        },
+        {
+          "op_id": "OP-01",
+          "op": "raw_float",
+          "op_version": "1.0.0",
+          "scale": 1.0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N1_fixed_scale": {
+      "description": "N1 Fixed range scaling: float32(input) / 255.0 -> [0, 1] (Replaces legacy P0 /255.0 draft)",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_fixed",
+      "steps": [
+        {
+          "op_id": "OP-01B",
+          "op": "fixed_range_scale",
+          "op_version": "1.0.0",
+          "divisor": 255.0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N2_image_minmax": {
+      "description": "N2 Per-image min-max normalization -> [0, 1] with constant-image zero fallback",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_per_image",
+      "steps": [
+        {
+          "op_id": "OP-02B",
+          "op": "per_image_minmax",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N3_image_zscore": {
+      "description": "N3 Per-image Z-score standardization (population std ddof=0; unbounded float32)",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "standardized_unbounded_per_image",
+      "steps": [
+        {
+          "op_id": "OP-02",
+          "op": "per_image_zscore",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "ddof": 0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N4_global_zscore": {
+      "description": "N4 Training-fitted global Z-score standardization (Phase 3 P1 research equivalent)",
+      "research_alias": "P1",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "standardized_unbounded_global",
+      "steps": [
+        {
+          "op_id": "OP-04",
+          "op": "global_zscore",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "ddof": 0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N5_global_robust": {
+      "description": "N5 Training-fitted global robust scaling: (image - median_train) / IQR_train",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "robust_standardized_unbounded_global",
+      "steps": [
+        {
+          "op_id": "OP-05G",
+          "op": "global_robust_scaling",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "interpolation": "linear",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N6_global_percentile": {
+      "description": "N6 Training-fitted global [P2, P98] percentile clipping and scaling -> [0, 1]",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_clipped_global_percentile",
+      "steps": [
+        {
+          "op_id": "OP-06G",
+          "op": "global_percentile_norm",
+          "op_version": "1.0.0",
+          "p_low": 2.0,
+          "p_high": 98.0,
+          "eps": 1e-08,
+          "interpolation": "linear",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N7_image_percentile": {
+      "description": "N7 Per-image [P2, P98] percentile clipping and scaling -> [0, 1]",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_clipped_per_image_percentile",
+      "steps": [
+        {
+          "op_id": "OP-06I",
+          "op": "per_image_percentile_norm",
+          "op_version": "1.0.0",
+          "p_low": 2.0,
+          "p_high": 98.0,
+          "eps": 1e-08,
+          "interpolation": "linear",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "P1": {
+      "description": "Legacy Phase 3 research alias for N4_global_zscore (raw_float /255.0 + global_zscore; affine-equivalent to N4)",
+      "alias_target": "N4_global_zscore",
+      "authorized_phase": "5.8",
+      "enabled": false,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "steps": [
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "global_zscore",
+          "eps": 1e-06
+        }
+      ]
+    },
+    "P2": {
+      "description": "Bilateral denoising + per-image Z-score relative thermal contrast (Locked until Phase 5.4)",
+      "authorized_phase": "5.4",
+      "enabled": false,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "steps": [
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "bilateral",
+          "d": 3,
+          "sigma_color": 0.06,
+          "sigma_space": 1.5
+        },
+        {
+          "op": "per_image_zscore",
+          "eps": 1e-06
+        }
+      ]
+    },
+    "P3": {
+      "description": "CLAHE adaptive contrast enhancement + train global Z-score (Locked until Phase 5.3)",
+      "authorized_phase": "5.3",
+      "enabled": false,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "steps": [
+        {
+          "op": "clahe",
+          "clip_limit": 2.0,
+          "tile_grid": [
+            4,
+            4
+          ]
+        },
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "global_zscore",
+          "eps": 1e-06
+        }
+      ]
+    },
+    "P4": {
+      "description": "Dual-channel global Z-score + local background subtraction (Locked until Phase 5.5)",
+      "authorized_phase": "5.5",
+      "enabled": false,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "dual_2ch",
+      "steps": [
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "global_zscore",
+          "eps": 1e-06
+        },
+        {
+          "op": "tophat_bg_sub",
+          "sigma_bg": 5.0
+        }
+      ]
+    },
+    "P5_warp": {
+      "description": "Transfer learning square warp 224x224 bicubic + ImageNet stats (Locked until Phase 5.7)",
+      "authorized_phase": "5.7",
+      "enabled": false,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": false,
+      "channel_mode": "rgb_repeat_3ch",
+      "interpolation": "bicubic"
+    },
+    "P5_aspect_pad": {
+      "description": "Transfer learning aspect-preserving 224x136 + pad to 224x224 (Locked until Phase 5.7)",
+      "authorized_phase": "5.7",
+      "enabled": false,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "rgb_repeat_3ch",
+      "interpolation": "bicubic"
+    },
+    "C1_histogram_equalization": {
+      "description": "Independent native hist_eq; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1",
+      "steps": [
+        {
+          "op_id": "OP-07",
+          "op": "hist_eq",
+          "op_version": "1.0.0",
+          "nbins": 256,
+          "cdf_convention": "opencv_cdf_min",
+          "constant_policy": "preserve",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C2A_clahe_grid2x2_clip2": {
+      "description": "Independent native clahe; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1",
+      "steps": [
+        {
+          "op_id": "OP-08",
+          "op": "clahe",
+          "op_version": "1.0.0",
+          "tile_grid": [
+            2,
+            2
+          ],
+          "clip_limit": 2.0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C2B_clahe_grid3x5_clip2": {
+      "description": "Independent native clahe; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1",
+      "steps": [
+        {
+          "op_id": "OP-08",
+          "op": "clahe",
+          "op_version": "1.0.0",
+          "tile_grid": [
+            3,
+            5
+          ],
+          "clip_limit": 2.0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C2C_clahe_grid2x2_clip4": {
+      "description": "Independent native clahe; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1",
+      "steps": [
+        {
+          "op_id": "OP-08",
+          "op": "clahe",
+          "op_version": "1.0.0",
+          "tile_grid": [
+            2,
+            2
+          ],
+          "clip_limit": 4.0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C3A_gamma_0_7": {
+      "description": "Independent native gamma; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1",
+      "steps": [
+        {
+          "op_id": "OP-09",
+          "op": "gamma",
+          "op_version": "1.0.0",
+          "gamma": 0.7,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C3B_gamma_1_3": {
+      "description": "Independent native gamma; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1",
+      "steps": [
+        {
+          "op_id": "OP-09",
+          "op": "gamma",
+          "op_version": "1.0.0",
+          "gamma": 1.3,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C4A_local_contrast_3x3": {
+      "description": "Independent native local_contrast_norm; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "local_population_standardized",
+      "steps": [
+        {
+          "op_id": "OP-09L",
+          "op": "local_contrast_norm",
+          "op_version": "1.0.0",
+          "window_size": 3,
+          "boundary": "reflect",
+          "epsilon": 0.001,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C4B_local_contrast_5x5": {
+      "description": "Independent native local_contrast_norm; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "local_population_standardized",
+      "steps": [
+        {
+          "op_id": "OP-09L",
+          "op": "local_contrast_norm",
+          "op_version": "1.0.0",
+          "window_size": 5,
+          "boundary": "reflect",
+          "epsilon": 0.001,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "C4C_local_contrast_7x7": {
+      "description": "Independent native local_contrast_norm; fixed prespecified Phase 5.3 diagnostic arm",
+      "authorized_phase": "5.3",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "local_population_standardized",
+      "steps": [
+        {
+          "op_id": "OP-09L",
+          "op": "local_contrast_norm",
+          "op_version": "1.0.0",
+          "window_size": 7,
+          "boundary": "reflect",
+          "epsilon": 0.001,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D1_mean_3x3": {
+      "description": "Independent native mean_filter; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "mean_filter",
+          "op_id": "OP-10M",
+          "op_version": "1.0.0",
+          "kernel_size": 3,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D2A_gaussian_3x3_sigma0_5": {
+      "description": "Independent native gaussian_blur; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "gaussian_blur",
+          "op_id": "OP-10",
+          "op_version": "1.0.0",
+          "kernel_size": 3,
+          "sigma": 0.5,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D2B_gaussian_3x3_sigma0_8": {
+      "description": "Independent native gaussian_blur; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "gaussian_blur",
+          "op_id": "OP-10",
+          "op_version": "1.0.0",
+          "kernel_size": 3,
+          "sigma": 0.8,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D3_median_3x3": {
+      "description": "Independent native median_filter; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "median_filter",
+          "op_id": "OP-11",
+          "op_version": "1.0.0",
+          "kernel_size": 3,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D4A_bilateral_d3_color10_space1": {
+      "description": "Independent native bilateral; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "bilateral",
+          "op_id": "OP-12",
+          "op_version": "1.0.0",
+          "diameter": 3,
+          "sigma_color": 10.0,
+          "sigma_space": 1.0,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D4B_bilateral_d3_color20_space1": {
+      "description": "Independent native bilateral; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "bilateral",
+          "op_id": "OP-12",
+          "op_version": "1.0.0",
+          "diameter": 3,
+          "sigma_color": 20.0,
+          "sigma_space": 1.0,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D5_wiener_3x3": {
+      "description": "Independent native wiener_filter; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "wiener_filter",
+          "op_id": "OP-12W",
+          "op_version": "1.0.0",
+          "window_size": 3,
+          "noise_variance": "per_image_mean_local_variance",
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "D6_nlm_patch3_search7_h3": {
+      "description": "Independent native nlm_denoise; no chaining or dataset fitting",
+      "authorized_phase": "5.4",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "steps": [
+        {
+          "op": "nlm_denoise",
+          "op_id": "OP-13",
+          "op_version": "1.0.0",
+          "patch_size": 3,
+          "search_size": 7,
+          "h": 3.0,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    }
+  },
+  "base_config_sections": {
+    "dataset_acquisition": {
+      "dataset_name": "InfraredSolarModules",
+      "dataset_source": "Raptor Maps (local archive and extracted copy)",
+      "repository_url": "https://github.com/RaptorMaps/InfraredSolarModules",
+      "dataset_root_path": "dataset/InfraredSolarModules",
+      "archive_path": "dataset/InfraredSolarModules/2020-02-14_InfraredSolarModules.zip",
+      "extracted_dataset_path": "dataset/InfraredSolarModules/extracted/InfraredSolarModules",
+      "image_directory_path": "dataset/InfraredSolarModules/extracted/InfraredSolarModules/images",
+      "annotation_file_path": "dataset/InfraredSolarModules/extracted/InfraredSolarModules/module_metadata.json",
+      "expected_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+      "expected_dimensions": {
+        "width": 24,
+        "height": 40
+      },
+      "expected_channels": 1,
+      "color_mode": "grayscale",
+      "expected_image_format": "JPEG",
+      "bit_depth": 8,
+      "expected_dtype": "uint8",
+      "expected_image_count": 20000,
+      "expected_annotation_count": 20000,
+      "expected_normal_count": 10000,
+      "expected_anomaly_count": 10000,
+      "expected_num_classes": 12,
+      "class_taxonomy": [
+        "Cell",
+        "Cell-Multi",
+        "Cracking",
+        "Hot-Spot",
+        "Hot-Spot-Multi",
+        "Shadowing",
+        "Diode",
+        "Diode-Multi",
+        "Vegetation",
+        "Soiling",
+        "Offline-Module",
+        "No-Anomaly"
+      ],
+      "modality": "non-radiometric infrared imagery",
+      "acquisition_provenance": "mixed UAV and manned aircraft",
+      "acquisition_status": "local_existing_unverified",
+      "read_only_original_policy": true
+    },
+    "normalization": {
+      "enabled": true,
+      "dataset_version": "clean_19972",
+      "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+      "source_version_dir": "dataset/processed/clean_19972",
+      "source_split_dir": "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1",
+      "source_cv_dir": "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation",
+      "source_baseline_dir": "dataset/processed/preprocessing/clean_19972/P0_raw_baseline",
+      "output_preprocessing_root": "dataset/processed/preprocessing",
+      "comparison_output_dir": "dataset/processed/preprocessing/clean_19972/normalization_comparison",
+      "pipelines_config_path": "Configuration/preprocessing_pipelines.yaml",
+      "expected_dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+      "expected_split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+      "expected_cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+      "expected_foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+      "expected_p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+      "expected_p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+      "active_pipelines": [
+        "N1_fixed_scale",
+        "N2_image_minmax",
+        "N3_image_zscore",
+        "N4_global_zscore",
+        "N5_global_robust",
+        "N6_global_percentile",
+        "N7_image_percentile"
+      ],
+      "input": {
+        "width": 24,
+        "height": 40,
+        "channels": 1,
+        "dtype": "uint8"
+      },
+      "output_dtype": "float32",
+      "fixed_scale_divisor": 255.0,
+      "epsilon": 1e-08,
+      "std_ddof": 0,
+      "percentile_low": 2.0,
+      "percentile_high": 98.0,
+      "quantile_interpolation": "linear",
+      "constant_image_policy": "zero",
+      "fit_cv_fold_states": true,
+      "partition_access": {
+        "train": true,
+        "validation": true,
+        "test": false
+      },
+      "contrast_enhancement": {
+        "enabled": false
+      },
+      "noise_reduction": {
+        "enabled": false
+      },
+      "background_correction": {
+        "enabled": false
+      },
+      "anomaly_region_extraction": {
+        "enabled": false
+      },
+      "resizing": {
+        "enabled": false
+      },
+      "augmentation": {
+        "enabled": false
+      },
+      "enforce_test_set_lock": true,
+      "generate_visualizations": true,
+      "strict_integrity_verification": true,
+      "allow_incompatible_overwrite": false,
+      "visualization_settings": {
+        "figure_dpi": 150,
+        "figure_style": "seaborn-v0_8-whitegrid"
+      }
+    },
+    "contrast_enhancement": {
+      "enabled": true,
+      "active_pipelines": [
+        "C1_histogram_equalization",
+        "C2A_clahe_grid2x2_clip2",
+        "C2B_clahe_grid3x5_clip2",
+        "C2C_clahe_grid2x2_clip4",
+        "C3A_gamma_0_7",
+        "C3B_gamma_1_3",
+        "C4A_local_contrast_3x3",
+        "C4B_local_contrast_5x5",
+        "C4C_local_contrast_7x7"
+      ],
+      "algorithm_parameters": "preprocessing_pipelines.yaml",
+      "input": {
+        "width": 24,
+        "height": 40,
+        "channels": 1,
+        "dtype": "uint8"
+      },
+      "output_dtype": "float32",
+      "partition_access": {
+        "train": true,
+        "validation": true,
+        "test": false
+      },
+      "enforce_test_set_lock": true,
+      "dataset_level_fitting": false,
+      "deterministic": true,
+      "allow_incompatible_overwrite": false,
+      "persist_artifacts": true,
+      "reuse_verified_artifacts": true,
+      "generate_visualizations": true,
+      "diagnostics": {
+        "entropy_bins": 32,
+        "spatial_max_samples": 1500,
+        "local_std_window": 3,
+        "bright_dark_fraction": 0.05
+      },
+      "visualization_settings": {
+        "figure_dpi": 120,
+        "figure_style": "seaborn-v0_8-whitegrid"
+      },
+      "augmentation": false,
+      "resizing": false,
+      "rgb_conversion": false,
+      "noise_reduction": false,
+      "background_correction": false,
+      "anomaly_region_extraction": false,
+      "feature_extraction": false,
+      "model_training": false
+    },
+    "noise_reduction": {
+      "enabled": true,
+      "active_pipelines": [
+        "D1_mean_3x3",
+        "D2A_gaussian_3x3_sigma0_5",
+        "D2B_gaussian_3x3_sigma0_8",
+        "D3_median_3x3",
+        "D4A_bilateral_d3_color10_space1",
+        "D4B_bilateral_d3_color20_space1",
+        "D5_wiener_3x3",
+        "D6_nlm_patch3_search7_h3"
+      ],
+      "algorithm_parameters": "preprocessing_pipelines.yaml",
+      "input": {
+        "width": 24,
+        "height": 40,
+        "channels": 1,
+        "dtype": "uint8"
+      },
+      "output_dtype": "float32",
+      "partition_access": {
+        "train": true,
+        "validation": true,
+        "test": false
+      },
+      "enforce_test_set_lock": true,
+      "deterministic": true,
+      "persist_artifacts": true,
+      "reuse_verified_artifacts": true,
+      "generate_visualizations": true,
+      "diagnostics": {
+        "entropy_bins": 32,
+        "spatial_max_samples": 1500,
+        "bright_dark_fraction": 0.05
+      },
+      "synthetic_validation": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      },
+      "visualization_settings": {
+        "figure_dpi": 150,
+        "figure_style": "seaborn-v0_8-whitegrid"
+      },
+      "dataset_level_fitting": false,
+      "allow_incompatible_overwrite": false,
+      "augmentation": false,
+      "resizing": false,
+      "rgb_conversion": false,
+      "normalization": false,
+      "contrast_enhancement": false,
+      "background_correction": false,
+      "anomaly_region_extraction": false,
+      "feature_extraction": false,
+      "model_training": false
+    }
+  },
+  "hash_bound_sources": {
+    "DAL/Data_Preprocessing/Contrast_Enhancement/__init__.py": "7e31d0907d8f74d1c0717493c6845d2eb7ff786f54295f8bd728cc439cc9de26",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/clahe.py": "f1b650cba574e2b16f20bce133cccc47368dbc6d158256e71e689394156e4d3e",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_artifact_repository.py": "fa1bd96fe4a2b93239e135c4ca4905301810e2031f099865f854719dd64794ce",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_configuration.py": "e97e7014f38792badf4900ab4e2b2ea1dc413c0abc4a3a5fd58d8e866e8e0f33",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_information_analysis.py": "2b35a7b87114649e310592ff89a47b22e6e43d9eda1d6f2d48b06aa2448af834",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_metrics.py": "bc078eb991f5a7dee03686263728650d491d9f8154d3b33513da9cd260ac5551",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_reporter.py": "acc9dce0c84286ae97133828f1f86ae0b1b2e5c4078c134b09b5bd4ef379f30a",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_service.py": "37ba9af96aed4560739e55632d388e8924b509428290a24b6035eaf428ca2506",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_validator.py": "4083cf4ef85124accbb1372fbde3ac216d55b8cc556f7b9da43fef8adc5814f9",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/gamma_correction.py": "c05be611122067f392b518a6d06808461f483c171d26b4487da97292ac400b2a",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/histogram_equalization.py": "924fd7b18b2bde5a5f0e07bf8fd0da14a5aedabf00ed6b510c885128993aecb5",
+    "DAL/Data_Preprocessing/Contrast_Enhancement/local_contrast_normalization.py": "5fc3f939271f09415a63684e26ae007ab7de5d7fc0520144874c580e373bc4aa",
+    "DAL/Data_Preprocessing/Noise_Reduction/__init__.py": "3fa8bd47a9ad634bbc7509a107577dc1eb8e30333e113712eb4b6dc40d80b15c",
+    "DAL/Data_Preprocessing/Noise_Reduction/bilateral_filter.py": "2ffa054bdff63484a21c282223bbf8aa583916cbf7ecf19a99894ff138114503",
+    "DAL/Data_Preprocessing/Noise_Reduction/edge_preservation_analyzer.py": "8029b7ecced20c7298c221c7ad35aba4854eccc217078233fad6a72d86ea3b95",
+    "DAL/Data_Preprocessing/Noise_Reduction/gaussian_filter.py": "e6b7132d544b5884f4bd44134b784d05ac93c0d739106cb21ec1b06ab38380dd",
+    "DAL/Data_Preprocessing/Noise_Reduction/impulse_preservation_analyzer.py": "84f1c08c7aeba9fe622f7f49629896c86825f0aac8f1f7ac4c39d12e3fafd285",
+    "DAL/Data_Preprocessing/Noise_Reduction/mean_filter.py": "c81f27eedf2652a2984ed6ffb61fe2c0357fbf8fb078a78993ca035ee6aa5f3d",
+    "DAL/Data_Preprocessing/Noise_Reduction/median_filter.py": "d5cb2df0727e44ff01fac3faa7bfe8bc4d89e8977f15ee2b368828c58a41abba",
+    "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_artifact_repository.py": "106722639f3d8a09f606bc90d296a25fd5b4969b4923c9f26d7512e37b106a7f",
+    "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_configuration.py": "d8bb6750f87b1eb6346030f8f90397dbae22e5aa489a46fbbd6e1157e5381c35",
+    "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_metrics.py": "137ad46f05db42bce477eb27e226ef65b5085d62acd2d860a3a91a3b8750f88a",
+    "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_reporter.py": "91eb4a64d801ed354d9373899b159750afcdf5c0f5f32833ec5f59933901294f",
+    "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_service.py": "0cf59dba2e4cfd29d95062286d800cc21bedc7ff94b2c28b27a17cf1505a960e",
+    "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_validator.py": "93c4207f71f4ad9e7f66865cae3416457b0e34cfbb91dc81a0704d741bc84425",
+    "DAL/Data_Preprocessing/Noise_Reduction/non_local_means.py": "b2c7747922730e2f02c252863fbb1b1a6391cb10947bbc6b9a6bc5e4996ef560",
+    "DAL/Data_Preprocessing/Noise_Reduction/synthetic_validation.py": "6c68f6e5c2108ffee52fcf5152e2363b3aad89f2eee7486e2f84b077ebb8798b",
+    "DAL/Data_Preprocessing/Noise_Reduction/wiener_filter.py": "b859df4e0323fe4e65f9c68cabb37a7cca28498d4e14fa81584997125ff357e1",
+    "DAL/Data_Preprocessing/Normalization/__init__.py": "83dffd68bf4842a92c21c57856961701b842b9847c97a11804333a55f3aa8726",
+    "DAL/Data_Preprocessing/Normalization/fixed_range_scaling.py": "fed25d4016f6b882aa648b3fd4c6120c778bd159a21afd710a620f5b38dfa620",
+    "DAL/Data_Preprocessing/Normalization/global_percentile_normalization.py": "7f8c30a830c7ec3e1f5f36c95e7c7e99bcdcfdbca4160fb22fd41af8c323866c",
+    "DAL/Data_Preprocessing/Normalization/global_robust_scaling.py": "3cb38cab9341ba32369af782c1c9238fed5f2ea0787595bb8fb2708da63bd2a1",
+    "DAL/Data_Preprocessing/Normalization/global_zscore.py": "c10f39f3d4bc2a06df56788934a6b7d6b3cd2d68139a17dbeb7fc1f4a8ae36af",
+    "DAL/Data_Preprocessing/Normalization/normalization_artifact_reuse.py": "8e0c9142039f354fe7318269dae827d6657f8d90f50ac3e6303ed9c6f8b5fc50",
+    "DAL/Data_Preprocessing/Normalization/normalization_integrity.py": "b4d7e12bd1f0ef7ddfec702b8897bda5207ad5380ad9344032c00b10fce65f96",
+    "DAL/Data_Preprocessing/Normalization/normalization_reporter.py": "d981d763879afad508e1eb615adafbf87ebdc39607ba3453a2e521d3752ea40f",
+    "DAL/Data_Preprocessing/Normalization/normalization_service.py": "c4a3d72e0adb0c948852a9ccea8b5a2310a1c973cd00d199c916145aacbd93b6",
+    "DAL/Data_Preprocessing/Normalization/normalization_state.py": "7dc686279fce00aad0aa6c9c40fdee944d5551427f0183ebe9d45a44a009a5d0",
+    "DAL/Data_Preprocessing/Normalization/normalization_state_repository.py": "ed077f0bbac6fe7405936fe467761fe40444aadc070b4b1f5e62c361b4c61149",
+    "DAL/Data_Preprocessing/Normalization/normalization_statistics.py": "3d9ab923b539ca805c1bf18efa398340a425395c9b454e7a2b030f80c65669e4",
+    "DAL/Data_Preprocessing/Normalization/normalization_validator.py": "5452c5b4017f715ce3ead8edcf589b089d16cee0bbdd9871c8c3b3ee376e309b",
+    "DAL/Data_Preprocessing/Normalization/per_image_minmax.py": "758846da3fd74291280ae522f607f9f5ef09cfc1c396b776c6e9cf6b86596eac",
+    "DAL/Data_Preprocessing/Normalization/per_image_percentile_normalization.py": "f4ea10bd21fd5e359e749efe5ecb41002e3384f49baa599c511683762bd80e94",
+    "DAL/Data_Preprocessing/Normalization/per_image_zscore.py": "c88d4723b36377e41e353946e2db0e8f781073211757cff598c641a5ff2f6682",
+    "DAL/Data_Preprocessing/Pipeline_Management/noise_pipeline_builder.py": "ba4c1dfb7f9b3c9ca69428808252b8e29e0bf69c7cdfb5ddfdf44f203c352e05",
+    "DAL/Data_Preprocessing/Pipeline_Management/pipeline_builder.py": "aa6590421eae4c69677fee407099299fbf147d986572ba54b6df60cc43c362fb",
+    "DAL/Data_Preprocessing/Pipeline_Management/pipeline_executor.py": "0a40d5b34c28d26f212e103dd28d6010f7eb7dd3da6737a6395d4fb4e80e7bb0",
+    "DAL/Data_Preprocessing/Raw_Baseline/__init__.py": "eb70a8e7ac6b714713e382aa5cbc9ddb2588e3cdbe7876fa2de3456e822844c6",
+    "DAL/Data_Preprocessing/Raw_Baseline/dtype_conversion.py": "53f30925acb5beb0718e464dfc602f6f38051629980c0cda5fbd0e00c7707c54",
+    "DAL/Data_Preprocessing/Raw_Baseline/raw_baseline_pipeline.py": "36e5d8326e8e7e8d2721a3f6e5e1f13419e767d2ad306952adde8641bcff86ee",
+    "DAL/Data_Preprocessing/Raw_Baseline/raw_identity.py": "d1ed4b8b53e7c364b72efba6c6a236a7205c4101e0f05c15842a5a9bfa5e207c"
+  }
+}

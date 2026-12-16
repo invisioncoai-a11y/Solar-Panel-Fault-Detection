@@ -1,0 +1,10 @@
+{
+  "approved_policy": "conservative_multisignal_v1",
+  "similarity_group_overlap": {
+    "train_vs_validation": 0,
+    "train_vs_test": 0,
+    "validation_vs_test": 0
+  },
+  "accepted_edge_cross_partition_violations": 0,
+  "zero_canonical_group_overlap": true
+}

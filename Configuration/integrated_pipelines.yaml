@@ -1,0 +1,156 @@
+schema_version: "1.0.0"
+authorized_phase: "5.8"
+
+research_aliases:
+  P0: "P0_raw_native_v1"
+  P0_unit: "P0_unit_scale_v1"
+  P1: "INT_P1_global_zscore_v1"
+  P2: "INT_P2_bilateral_rel_zscore_v1"
+  P3: "INT_P3_clahe_global_zscore_v1"
+  P4: "INT_P4_dual_zscore_bg_v1"
+  P5_warp: "INT_P5_warp224_zscore_v1"
+  P5_aspect_pad: "INT_P6_pad224_zscore_v1"
+
+integrated_pipelines:
+  P0_raw_native_v1:
+    description: "Native raw-pixel baseline preserving 0-255 DN values in (40, 24) float32"
+    research_alias: "P0"
+    authorized_phase: "5.8"
+    fit_scope: "stateless"
+    output_shape: [40, 24]
+    output_channels: 1
+    channel_mode: "gray_1ch"
+    output_dtype: "float32"
+    steps:
+      - op: "raw_float"
+        scale: 1.0
+        output_dtype: "float32"
+
+  P0_unit_scale_v1:
+    description: "Stateless [0, 1] unit scaling float32(input) / 255.0 in (40, 24)"
+    research_alias: "P0_unit"
+    authorized_phase: "5.8"
+    fit_scope: "stateless"
+    output_shape: [40, 24]
+    output_channels: 1
+    channel_mode: "gray_1ch"
+    output_dtype: "float32"
+    steps:
+      - op: "fixed_range_scale"
+        divisor: 255.0
+        output_dtype: "float32"
+
+  INT_P1_global_zscore_v1:
+    description: "Research P1: unit scale (/255.0) -> train-fitted global Z-score in (40, 24)"
+    research_alias: "P1"
+    authorized_phase: "5.8"
+    fit_scope: "train_only"
+    output_shape: [40, 24]
+    output_channels: 1
+    channel_mode: "gray_1ch"
+    output_dtype: "float32"
+    steps:
+      - op: "fixed_range_scale"
+        divisor: 255.0
+      - op: "global_zscore"
+        eps: 1.0e-8
+        ddof: 0
+
+  INT_P2_bilateral_rel_zscore_v1:
+    description: "Research P2: OP-12 edge-preserving bilateral (d=3, sc=15, ss=1.5) -> per-image Z-score in (40, 24)"
+    research_alias: "P2"
+    authorized_phase: "5.8"
+    fit_scope: "stateless"
+    output_shape: [40, 24]
+    output_channels: 1
+    channel_mode: "gray_1ch"
+    output_dtype: "float32"
+    steps:
+      - op: "bilateral"
+        diameter: 3
+        sigma_color: 15.0
+        sigma_space: 1.5
+      - op: "per_image_zscore"
+        eps: 1.0e-8
+        ddof: 0
+
+  INT_P3_clahe_global_zscore_v1:
+    description: "Research P3: OP-08 CLAHE (clip=2.0, grid=2x2) -> train-fitted global Z-score in (40, 24)"
+    research_alias: "P3"
+    authorized_phase: "5.8"
+    fit_scope: "train_only"
+    output_shape: [40, 24]
+    output_channels: 1
+    channel_mode: "gray_1ch"
+    output_dtype: "float32"
+    steps:
+      - op: "clahe"
+        clip_limit: 2.0
+        tile_grid: [2, 2]
+      - op: "global_zscore"
+        eps: 1.0e-8
+        ddof: 0
+
+  INT_P4_dual_zscore_bg_v1:
+    description: "Research P4: Dual-channel (2, 40, 24) stacking [train global Z-score, train Gaussian bg-residual Z-score]"
+    research_alias: "P4"
+    authorized_phase: "5.8"
+    fit_scope: "train_only"
+    output_shape: [2, 40, 24]
+    output_channels: 2
+    channel_mode: "dual_2ch"
+    output_dtype: "float32"
+    branches:
+      - branch_name: "global_intensity"
+        steps:
+          - op: "fixed_range_scale"
+            divisor: 255.0
+          - op: "global_zscore"
+            eps: 1.0e-8
+            ddof: 0
+      - branch_name: "local_background_residual"
+        steps:
+          - op: "gaussian_background_subtract"
+            kernel_size: 9
+            sigma: 2.0
+          - op: "global_zscore"
+            eps: 1.0e-8
+            ddof: 0
+
+  INT_P5_warp224_zscore_v1:
+    description: "Research P5_warp: train global Z-score -> bilinear square warp to (224, 224) float32"
+    research_alias: "P5_warp"
+    authorized_phase: "5.8"
+    fit_scope: "train_only"
+    output_shape: [224, 224]
+    output_channels: 1
+    channel_mode: "gray_1ch"
+    output_dtype: "float32"
+    steps:
+      - op: "fixed_range_scale"
+        divisor: 255.0
+      - op: "global_zscore"
+        eps: 1.0e-8
+        ddof: 0
+      - op: "resize_bilinear_square224"
+        target_shape: [224, 224]
+        padding: false
+
+  INT_P6_pad224_zscore_v1:
+    description: "Research P5_aspect_pad: train global Z-score -> aspect-preserving (224, 134) centered in (224, 224) zero-padded canvas"
+    research_alias: "P5_aspect_pad"
+    authorized_phase: "5.8"
+    fit_scope: "train_only"
+    output_shape: [224, 224]
+    output_channels: 1
+    channel_mode: "gray_1ch"
+    output_dtype: "float32"
+    steps:
+      - op: "fixed_range_scale"
+        divisor: 255.0
+      - op: "global_zscore"
+        eps: 1.0e-8
+        ddof: 0
+      - op: "resize_bilinear_aspectpad224"
+        target_shape: [224, 224]
+        padding: true

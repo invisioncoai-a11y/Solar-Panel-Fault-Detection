@@ -1,0 +1,10 @@
+C1_histogram_equalization: 16,970 exact independent NumPy output hashes matched
+C2A_clahe_grid2x2_clip2: 16,970 exact independent NumPy output hashes matched
+C2B_clahe_grid3x5_clip2: 16,970 exact independent NumPy output hashes matched
+C2C_clahe_grid2x2_clip4: 16,970 exact independent NumPy output hashes matched
+C3A_gamma_0_7: 16,970 exact independent NumPy output hashes matched
+C3B_gamma_1_3: 16,970 exact independent NumPy output hashes matched
+C4A_local_contrast_3x3: 16,970 exact independent NumPy output hashes matched
+C4B_local_contrast_5x5: 16,970 exact independent NumPy output hashes matched
+C4C_local_contrast_7x7: 16,970 exact independent NumPy output hashes matched
+PASS: 152,730 output hashes; no test decodes; prior artifacts unchanged.

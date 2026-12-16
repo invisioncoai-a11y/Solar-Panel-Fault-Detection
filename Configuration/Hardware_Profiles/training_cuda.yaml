@@ -1,0 +1,15 @@
+profile_name: "training_cuda"
+mode: "production_training"
+production_training_enabled: true
+full_experiments_enabled: true
+final_test_evaluation_enabled: false
+allow_pretrained_downloads: true
+device: "cuda"
+require_cuda: true
+amp_mixed_precision: true
+pin_memory: true
+classical_n_jobs: -1
+blas_threads: 4
+dl_batch_size: 128
+dl_num_workers: 4
+notes: "CUDA GPU training profile. Fails fast if CUDA is unavailable rather than falling back to CPU."

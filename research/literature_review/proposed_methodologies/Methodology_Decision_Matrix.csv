@@ -1,0 +1,20 @@
+criterion,evidence_basis,m1_classical_pr,m2_classical_vs_dl,m3_hybrid_fusion,m4_hierarchical_2stage,m5_unsupervised_audit
+Scientific Novelty (1-5),Literature-grounded (28 ML audit),4.5,5.0,4.5,3.5,4.0
+Literature Support (1-5),Verified 39 full-text papers,4.0,5.0,4.0,4.5,3.5
+Pattern Recognition Course Relevance (1-5),Subjective academic fit,5.0,5.0,4.5,4.5,4.5
+Dataset Compatibility (1-5),Phase 1 verified 24x40 / 12-cl,5.0,5.0,5.0,4.5,4.0
+Ground Truth Reliability Handling (1-5),Phase 1 dup/conflict audit,5.0,5.0,4.5,4.5,5.0
+Leakage Prevention Rigor (1-5),Protocol design assessment,5.0,5.0,4.5,4.5,5.0
+Classical Methodology Coverage (1-5),Design coverage,5.0,4.5,4.0,4.0,4.5
+Deep Learning Coverage (1-5),Design coverage,1.0,5.0,4.5,4.5,2.5
+Interpretability (1-5),Subjective feature transparency,5.0,4.0,4.0,4.0,4.5
+Reproducibility (1-5),Deterministic seeds/splits,5.0,4.5,4.0,4.5,5.0
+Computational Cost Efficiency (1-5; 5=cheapest),Estimated CPU/GPU load,5.0,3.5,3.0,3.5,4.5
+Implementation Simplicity (1-5; 5=simplest),Engineering complexity,4.5,3.5,2.5,3.5,4.0
+Experimental Complexity Manageability (1-5; 5=easiest),Ablation scope,4.5,3.5,2.5,3.5,4.0
+Academic Contribution (1-5),Subjective thesis/course impact,4.5,5.0,4.5,4.0,4.0
+Publication Potential (1-5),Subjective venue fit,4.0,5.0,4.5,4.0,4.0
+Deadline Feasibility by Dec 31 2026 (1-5),29-day schedule risk,5.0,4.5,3.5,4.0,4.5
+Weighted_Total_Out_of_80,Sum of 16 criteria,71.5,71.0,64.5,66.0,67.5
+Average_Score_Out_of_5,Mean across 16 criteria,4.47,4.44,4.03,4.13,4.22
+Shortlist_Rank,Indicative ranking (non-final),1 (Tied Shortlist),2 (Tied Shortlist),5,4,3

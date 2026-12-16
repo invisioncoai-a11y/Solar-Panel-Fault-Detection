@@ -1,0 +1,12 @@
+{
+  "dataset_name": "InfraredSolarModules",
+  "target_dataset_version": "clean_19972",
+  "source_dataset_version": "original_20000",
+  "approved_grouping_policy_name": "conservative_multisignal_v1",
+  "grouping_policy_version": "ism_near_grouping_candidate_v1",
+  "materialization_mode": "logical_manifest_only_zero_image_copy",
+  "retained_samples": 19972,
+  "excluded_samples": 28,
+  "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+  "config_fingerprint": "3e0c9a93ecad44a8e29105b0736da1ad69cb3eb0c8052c27c0683a37433d9801"
+}

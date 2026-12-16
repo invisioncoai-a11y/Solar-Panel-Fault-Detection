@@ -1,0 +1,10 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-m",
+    "Results.phase5_6_implementation.finalize"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 3.6353787999833003
+}

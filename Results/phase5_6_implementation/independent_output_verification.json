@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "pipelines": {
+    "R1_bright_p95_v1": {
+      "status": "PASS",
+      "mask_outputs": 16970,
+      "exact_reference_hashes": 16970,
+      "component_label_outputs": 33940,
+      "exact_component_references": 33940,
+      "exact_repeatability_checks": 16970,
+      "maximum_mask_error": 0,
+      "real_localization_metrics": 0
+    },
+    "R2_dark_p5_v1": {
+      "status": "PASS",
+      "mask_outputs": 16970,
+      "exact_reference_hashes": 16970,
+      "component_label_outputs": 33940,
+      "exact_component_references": 33940,
+      "exact_repeatability_checks": 16970,
+      "maximum_mask_error": 0,
+      "real_localization_metrics": 0
+    },
+    "R3_positive_local_median9_v1": {
+      "status": "PASS",
+      "mask_outputs": 16970,
+      "exact_reference_hashes": 16970,
+      "component_label_outputs": 33940,
+      "exact_component_references": 33940,
+      "exact_repeatability_checks": 16970,
+      "maximum_mask_error": 0,
+      "real_localization_metrics": 0
+    },
+    "R4_negative_local_median9_v1": {
+      "status": "PASS",
+      "mask_outputs": 16970,
+      "exact_reference_hashes": 16970,
+      "component_label_outputs": 33940,
+      "exact_component_references": 33940,
+      "exact_repeatability_checks": 16970,
+      "maximum_mask_error": 0,
+      "real_localization_metrics": 0
+    },
+    "R5_otsu_high_partition_v1": {
+      "status": "PASS",
+      "mask_outputs": 16970,
+      "exact_reference_hashes": 16970,
+      "component_label_outputs": 33940,
+      "exact_component_references": 33940,
+      "exact_repeatability_checks": 16970,
+      "maximum_mask_error": 0,
+      "real_localization_metrics": 0
+    },
+    "R6B_white_tophat_candidates_v1": {
+      "status": "PASS",
+      "mask_outputs": 16970,
+      "exact_reference_hashes": 16970,
+      "component_label_outputs": 33940,
+      "exact_component_references": 33940,
+      "exact_repeatability_checks": 16970,
+      "maximum_mask_error": 0,
+      "real_localization_metrics": 0
+    },
+    "R6D_black_tophat_candidates_v1": {
+      "status": "PASS",
+      "mask_outputs": 16970,
+      "exact_reference_hashes": 16970,
+      "component_label_outputs": 33940,
+      "exact_component_references": 33940,
+      "exact_repeatability_checks": 16970,
+      "maximum_mask_error": 0,
+      "real_localization_metrics": 0
+    }
+  }
+}

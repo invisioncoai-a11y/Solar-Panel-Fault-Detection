@@ -1,0 +1,7 @@
+experiment_id: "E8"
+experiment_name: "Full Cross-Paradigm Unified Comparison"
+target_phase: 9
+focus: "Bootstrap CIs + McNemar + Pareto"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

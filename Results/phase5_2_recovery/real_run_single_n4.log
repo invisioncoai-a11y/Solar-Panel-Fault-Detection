@@ -1,0 +1,21 @@
+[Phase 5.2] Verifying Phase 4.7-4.9 & P0 baseline immutable fingerprints...
+[Phase 5.2] Loading authorized train (13,965) & validation (3,005) images once into uint8 cache (0 test images)...
+[Phase 5.2] Executing independent normalization pipeline 'N4_global_zscore'...
+[Phase 5.2] Generating 12 training-only Phase 5.2 normalization comparison visualizations...
+[Phase 5.2] Persisting Phase 5.2 comparison tables and report...
+============================================================================
+PHASE 5.2 - INDEPENDENT NORMALIZATION & STANDARDIZATION SUMMARY
+============================================================================
+Status                      : COMPLETED_AND_VERIFIED
+Dataset / Split Version     : clean_19972 / clean_19972_group_stratified_70_15_15_seed42_v1
+Executed Pipelines (1)      : ['N4_global_zscore']
+Total Transformations       : 0 (0 test images accessed)
+Verified Coverage / Reused  : 16,970 / 1 pipelines
+Stateful Fitted Artifacts   : 6
+Comparison Directory        : A:\first semester 2027\pattern recognition\project\dataset\processed\preprocessing\clean_19972\normalization_comparison\selected\N4_global_zscore
+Comparison Fingerprint      : 63d2cd970247ea3c7b1286160f846b0e3c2bc2ee88597fb32a55148df15a9979
+Visualizations Generated    : 12
+Total Runtime / Peak Memory : 102.6878s / 414.8821 MB (python_tracemalloc_peak)
+----------------------------------------------------------------------------
+  N4_global_zscore     | tr_mean=   0.0000 tr_std= 1.0000 | clip=      0 | fb=0 | COMPLETED_AND_VERIFIED
+============================================================================

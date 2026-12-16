@@ -1,0 +1,23 @@
+test_corruption_and_incompatible_overwrite_rejected_before_decode (Tests.test_phase5_3_contrast.TestContrastIntegration.test_corruption_and_incompatible_overwrite_rejected_before_decode) ... ok
+test_forbidden_config_and_chained_pipeline_rejected (Tests.test_phase5_3_contrast.TestContrastIntegration.test_forbidden_config_and_chained_pipeline_rejected) ... ok
+test_missing_compatible_artifact_is_repaired_without_fitted_states (Tests.test_phase5_3_contrast.TestContrastIntegration.test_missing_compatible_artifact_is_repaired_without_fitted_states) ... ok
+test_nine_independent_pipelines_coverage_hashes_and_visualizations (Tests.test_phase5_3_contrast.TestContrastIntegration.test_nine_independent_pipelines_coverage_hashes_and_visualizations) ... ok
+test_reuse_core_and_cli_preserve_bundles (Tests.test_phase5_3_contrast.TestContrastIntegration.test_reuse_core_and_cli_preserve_bundles) ... [Phase 5.3] Verifying original sources, P0, seven normalization bundles and eighteen fitted states...
+[Phase 5.3] Loading verified training and validation uint8 images once; test decoding remains blocked...
+[Phase 5.3] C2A_clahe_grid2x2_clip2: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] Rendering fourteen deterministic training-only contrast comparisons...
+ok
+test_test_loader_and_tampered_source_block_before_decode (Tests.test_phase5_3_contrast.TestContrastIntegration.test_test_loader_and_tampered_source_block_before_decode) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 195.489s
+
+OK
+PHASE 5.3 INDEPENDENT CONTRAST ENHANCEMENT
+Status: COMPLETED_AND_VERIFIED
+Configurations: 1; new transformations: 0; coverage: 312; reused: 1
+Test accesses: 0; fitted states: 0
+C2A_clahe_grid2x2_clip2: train=252, validation=60, range=[0.027451, 1.0], invalid=0, reused=True
+Comparison fingerprint: 73165053c39c93acdbf0543865667ffd633de5f65b744e90dc654e14f3e9db92
+Runtime: 18.291s; process peak traced memory: 16.702 MiB
+Artifacts: C:\Users\seyas\AppData\Local\Temp\tmp90kk37s3\dataset\processed\preprocessing\clean_19972\contrast_enhancement_comparison\selected\C2A_clahe_grid2x2_clip2

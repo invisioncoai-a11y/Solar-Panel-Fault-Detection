@@ -1,0 +1,4 @@
+# Development, verification, and lightweight testing dependencies
+-r requirements_training.txt
+streamlit==1.68.0
+pytest==9.2.0

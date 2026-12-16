@@ -1,0 +1,19 @@
+{
+  "near_audit_fingerprint": "d33793a058ac56c7d641d7cc9a7e2384c28bf5476f50f4be5ce54ca4c6092fa6",
+  "candidate_grouping_fingerprint": "559e78ca3faa86dd7f50772a3f4541e93a0aa5f701c1997e1af6afa882bf3836",
+  "approved_grouping_policy": "conservative_multisignal_v1",
+  "total_similarity_groups": 19959,
+  "singleton_groups": 19947,
+  "multi_member_groups": 12,
+  "mixed_label_groups": 4,
+  "accepted_edges": 13,
+  "checks": {
+    "near_audit_fingerprint_match": true,
+    "candidate_grouping_fingerprint_match": true,
+    "phase46_consistency_passed": true,
+    "accepted_edges_match": true,
+    "single_group_assignment_per_clean_sample": true,
+    "every_clean_record_has_similarity_group": true
+  },
+  "passed": true
+}

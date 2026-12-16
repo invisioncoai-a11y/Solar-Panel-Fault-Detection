@@ -1,0 +1,18 @@
+{
+    "status":  "PASS",
+    "reviewed_figure_sha256":  {
+                                   "01_training_all_classes_residuals.png":  "a12e5a1adbae52b80edaf5a8612c5b9ed51af983c21725c1bba8d4c3331e204f",
+                                   "02_training_background_estimates.png":  "0f49065979b686f614d976f8e7e1840467bca517d73b18c4dc5d75c52d2a63e5",
+                                   "03_synthetic_background_controls.png":  "b3019d053523080f972283c010fc37c864e8a1b4d5f1276cc6d72ff005d2984c",
+                                   "04_training_spatial_profiles.png":  "d8d2c10adc328afb1d9c1b95691fb4a8d250f6c58afb023ea25243ac5f623c0f",
+                                   "05_training_pattern_attenuation.png":  "63eb2a403c226fe166dbdacc807f257b8994f12d9b76f06909cc89c66103b220"
+                               },
+    "review_date":  "2026-12-07",
+    "observations":  [
+                         "All five full-size figures and the contact sheet were visually inspected.",
+                         "Twelve training classes and original sample IDs are legible; native rectangular aspect is retained.",
+                         "Synthetic controls are clearly separated from real training examples.",
+                         "Common display ranges and display-only saturation are explicitly labeled; residual signs and top-hat polarities are distinguishable.",
+                         "Spatial profiles and attenuation bars have legible axes and legends without clipped content."
+                     ]
+}

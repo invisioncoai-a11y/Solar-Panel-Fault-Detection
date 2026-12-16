@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "source_integrity": {
+    "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+    "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+    "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+    "foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+    "original_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+    "original_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+    "source_images_verified_administratively": 20000,
+    "source_images_modified": 0,
+    "original_labels_modified": 0,
+    "test_pixels_decoded": 0,
+    "p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+    "p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+    "passed": true,
+    "normalization_pipelines_verified": 7,
+    "normalization_fitted_states_verified": 18
+  },
+  "pipelines": [
+    {
+      "pipeline_id": "C1_histogram_equalization",
+      "output_hashes_verified": 16970,
+      "range": [
+        0.0,
+        1.0
+      ],
+      "preprocessing_fingerprint": "76329b180ae3377c970311a8fd33150dc220c39fc1dae00d932db43af78ecb4a",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C2A_clahe_grid2x2_clip2",
+      "output_hashes_verified": 16970,
+      "range": [
+        0.007843137718737125,
+        1.0
+      ],
+      "preprocessing_fingerprint": "0dfdcbafffd728f359c61b9410781f35af3a6b0397bdf8a2b06ae6b55f88a253",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C2B_clahe_grid3x5_clip2",
+      "output_hashes_verified": 16970,
+      "range": [
+        0.0235294122248888,
+        1.0
+      ],
+      "preprocessing_fingerprint": "c1fe04aa82d1991d55c9937c138bdf55b113b0c3a7858fd61a3d1f52bb405fa5",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C2C_clahe_grid2x2_clip4",
+      "output_hashes_verified": 16970,
+      "range": [
+        0.007843137718737125,
+        1.0
+      ],
+      "preprocessing_fingerprint": "f12b89161dee45c1a713fc86d30118f6e43a15c1801c4866902fe8bdd98c8b4a",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C3A_gamma_0_7",
+      "output_hashes_verified": 16970,
+      "range": [
+        0.0,
+        1.0
+      ],
+      "preprocessing_fingerprint": "102fdf6f7a7f87b8cf3aa2ca786ce019c2a404a326bdf1c236e5ed9f64f5fc6e",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C3B_gamma_1_3",
+      "output_hashes_verified": 16970,
+      "range": [
+        0.0,
+        1.0
+      ],
+      "preprocessing_fingerprint": "ca6fc39ad7ee5c4b75df89f7fbd82e3654bf9dc883b285a8e4c4d0ac86b66e4b",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C4A_local_contrast_3x3",
+      "output_hashes_verified": 16970,
+      "range": [
+        -2.8284270763397217,
+        2.8284270763397217
+      ],
+      "preprocessing_fingerprint": "71cf1718719c3dfb9d7f8164734f2cb12c88ffcbe9b110570a9cb719767b7f42",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C4B_local_contrast_5x5",
+      "output_hashes_verified": 16970,
+      "range": [
+        -4.898979663848877,
+        4.898979663848877
+      ],
+      "preprocessing_fingerprint": "27099eb98b2e8f27305eded34695bdc274361344851d04ba49119cf715b48a77",
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "C4C_local_contrast_7x7",
+      "output_hashes_verified": 16970,
+      "range": [
+        -6.928203105926514,
+        4.1380295753479
+      ],
+      "preprocessing_fingerprint": "4bcb2b4f1c9b96b5e887914d3f920c58bfe3f5a7c282924c40ab86e89c5af4bd",
+      "status": "PASS"
+    }
+  ],
+  "independent_verification_transformations": 152730,
+  "production_transformations_in_audit": 0,
+  "experimental_test_images_decoded": 0,
+  "previous_processed_artifacts_unchanged": 387,
+  "previous_recovery_evidence_unchanged": 41,
+  "source_images_changed": 0,
+  "labels_changed": 0,
+  "normalization_states_unchanged": 18,
+  "output_hash_tolerance": "exact little-endian C-order float32 bytes",
+  "local_moment_test_absolute_tolerance": 1e-09,
+  "float32_formula_absolute_tolerance": 6e-08,
+  "runtime_seconds": 331.0193735000212,
+  "peak_traced_mib": 245.91081047058105
+}

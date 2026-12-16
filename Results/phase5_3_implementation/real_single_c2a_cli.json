@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "RUN.py",
+    "--mode",
+    "preprocess-contrast",
+    "--config",
+    "Configuration/base_config.yaml",
+    "--pipeline",
+    "C2A_clahe_grid2x2_clip2"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 132.03698770003393
+}

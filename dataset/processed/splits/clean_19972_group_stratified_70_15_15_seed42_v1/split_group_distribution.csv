@@ -1,0 +1,4 @@
+partition,sample_count,target_sample_count,sample_share_pct,total_groups,singleton_groups,multi_member_groups,mixed_class_groups,mixed_binary_groups,largest_group_size
+train,13965,13980,69.9229,13964,13963,1,1,1,2
+validation,3005,2996,15.0461,2999,2994,5,1,1,3
+test,3002,2996,15.031,2996,2990,6,2,2,2

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "Tests.test_preprocessing_and_features",
+    "Tests.test_phase5_1_preprocessing.TestPhase51PreprocessingFoundation.test_01_phase_guards_and_locked_future_subpackages",
+    "Tests.test_phase5_2_normalization.TestPhase52NormalizationAlgorithms.test_03_phase_guard_and_forbidden_config_locks",
+    "Tests.test_phase5_3_contrast.TestContrastMath",
+    "Tests.test_phase5_4_noise_reduction.TestNoiseMath",
+    "-v"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 63.714367800042965,
+  "tests_discovered": 39,
+  "runner_seconds": 50.325,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 39
+}

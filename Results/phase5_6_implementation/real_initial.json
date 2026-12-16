@@ -1,0 +1,444 @@
+{
+  "phase": "5.6",
+  "pipeline_results": [
+    {
+      "pipeline_id": "R1_bright_p95_v1",
+      "output_representation": {
+        "shape": [
+          40,
+          24
+        ],
+        "channels": 1,
+        "dtype": "bool",
+        "intensity_scale": "binary_candidate",
+        "representation_type": "candidate_mask",
+        "ground_truth": false
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "preprocessing_fingerprint": "7c00f2730aeaf204854156620dbf6549554f8d0af400bee020e4a11403211b32",
+      "pipeline_fingerprint": "5f550895117797b72b06736ec65882d3cb51b160a8e2d622ed6e16a3b24271f8",
+      "runtime_seconds": 76.74887900007889,
+      "peak_memory_mb": 245.96854400634766,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1",
+      "diagnostics": {
+        "training_only": true,
+        "polarity": "bright",
+        "samples": 13965,
+        "mean_coverage": 0.04173230695787086,
+        "empty_fraction": 0.0017185821697099893,
+        "mean_components_4": 2.717722878625134,
+        "mean_components_8": 2.5753669889008233,
+        "multiple_component_fraction": 0.7234514858575009,
+        "small_components_retained": 13279,
+        "constant_inputs": 0
+      },
+      "independent_verification": {
+        "status": "PASS",
+        "mask_outputs": 16970,
+        "exact_reference_hashes": 16970,
+        "component_label_outputs": 33940,
+        "exact_component_references": 33940,
+        "exact_repeatability_checks": 16970,
+        "maximum_mask_error": 0,
+        "real_localization_metrics": 0
+      },
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\artifact_checksums.json"
+      ],
+      "invalid_outputs_count": 0,
+      "reused_verified_artifacts": false,
+      "status": "COMPLETED_AND_VERIFIED"
+    },
+    {
+      "pipeline_id": "R2_dark_p5_v1",
+      "output_representation": {
+        "shape": [
+          40,
+          24
+        ],
+        "channels": 1,
+        "dtype": "bool",
+        "intensity_scale": "binary_candidate",
+        "representation_type": "candidate_mask",
+        "ground_truth": false
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "preprocessing_fingerprint": "86d2b82b498d1af316a117c84ed6e53c217386b6bbf4f1d63e66b67e355378f8",
+      "pipeline_fingerprint": "501ce142f76e692d797d52247fc18aea9b0ac1a699068f6d2ccad32dfcfcbd49",
+      "runtime_seconds": 75.61770669999532,
+      "peak_memory_mb": 245.96854400634766,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1",
+      "diagnostics": {
+        "training_only": true,
+        "polarity": "dark",
+        "samples": 13965,
+        "mean_coverage": 0.047276823009905725,
+        "empty_fraction": 7.160759040458288e-05,
+        "mean_components_4": 3.602721088435374,
+        "mean_components_8": 3.5873970640887936,
+        "multiple_component_fraction": 0.8237021124239169,
+        "small_components_retained": 19919,
+        "constant_inputs": 0
+      },
+      "independent_verification": {
+        "status": "PASS",
+        "mask_outputs": 16970,
+        "exact_reference_hashes": 16970,
+        "component_label_outputs": 33940,
+        "exact_component_references": 33940,
+        "exact_repeatability_checks": 16970,
+        "maximum_mask_error": 0,
+        "real_localization_metrics": 0
+      },
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R2_dark_p5_v1\\artifact_checksums.json"
+      ],
+      "invalid_outputs_count": 0,
+      "reused_verified_artifacts": false,
+      "status": "COMPLETED_AND_VERIFIED"
+    },
+    {
+      "pipeline_id": "R3_positive_local_median9_v1",
+      "output_representation": {
+        "shape": [
+          40,
+          24
+        ],
+        "channels": 1,
+        "dtype": "bool",
+        "intensity_scale": "binary_candidate",
+        "representation_type": "candidate_mask",
+        "ground_truth": false
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "preprocessing_fingerprint": "4ab7c8891d6d6dbf53339219f6bf04989bfae45fa1e247865dbe97ed5a99d7cc",
+      "pipeline_fingerprint": "58d017b03c8045bdac38a5239512a7b59369d38a93c42cd0c832187fbc1fd6d6",
+      "runtime_seconds": 139.48130009998567,
+      "peak_memory_mb": 245.96854400634766,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1",
+      "diagnostics": {
+        "training_only": true,
+        "polarity": "bright",
+        "samples": 13965,
+        "mean_coverage": 0.01592045590165891,
+        "empty_fraction": 0.3133548156104547,
+        "mean_components_4": 1.9724310776942355,
+        "mean_components_8": 1.8993197278911564,
+        "multiple_component_fraction": 0.45041174364482633,
+        "small_components_retained": 13786,
+        "constant_inputs": 0
+      },
+      "independent_verification": {
+        "status": "PASS",
+        "mask_outputs": 16970,
+        "exact_reference_hashes": 16970,
+        "component_label_outputs": 33940,
+        "exact_component_references": 33940,
+        "exact_repeatability_checks": 16970,
+        "maximum_mask_error": 0,
+        "real_localization_metrics": 0
+      },
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R3_positive_local_median9_v1\\artifact_checksums.json"
+      ],
+      "invalid_outputs_count": 0,
+      "reused_verified_artifacts": false,
+      "status": "COMPLETED_AND_VERIFIED"
+    },
+    {
+      "pipeline_id": "R4_negative_local_median9_v1",
+      "output_representation": {
+        "shape": [
+          40,
+          24
+        ],
+        "channels": 1,
+        "dtype": "bool",
+        "intensity_scale": "binary_candidate",
+        "representation_type": "candidate_mask",
+        "ground_truth": false
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "preprocessing_fingerprint": "985e96283a1084f702aca25414746b318cfdf223cfe0bf1241fa69b2618822c6",
+      "pipeline_fingerprint": "c603f63dc1c35ac3e0608c157d51258d134147826669bdea47623ba620beba45",
+      "runtime_seconds": 137.12400800001342,
+      "peak_memory_mb": 245.96854400634766,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1",
+      "diagnostics": {
+        "training_only": true,
+        "polarity": "dark",
+        "samples": 13965,
+        "mean_coverage": 0.06419172932330827,
+        "empty_fraction": 0.05449337629788758,
+        "mean_components_4": 4.849982098102399,
+        "mean_components_8": 4.825492302184031,
+        "multiple_component_fraction": 0.8654493376297887,
+        "small_components_retained": 32586,
+        "constant_inputs": 0
+      },
+      "independent_verification": {
+        "status": "PASS",
+        "mask_outputs": 16970,
+        "exact_reference_hashes": 16970,
+        "component_label_outputs": 33940,
+        "exact_component_references": 33940,
+        "exact_repeatability_checks": 16970,
+        "maximum_mask_error": 0,
+        "real_localization_metrics": 0
+      },
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R4_negative_local_median9_v1\\artifact_checksums.json"
+      ],
+      "invalid_outputs_count": 0,
+      "reused_verified_artifacts": false,
+      "status": "COMPLETED_AND_VERIFIED"
+    },
+    {
+      "pipeline_id": "R5_otsu_high_partition_v1",
+      "output_representation": {
+        "shape": [
+          40,
+          24
+        ],
+        "channels": 1,
+        "dtype": "bool",
+        "intensity_scale": "binary_candidate",
+        "representation_type": "candidate_mask",
+        "ground_truth": false
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "preprocessing_fingerprint": "bd3a0f7d8c2403b390f76ac3ea29566c6cc2d2cc7475a2c0b33a003042d19443",
+      "pipeline_fingerprint": "3edab2a1999e255c7b575314f5e272e8e7fba9f28b800526ab4e330523e393f3",
+      "runtime_seconds": 143.4396969000809,
+      "peak_memory_mb": 245.96854400634766,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1",
+      "diagnostics": {
+        "training_only": true,
+        "polarity": "high_intensity_partition",
+        "samples": 13965,
+        "mean_coverage": 0.6806627431674424,
+        "empty_fraction": 0.0,
+        "mean_components_4": 1.3414965986394558,
+        "mean_components_8": 1.3172216254923022,
+        "multiple_component_fraction": 0.2117436448263516,
+        "small_components_retained": 2396,
+        "constant_inputs": 0
+      },
+      "independent_verification": {
+        "status": "PASS",
+        "mask_outputs": 16970,
+        "exact_reference_hashes": 16970,
+        "component_label_outputs": 33940,
+        "exact_component_references": 33940,
+        "exact_repeatability_checks": 16970,
+        "maximum_mask_error": 0,
+        "real_localization_metrics": 0
+      },
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R5_otsu_high_partition_v1\\artifact_checksums.json"
+      ],
+      "invalid_outputs_count": 0,
+      "reused_verified_artifacts": false,
+      "status": "COMPLETED_AND_VERIFIED"
+    },
+    {
+      "pipeline_id": "R6B_white_tophat_candidates_v1",
+      "output_representation": {
+        "shape": [
+          40,
+          24
+        ],
+        "channels": 1,
+        "dtype": "bool",
+        "intensity_scale": "binary_candidate",
+        "representation_type": "candidate_mask",
+        "ground_truth": false
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "preprocessing_fingerprint": "7f88be33880c98ebac5623815d2ac4e11966b7b83605e869cd9ca9a46a32bae3",
+      "pipeline_fingerprint": "b777e49a583e1ca9edbc56f5d39b7e11be1b5d0892741bf8df114b242ec78119",
+      "runtime_seconds": 99.41089900000952,
+      "peak_memory_mb": 245.96854400634766,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1",
+      "diagnostics": {
+        "training_only": true,
+        "polarity": "bright",
+        "samples": 13965,
+        "mean_coverage": 0.2312685732187612,
+        "empty_fraction": 0.004296455424274973,
+        "mean_components_4": 11.65392051557465,
+        "mean_components_8": 10.81016827783745,
+        "multiple_component_fraction": 0.9907626208378089,
+        "small_components_retained": 80734,
+        "constant_inputs": 0
+      },
+      "independent_verification": {
+        "status": "PASS",
+        "mask_outputs": 16970,
+        "exact_reference_hashes": 16970,
+        "component_label_outputs": 33940,
+        "exact_component_references": 33940,
+        "exact_repeatability_checks": 16970,
+        "maximum_mask_error": 0,
+        "real_localization_metrics": 0
+      },
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6B_white_tophat_candidates_v1\\artifact_checksums.json"
+      ],
+      "invalid_outputs_count": 0,
+      "reused_verified_artifacts": false,
+      "status": "COMPLETED_AND_VERIFIED"
+    },
+    {
+      "pipeline_id": "R6D_black_tophat_candidates_v1",
+      "output_representation": {
+        "shape": [
+          40,
+          24
+        ],
+        "channels": 1,
+        "dtype": "bool",
+        "intensity_scale": "binary_candidate",
+        "representation_type": "candidate_mask",
+        "ground_truth": false
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "preprocessing_fingerprint": "988f2a9653194c016630086be8cf0692f5491a3045245b9bb1eba408c51f65fd",
+      "pipeline_fingerprint": "c2749f159eac3837f2d8f0c722c08a0e630162d012904a62c8b77d3ce51a21fb",
+      "runtime_seconds": 100.22116610000376,
+      "peak_memory_mb": 245.96854400634766,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1",
+      "diagnostics": {
+        "training_only": true,
+        "polarity": "dark",
+        "samples": 13965,
+        "mean_coverage": 0.34921530015514973,
+        "empty_fraction": 0.0,
+        "mean_components_4": 6.101539563193699,
+        "mean_components_8": 5.621482277121375,
+        "multiple_component_fraction": 0.931328320802005,
+        "small_components_retained": 40710,
+        "constant_inputs": 0
+      },
+      "independent_verification": {
+        "status": "PASS",
+        "mask_outputs": 16970,
+        "exact_reference_hashes": 16970,
+        "component_label_outputs": 33940,
+        "exact_component_references": 33940,
+        "exact_repeatability_checks": 16970,
+        "maximum_mask_error": 0,
+        "real_localization_metrics": 0
+      },
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\R6D_black_tophat_candidates_v1\\artifact_checksums.json"
+      ],
+      "invalid_outputs_count": 0,
+      "reused_verified_artifacts": false,
+      "status": "COMPLETED_AND_VERIFIED"
+    }
+  ],
+  "total_image_transformations": 118790,
+  "total_transformation_coverage": 118790,
+  "reused_pipeline_count": 0,
+  "synthetic_transformations": 133,
+  "runtime_seconds": 1023.8745192999486,
+  "peak_memory_mb": 245.96854400634766,
+  "comparison_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison",
+  "comparison_fingerprint": "9054321397a237c75c050c491e666c155d0fdaa96467f625ff7709d683faf5ae",
+  "generated_visualizations": [
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\01_training_all_classes_candidates.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\04_synthetic_candidate_controls.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\02_training_candidate_summary.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\03_training_class_coverage.png"
+  ],
+  "test_images_accessed": 0,
+  "fitted_states_count": 0,
+  "status": "COMPLETED_AND_VERIFIED",
+  "errors": [],
+  "warnings": []
+}

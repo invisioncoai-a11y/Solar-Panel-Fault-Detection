@@ -1,0 +1,11 @@
+experiment_id,experiment_name,target_phase,focus,execution_status
+E0,Leakage Audit Benchmark,4,clean_19972 vs raw_20000,COMPLETE_AND_VERIFIED
+E1,Raw-Pixel Classical Baselines,6,F1_raw_960,PARTIALLY_COMPLETED_6_OF_10
+E2,Domain-Specific Feature Baselines,7,F_all_core,DEFERRED_TO_TRAINING_MACHINE
+E3,Preprocessing Ablation Study,7,P0..P4,DEFERRED_TO_TRAINING_MACHINE
+E4,Feature Group & Subspace Ablation,7,LOGO + MI/PCA/LDA,DEFERRED_TO_TRAINING_MACHINE
+E5,Class Imbalance Compensation Study,7,None vs Weights vs Focal vs TrainFold-SMOTE,DEFERRED_TO_TRAINING_MACHINE
+E6,Native-Resolution Deep Learning Study,8,PVNativeCNN 1x40x24,DEFERRED_TO_TRAINING_MACHINE
+E7,Resolution & Transfer Learning Study,8,Native vs 224x224 Warp vs Aspect-Pad,DEFERRED_TO_TRAINING_MACHINE
+E8,Full Cross-Paradigm Unified Comparison,9,Bootstrap CIs + McNemar + Pareto,LOCKED_REQUIRES_FREEZE_E8
+E9,Optional Ensemble & Hybrid Fusion Study,9,SoftVote / Hybrid,DEFERRED_TO_TRAINING_MACHINE

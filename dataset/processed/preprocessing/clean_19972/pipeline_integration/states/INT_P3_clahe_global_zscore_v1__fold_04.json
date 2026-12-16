@@ -1,0 +1,35 @@
+{
+  "pipeline_id": "INT_P3_clahe_global_zscore_v1",
+  "research_alias": "P3",
+  "requires_fitting": true,
+  "fit_scope": "train_only",
+  "output_shape": [
+    40,
+    24
+  ],
+  "output_channels": 1,
+  "channel_mode": "gray_1ch",
+  "fit_scope_token": {
+    "fit_scope": "cv_fold_train_only",
+    "population_fingerprint": "1bddcc6e707dd1924560c239dd5e50713a410dd87c47ce169a1ad3cf254a27c3",
+    "sample_count": 11171,
+    "cv_fold_id": 4
+  },
+  "branches": [
+    {
+      "branch_name": "main",
+      "fitted_params": {
+        "1": {
+          "mean": 0.7699734335036323,
+          "std": 0.17618468329242795,
+          "eps": 1e-08,
+          "ddof": 0,
+          "fallback_zero": false,
+          "pixel_count": 10724160,
+          "image_count": 11171
+        }
+      }
+    }
+  ],
+  "state_fingerprint": "d56071104ed653c3b124d0331e46c489005f88a131b996eeff18dda60ce1a2e1"
+}

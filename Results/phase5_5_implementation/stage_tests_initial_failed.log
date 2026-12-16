@@ -1,0 +1,50 @@
+test_all_independent_fixture_outputs (Tests.test_phase5_5_background.TestBackgroundIntegration.test_all_independent_fixture_outputs) ... ok
+test_cli_standalone_reuse (Tests.test_phase5_5_background.TestBackgroundIntegration.test_cli_standalone_reuse) ... [Phase 5.5] Verifying original sources and all 25 previous pipeline bundles...
+[Phase 5.5] B1A_gaussian_k9_sigma2_v1: verified reuse, zero new transformations.
+ok
+test_configuration_safeguards_and_no_chaining (Tests.test_phase5_5_background.TestBackgroundIntegration.test_configuration_safeguards_and_no_chaining) ... ok
+test_corruption_and_incompatible_parameters_before_decode (Tests.test_phase5_5_background.TestBackgroundIntegration.test_corruption_and_incompatible_parameters_before_decode) ... ok
+test_coverage_figures_and_synthetic_isolation (Tests.test_phase5_5_background.TestBackgroundIntegration.test_coverage_figures_and_synthetic_isolation) ... ok
+test_incomplete_marker_repair_and_prior_artifacts (Tests.test_phase5_5_background.TestBackgroundIntegration.test_incomplete_marker_repair_and_prior_artifacts) ... FAIL
+test_reuse_no_decoding_and_immutable_files (Tests.test_phase5_5_background.TestBackgroundIntegration.test_reuse_no_decoding_and_immutable_files) ... ok
+test_test_access_and_source_labels_preserved (Tests.test_phase5_5_background.TestBackgroundIntegration.test_test_access_and_source_labels_preserved) ... ok
+test_all_previous_definitions_and_hash_bound_sources_frozen (Tests.test_phase5_5_background.TestBackgroundMath.test_all_previous_definitions_and_hash_bound_sources_frozen) ... ok
+test_constant_images (Tests.test_phase5_5_background.TestBackgroundMath.test_constant_images) ... ok
+test_descriptive_metrics_keep_signed_polarity (Tests.test_phase5_5_background.TestBackgroundMath.test_descriptive_metrics_keep_signed_polarity) ... ok
+test_explicit_reflection_at_all_borders (Tests.test_phase5_5_background.TestBackgroundMath.test_explicit_reflection_at_all_borders) ... ok
+test_gaussian_impulse_formula (Tests.test_phase5_5_background.TestBackgroundMath.test_gaussian_impulse_formula) ... ok
+test_gaussian_normalized_coefficients (Tests.test_phase5_5_background.TestBackgroundMath.test_gaussian_normalized_coefficients) ... ok
+test_import_order (Tests.test_phase5_5_background.TestBackgroundMath.test_import_order) ... ok
+test_independent_reference_random_and_constructed (Tests.test_phase5_5_background.TestBackgroundMath.test_independent_reference_random_and_constructed) ... ok
+test_input_immutable_and_exact_repeatability (Tests.test_phase5_5_background.TestBackgroundMath.test_input_immutable_and_exact_repeatability) ... ok
+test_median_exact_order_statistic (Tests.test_phase5_5_background.TestBackgroundMath.test_median_exact_order_statistic) ... ok
+test_morphological_anti_extensive_and_extensive (Tests.test_phase5_5_background.TestBackgroundMath.test_morphological_anti_extensive_and_extensive) ... ok
+test_plane_removes_exact_affine_surface (Tests.test_phase5_5_background.TestBackgroundMath.test_plane_removes_exact_affine_surface) ... ok
+test_plane_residual_orthogonality (Tests.test_phase5_5_background.TestBackgroundMath.test_plane_residual_orthogonality) ... ok
+test_reconstruction_for_every_fixture (Tests.test_phase5_5_background.TestBackgroundMath.test_reconstruction_for_every_fixture) ... ok
+test_reject_wrong_inputs_and_invalid_parameters (Tests.test_phase5_5_background.TestBackgroundMath.test_reject_wrong_inputs_and_invalid_parameters) ... ok
+test_requested_phase_authorization_and_later_locks (Tests.test_phase5_5_background.TestBackgroundMath.test_requested_phase_authorization_and_later_locks) ... [PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.9 are approved; generic Phase 5 and Phases 6-13 remain locked. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7', '5.8', '5.9'].
+ok
+test_signed_values_not_clipped_or_normalized (Tests.test_phase5_5_background.TestBackgroundMath.test_signed_values_not_clipped_or_normalized) ... ok
+test_six_arms_five_families_and_native_metadata (Tests.test_phase5_5_background.TestBackgroundMath.test_six_arms_five_families_and_native_metadata) ... ok
+test_synthetic_protocol_counts_and_large_pattern_loss (Tests.test_phase5_5_background.TestBackgroundMath.test_synthetic_protocol_counts_and_large_pattern_loss) ... ok
+test_tophat_polarity_and_duality (Tests.test_phase5_5_background.TestBackgroundMath.test_tophat_polarity_and_duality) ... ok
+
+======================================================================
+FAIL: test_incomplete_marker_repair_and_prior_artifacts (Tests.test_phase5_5_background.TestBackgroundIntegration.test_incomplete_marker_repair_and_prior_artifacts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "A:\first semester 2027\pattern recognition\project\Tests\test_phase5_5_background.py", line 186, in test_incomplete_marker_repair_and_prior_artifacts
+    self.assertEqual(p.read_bytes(),original)
+AssertionError: b'{\n[681 chars]n": "b2ae6f692d1cb22c9699d189d158c5d405da9e5f0[766 chars]n}\n' != b'{\n[681 chars]n": "e6427925ad4edc2deaa2ebc7c6fb36b82c0e84904[766 chars]n}\n'
+
+----------------------------------------------------------------------
+Ran 28 tests in 308.478s
+
+FAILED (failures=1)
+PHASE 5.5 INDEPENDENT BACKGROUND CORRECTION
+Status: COMPLETED_AND_VERIFIED
+Configurations: 1; coverage: 312; new: 0; reused: 1
+Synthetic outputs: 0; test decodes: 0; dataset fits: 0
+Runtime: 21.698s; peak Python-traced memory: 21.567 MiB
+Artifacts: C:\Users\seyas\AppData\Local\Temp\tmpoj25jrln\dataset\processed\preprocessing\clean_19972\background_correction_comparison\selected\B1A_gaussian_k9_sigma2_v1

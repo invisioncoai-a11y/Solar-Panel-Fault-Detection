@@ -1,0 +1,9 @@
+{
+  "zero_exact_duplicate_leakage": true,
+  "zero_similarity_group_leakage_outer": true,
+  "zero_similarity_group_leakage_cv": true,
+  "zero_excluded_samples_in_splits": true,
+  "zero_outer_val_or_test_in_cv": true,
+  "accepted_similarity_edges_preserved": true,
+  "passed": true
+}

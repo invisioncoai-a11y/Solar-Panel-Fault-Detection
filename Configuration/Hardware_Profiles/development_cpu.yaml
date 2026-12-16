@@ -1,0 +1,15 @@
+profile_name: "development_cpu"
+mode: "development"
+production_training_enabled: false
+full_experiments_enabled: false
+final_test_evaluation_enabled: false
+allow_pretrained_downloads: false
+device: "cpu"
+require_cuda: false
+amp_mixed_precision: false
+pin_memory: false
+classical_n_jobs: 2
+blas_threads: 2
+dl_batch_size: 16
+dl_num_workers: 0
+notes: "Default safe development workstation profile. Blocks production training, HPO, and test evaluation."

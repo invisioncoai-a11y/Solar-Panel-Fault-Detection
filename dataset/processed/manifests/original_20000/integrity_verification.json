@@ -1,0 +1,31 @@
+{
+  "archive_annotation_member": "InfraredSolarModules/module_metadata.json",
+  "archive_annotation_bytes": 1559444,
+  "extracted_annotation_bytes": 1559444,
+  "archive_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+  "extracted_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+  "binary_equal": true,
+  "utf8_valid": true,
+  "archive_has_bom": false,
+  "extracted_has_bom": false,
+  "archive_line_endings": {
+    "crlf": 0,
+    "lf": 0,
+    "cr": 0
+  },
+  "extracted_line_endings": {
+    "crlf": 0,
+    "lf": 0,
+    "cr": 0
+  },
+  "json_parse_valid": true,
+  "semantic_json_equal": true,
+  "comparison_outcome": "BYTE_IDENTICAL",
+  "archive_image_count": 20000,
+  "matched_image_count": 20000,
+  "mismatched_images_count": 0,
+  "missing_extracted_images_count": 0,
+  "duplicate_json_keys_count": 0,
+  "images_without_annotations_count": 0,
+  "annotations_without_images_count": 0
+}

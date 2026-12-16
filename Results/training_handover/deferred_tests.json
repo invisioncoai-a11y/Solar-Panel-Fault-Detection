@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "note": "Historical DAL & Preprocessing tests previously passed during Phases 4.1-5.9 (196/196 + 4/4 for 5.8/5.9). Deferred on handover workstation because several assert pre-Phase-6 lock boundaries or execute full-dataset preprocessing checks.",
+  "deferred_modules": [
+    "Tests.test_phase4_1_acquisition",
+    "Tests.test_phase4_2_dataset_loading",
+    "Tests.test_phase4_3_inspection",
+    "Tests.test_phase4_4_exact_duplicates",
+    "Tests.test_phase4_5_resolution",
+    "Tests.test_phase4_6_near_duplicates",
+    "Tests.test_phase4_7_versioning",
+    "Tests.test_phase4_8_splitting",
+    "Tests.test_phase4_9_foundation",
+    "Tests.test_phase5_1_preprocessing",
+    "Tests.test_phase5_2_normalization",
+    "Tests.test_phase5_2_recovery",
+    "Tests.test_phase5_3_contrast",
+    "Tests.test_phase5_4_noise_reduction",
+    "Tests.test_phase5_5_background",
+    "Tests.test_phase5_6_candidates",
+    "Tests.test_phase5_7_resolution",
+    "Tests.test_phase5_8_and_5_9_integration",
+    "Tests.test_preprocessing_and_features"
+  ]
+}

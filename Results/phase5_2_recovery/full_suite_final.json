@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "Tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 1404.8217397000408,
+  "tests_discovered": 65,
+  "runner_seconds": 1401.492,
+  "log": "Results\\phase5_2_recovery\\full_suite_final.log",
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 65
+}

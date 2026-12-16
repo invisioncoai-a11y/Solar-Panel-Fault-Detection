@@ -1,0 +1,7 @@
+experiment_id: "E9"
+experiment_name: "Optional Ensemble & Hybrid Fusion Study"
+target_phase: 9
+focus: "SoftVote / Hybrid"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

@@ -1,0 +1,184 @@
+{
+  "configurations": {
+    "B1A_gaussian_k9_sigma2_v1": {
+      "description": "Independent native gaussian_background_subtract",
+      "authorized_phase": "5.5",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "signed_residual_DN",
+      "steps": [
+        {
+          "op": "gaussian_background_subtract",
+          "op_id": "OP-16G",
+          "op_version": "1.0.0",
+          "kernel_size": 9,
+          "sigma": 2.0,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "B1B_gaussian_k15_sigma3_v1": {
+      "description": "Independent native gaussian_background_subtract",
+      "authorized_phase": "5.5",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "signed_residual_DN",
+      "steps": [
+        {
+          "op": "gaussian_background_subtract",
+          "op_id": "OP-16G",
+          "op_version": "1.0.0",
+          "kernel_size": 15,
+          "sigma": 3.0,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "B2_median_k9_v1": {
+      "description": "Independent native median_background_subtract",
+      "authorized_phase": "5.5",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "signed_residual_DN",
+      "steps": [
+        {
+          "op": "median_background_subtract",
+          "op_id": "OP-16M",
+          "op_version": "1.0.0",
+          "window_size": 9,
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "B3_white_tophat_square7_v1": {
+      "description": "Independent native square_white_tophat",
+      "authorized_phase": "5.5",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "relative_bright_DN",
+      "steps": [
+        {
+          "op": "square_white_tophat",
+          "op_id": "OP-17W",
+          "op_version": "1.0.0",
+          "size": 7,
+          "footprint": "full_square",
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "B4_black_tophat_square7_v1": {
+      "description": "Independent native square_black_tophat",
+      "authorized_phase": "5.5",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "relative_dark_DN",
+      "steps": [
+        {
+          "op": "square_black_tophat",
+          "op_id": "OP-17B",
+          "op_version": "1.0.0",
+          "size": 7,
+          "footprint": "full_square",
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "B5_plane_first_order_v1": {
+      "description": "Independent native plane_background_subtract",
+      "authorized_phase": "5.5",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "signed_residual_DN",
+      "steps": [
+        {
+          "op": "plane_background_subtract",
+          "op_id": "OP-16P",
+          "op_version": "1.0.0",
+          "order": 1,
+          "coordinates": "centered_unit",
+          "solver": "lstsq",
+          "boundary": "reflect",
+          "precision": "float64",
+          "output_dtype": "float32"
+        }
+      ]
+    }
+  },
+  "synthetic_protocol": {
+    "enabled": true,
+    "protocol": "background_native_v1"
+  },
+  "reference_absolute_tolerance_dn": 3.1e-05,
+  "reference_relative_tolerance": 0,
+  "native_output_shape": [
+    40,
+    24
+  ],
+  "morphological_footprint": "full square, 49 active sites, centered anchor, one erosion+dilation or dilation+erosion",
+  "boundary": "OpenCV BORDER_REFLECT; SciPy reflect; NumPy symmetric, including edge pixel at every primitive",
+  "plane_solver": "per-image numpy.linalg.lstsq with centered [-1,1] coordinates; independent analytic centered-grid projection",
+  "sources": [
+    "https://docs.opencv.org/4.13.0/d4/d86/group__imgproc__filter.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.grey_opening.html",
+    "https://numpy.org/doc/stable/reference/generated/numpy.linalg.lstsq.html"
+  ]
+}

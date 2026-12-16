@@ -1,0 +1,7 @@
+experiment_id: "E3"
+experiment_name: "Preprocessing Ablation Study"
+target_phase: 7
+focus: "P0..P4"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

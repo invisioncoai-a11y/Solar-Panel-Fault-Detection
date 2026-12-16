@@ -1,0 +1,35 @@
+search_date,database,query,records_returned,http_status,notes
+2026-12-02,OpenAlex,InfraredSolarModules,25,200,API query (2020-2026)
+2026-12-02,OpenAlex,Infrared Solar Module Dataset for Anomaly Detection,25,200,API query (2020-2026)
+2026-12-02,OpenAlex,Raptor Maps photovoltaic infrared,25,200,API query (2020-2026)
+2026-12-02,OpenAlex,Raptor Maps solar module anomaly,25,200,API query (2020-2026)
+2026-12-02,OpenAlex,photovoltaic anomaly classification 20000 thermal,25,200,API query (2020-2026)
+2026-12-02,OpenAlex,photovoltaic fault classification 24 40 infrared,25,200,API query (2020-2026)
+2026-12-02,OpenAlex,solar panel infrared anomaly classification Cell-Multi Diode-Multi,25,200,API query (2020-2026)
+2026-12-02,OpenAlex,photovoltaic thermography Offline-Module Vegetation Soiling,25,200,API query (2020-2026)
+2026-12-02,Crossref,InfraredSolarModules,0,200,API query (2020-2026)
+2026-12-02,Crossref,Infrared Solar Module Dataset for Anomaly Detection,25,200,API query (2020-2026)
+2026-12-02,Crossref,Raptor Maps infrared solar module,25,200,API query (2020-2026)
+2026-12-02,Crossref,photovoltaic fault infrared 24x40,25,200,API query (2020-2026)
+2026-12-02,Crossref,solar module anomaly detection 20000 infrared,25,200,API query (2020-2026)
+2026-12-02,arXiv,"all:""InfraredSolarModules""",1,200,API query (2020-2026)
+2026-12-02,arXiv,"all:""Raptor Maps"" AND all:solar",0,200,API query (2020-2026)
+2026-12-02,arXiv,"all:""Infrared Solar Module Dataset""",0,200,API query (2020-2026)
+2026-12-02,arXiv,"all:photovoltaic AND all:infrared AND all:""anomaly"" AND all:""20000""",0,200,API query (2020-2026)
+2026-12-02,arXiv,"all:solar AND all:thermal AND all:""24"" AND all:""40""",21,200,API query (2020-2026)
+2026-12-02,Semantic Scholar,InfraredSolarModules,0,429,API query (2020-2026)
+2026-12-02,Semantic Scholar,Infrared Solar Module Dataset for Anomaly Detection,0,429,API query (2020-2026)
+2026-12-02,Semantic Scholar,Raptor Maps solar infrared,0,429,API query (2020-2026)
+2026-12-02,Semantic Scholar,photovoltaic anomaly classification 20000 infrared,25,200,API query (2020-2026)
+2026-12-02,OpenAlex Fulltext,fulltext.search:InfraredSolarModules,29,200,Targeted fulltext/web verification search
+2026-12-02,OpenAlex Fulltext,fulltext.search:RaptorMaps,18,200,Targeted fulltext/web verification search
+2026-12-02,OpenAlex Fulltext,fulltext.search:Diode-Multi,50,200,Targeted fulltext/web verification search
+2026-12-02,OpenAlex Fulltext,fulltext.search:Offline-Module,50,200,Targeted fulltext/web verification search
+2026-12-02,OpenAlex Fulltext,"fulltext.search:""Infrared Solar Module Dataset for Anomaly Detection""",39,200,Targeted fulltext/web verification search
+2026-12-02,OpenAlex Fulltext,"fulltext.search:""24"" ""40"" ""No-Anomaly"" ""Cell-Multi""",50,200,Targeted fulltext/web verification search
+2026-12-02,OpenAlex Expanded,SolarAttnNet / LIRNet / UDenseNet / SlantNet / 24x40 targeted queries,150,200,Targeted fulltext/web verification search
+2026-12-02,Web Search,"""InfraredSolarModules"" classification accuracy F1 2020..2026",10,200,Targeted fulltext/web verification search
+2026-12-02,Web Search,"""InfraredSolarModules"" SVM Random Forest HOG LBP GLCM ResNet ViT",10,200,Targeted fulltext/web verification search
+2026-12-02,Web Search,"""InfraredSolarModules"" duplicate data leakage imbalance SMOTE Focal Loss",10,200,Targeted fulltext/web verification search
+2026-12-02,Web Search,"""solar-inspect"" ""InfraredSolarModules"" cosine similarity github",7,200,Targeted fulltext/web verification search
+2026-12-02,Web Search,Alves 2021 Renewable Energy & Korkmaz Acikgoz 2022 EAAI metadata check,6,200,Targeted fulltext/web verification search

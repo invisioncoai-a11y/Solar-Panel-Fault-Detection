@@ -1,0 +1,8 @@
+N1_fixed_scale: 16,970 exact reference hashes verified
+N2_image_minmax: 16,970 exact reference hashes verified
+N3_image_zscore: 16,970 exact reference hashes verified
+N4_global_zscore: 16,970 exact reference hashes verified
+N5_global_robust: 16,970 exact reference hashes verified
+N6_global_percentile: 16,970 exact reference hashes verified
+N7_image_percentile: 16,970 exact reference hashes verified
+PASS: 118,790 output hashes; 18 fitted states; 0 test decodes

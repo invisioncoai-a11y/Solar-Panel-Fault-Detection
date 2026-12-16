@@ -1,0 +1,14 @@
+module_id,target_module,acceptance_criterion,verification_method,blocking_phase
+AC-01,Utilities/phase_guard.py,Blocks execution of unapproved phases 4+ with explicit PhaseLockError,"pytest Tests/test_architecture_contracts.py",Phase 3
+AC-02,Contracts/*,All 21 contracts instantiate cleanly with typed defaults & zero ML framework runtime coupling,"Import & roundtrip unit tests",Phase 3
+AC-03,DAL/duplicate_resolver.py,Correctly collapses 16 within-class exact pairs and excludes all 6 cross-class pairs (12 IDs) yielding exactly 19972 records,"test_dal_leakage_invariants.py",Phase 4
+AC-04,DAL/leakage_aware_splitter.py,Produces 70/15/15 splits with zero shared image_id group_id or sha256 across splits and class ratio tolerance <= 1.5%,"test_dal_leakage_invariants.py",Phase 4
+AC-05,DAL/preprocessing_ops.py,OP-01..OP-18 produce exact shapes/dtypes zero NaN/Inf on constant inputs and deterministic max_diff == 0,"test_preprocessing_and_features.py",Phase 5
+AC-06,DAL/preprocessing_pipeline.py,P1 global_zscore fits mean/std strictly on train split and leaves val/test frozen,"test_preprocessing_and_features.py",Phase 5
+AC-07,Feature_Engineering/*,Extracts exact 379-dim F_all_core with schema names and zero NaN/Inf; fits PCA/LDA/MI strictly on train,"test_preprocessing_and_features.py",Phase 5
+AC-08,Models/classical/*,Uniform fit/predict/predict_proba across LogReg/SVM/RF/KNN for both binary and 12-class tasks,"test_models_and_training.py",Phase 6
+AC-09,Models/deep_learning/*,PVNativeCNN accepts (B 1 40 24) and ResNet-18 accepts (B 3 224 224) with deterministic init and accurate param counts,"test_models_and_training.py",Phase 8
+AC-10,Training/*,Classical 5-fold SGKF isolates SMOTE/scaling inside folds; PyTorch trainer checkpoints best val Macro-F1,"Integration + synthetic overfit test",Phase 6 & 8
+AC-11,Evaluation/*,Analytical confusion matrix/Macro-F1 match manual check; Bootstrap CIs and McNemar Holm-Bonferroni pass sanity checks,"test_evaluation_metrics.py",Phase 6 & 9
+AC-12,Experiments/experiments_core.py,Executes E0..E9 reproducibly from YAML configs producing complete RunResult JSONs without mutating dataset/,"End-to-end dry/smoke run + dataset hash check",Phase 6..9
+AC-13,UI/ui_core.py,Reads saved Results/ strictly read-only; deleting UI/ leaves all CLI experiments runnable,"Import-isolation verification",Phase 11

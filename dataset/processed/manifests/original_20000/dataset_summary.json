@@ -1,0 +1,46 @@
+{
+  "dataset_name": "InfraredSolarModules",
+  "dataset_version": "original_20000",
+  "repository_url": "https://github.com/RaptorMaps/InfraredSolarModules",
+  "archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+  "annotation_file_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+  "total_records": 20000,
+  "valid_records": 20000,
+  "invalid_records": 0,
+  "native_grayscale_count": 20000,
+  "resolution_distribution": {
+    "24x40": 20000
+  },
+  "original_class_distribution": {
+    "Cell": 1877,
+    "Cell-Multi": 1288,
+    "Cracking": 940,
+    "Hot-Spot": 249,
+    "Hot-Spot-Multi": 246,
+    "Shadowing": 1056,
+    "Diode": 1499,
+    "Diode-Multi": 175,
+    "Vegetation": 1639,
+    "Soiling": 204,
+    "Offline-Module": 827,
+    "No-Anomaly": 10000
+  },
+  "binary_class_distribution": {
+    "Normal": 10000,
+    "Anomaly": 10000
+  },
+  "distribution_matches_expected": true,
+  "distribution_diffs": {},
+  "label_mapping_version": "ism_12class_v1",
+  "manifest_schema_version": "1.0.0",
+  "config_fingerprint": "caa19c8267f51e0861595cb51f01bfd88b17aaa8738b4d9af1caf90250f78c56",
+  "manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+  "acquisition_provenance": "mixed UAV and manned aircraft",
+  "known_limitations": [
+    "Non-radiometric 8-bit grayscale intensities [0, 255]; cannot convert to physical Celsius temperatures.",
+    "Low spatial resolution (24 x 40 px); upsampling does not recover physical information.",
+    "Mixed acquisition provenance (both UAV and manned aircraft); no farm, flight, GPS, or module IDs.",
+    "Upstream README class counts sum to 20,006 whereas actual archive/metadata contain 20,000 samples.",
+    "Contains 22 exact duplicate pairs (16 within-class, 6 cross-class conflicts) preserved unmodified in original_20000."
+  ]
+}

@@ -1,0 +1,656 @@
+project_name: "InfraredSolarModules_PatternRecognition"
+institution: "Yarmouk University"
+current_phase: "5.7"
+approved_phases: ["1", "2", "3", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9", "5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "5.8", "5.9"]
+default_seed: 42
+multi_seeds: [42, 102, 202]
+paths:
+  raw_dataset_dir: "dataset/InfraredSolarModules"
+  extracted_dir: "dataset/InfraredSolarModules/extracted"
+  inspection_reports_dir: "dataset/inspection_reports/InfraredSolarModules"
+  processed_dir: "dataset/processed"
+  results_dir: "Results"
+  logs_dir: "Logs"
+integrity:
+  expected_zip_sha256: "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e"
+  expected_raw_count: 20000
+  expected_clean_count: 19972
+dataset_acquisition:
+  dataset_name: "InfraredSolarModules"
+  dataset_source: "Raptor Maps (local archive and extracted copy)"
+  repository_url: "https://github.com/RaptorMaps/InfraredSolarModules"
+  dataset_root_path: "dataset/InfraredSolarModules"
+  archive_path: "dataset/InfraredSolarModules/2020-02-14_InfraredSolarModules.zip"
+  extracted_dataset_path: "dataset/InfraredSolarModules/extracted/InfraredSolarModules"
+  image_directory_path: "dataset/InfraredSolarModules/extracted/InfraredSolarModules/images"
+  annotation_file_path: "dataset/InfraredSolarModules/extracted/InfraredSolarModules/module_metadata.json"
+  expected_archive_sha256: "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e"
+  expected_dimensions:
+    width: 24
+    height: 40
+  expected_channels: 1
+  color_mode: "grayscale"
+  expected_image_format: "JPEG"
+  bit_depth: 8
+  expected_dtype: "uint8"
+  expected_image_count: 20000
+  expected_annotation_count: 20000
+  expected_normal_count: 10000
+  expected_anomaly_count: 10000
+  expected_num_classes: 12
+  class_taxonomy:
+    - "Cell"
+    - "Cell-Multi"
+    - "Cracking"
+    - "Hot-Spot"
+    - "Hot-Spot-Multi"
+    - "Shadowing"
+    - "Diode"
+    - "Diode-Multi"
+    - "Vegetation"
+    - "Soiling"
+    - "Offline-Module"
+    - "No-Anomaly"
+  modality: "non-radiometric infrared imagery"
+  acquisition_provenance: "mixed UAV and manned aircraft"
+  acquisition_status: "local_existing_unverified"
+  read_only_original_policy: true
+dataset_loading:
+  dataset_version: "original_20000"
+  manifest_output_dir: "dataset/processed/manifests/original_20000"
+  label_mapping_version: "ism_12class_v1"
+  manifest_schema_version: "1.0.0"
+  verify_archive_members: true
+  allow_incompatible_overwrite: false
+  expected_class_counts:
+    Cell: 1877
+    Cell-Multi: 1288
+    Cracking: 940
+    Hot-Spot: 249
+    Hot-Spot-Multi: 246
+    Shadowing: 1056
+    Diode: 1499
+    Diode-Multi: 175
+    Vegetation: 1639
+    Soiling: 204
+    Offline-Module: 827
+    No-Anomaly: 10000
+  known_limitations:
+    - "Non-radiometric 8-bit grayscale intensities [0, 255]; cannot convert to physical Celsius temperatures."
+    - "Low spatial resolution (24 x 40 px); upsampling does not recover physical information."
+    - "Mixed acquisition provenance (both UAV and manned aircraft); no farm, flight, GPS, or module IDs."
+    - "Upstream README class counts sum to 20,006 whereas actual archive/metadata contain 20,000 samples."
+    - "Contains 22 exact duplicate pairs (16 within-class, 6 cross-class conflicts) preserved unmodified in original_20000."
+dataset_inspection:
+  enabled: true
+  expected_dataset_version: "original_20000"
+  expected_archive_sha256: "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e"
+  expected_annotation_sha256: "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3"
+  expected_manifest_fingerprint: "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263"
+  manifest_dir: "dataset/processed/manifests/original_20000"
+  inspection_output_dir: "dataset/processed/inspection/original_20000"
+  strict_integrity_verification: true
+  random_seed: 42
+  generate_eda_visualizations: true
+  compute_spatial_statistics: true
+  compute_ordering_analysis: true
+  image_quality_thresholds:
+    constant_std_eps: 1.0e-6
+    black_max_pixel: 0
+    white_min_pixel: 255
+    low_contrast_rms_threshold: 5.0
+    low_contrast_michelson_threshold: 0.10
+    high_contrast_rms_threshold: 50.0
+    underexposure_mean_threshold: 50.0
+    overexposure_mean_threshold: 220.0
+    clipping_low_prop_threshold: 0.05
+    clipping_high_prop_threshold: 0.05
+    low_dynamic_range_threshold: 20
+    jpeg_blockiness_ratio_threshold: 2.0
+  pixel_statistics:
+    percentiles: [1, 5, 25, 50, 75, 95, 99]
+    histogram_bins: 256
+    progress_log_interval: 5000
+  visualization_settings:
+    variability_samples_per_class: 6
+    interclass_samples_per_class: 3
+    figure_dpi: 150
+    interpolation_for_thumbnails: "nearest"
+exact_duplicate_detection:
+  enabled: true
+  expected_dataset_version: "original_20000"
+  input_manifest_dir: "dataset/processed/manifests/original_20000"
+  output_report_dir: "dataset/processed/duplicate_audit/original_20000/exact"
+  enable_binary_hash_grouping: true
+  enable_pixel_hash_grouping: true
+  verify_exact_bytes: true
+  verify_exact_pixels: true
+  group_id_strategy: "canonical_hash_prefix"
+  representative_preview_strategy: "lowest_numeric_image_id"
+  enable_conflict_analysis: true
+  generate_visualizations: true
+  strict_integrity_verification: true
+  audit_only: true
+  allow_sample_deletion: false
+  allow_sample_exclusion: false
+  allow_annotation_modification: false
+  materialize_cleaned_dataset: false
+  visualization_settings:
+    random_seed: 42
+    same_class_examples_limit: 6
+    figure_dpi: 150
+exact_duplicate_resolution:
+  enabled: true
+  expected_dataset_version: "original_20000"
+  expected_manifest_fingerprint: "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263"
+  expected_duplicate_audit_fingerprint: "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7"
+  input_manifest_dir: "dataset/processed/manifests/original_20000"
+  input_duplicate_audit_dir: "dataset/processed/duplicate_audit/original_20000/exact"
+  output_decision_dir: "dataset/processed/cleaning_decisions/original_20000/exact"
+  policy_version: "ism_exact_cleaning_shared_v1"
+  same_class_representative_strategy: "lowest_original_numeric_image_id"
+  cross_class_quarantine_policy: "exclude_all_to_ambiguity_manifest"
+  cross_binary_quarantine_policy: "exclude_all_to_ambiguity_manifest"
+  shared_benchmark_policy: true
+  original_data_immutable: true
+  generate_visualizations: true
+  strict_integrity_verification: true
+  allow_file_deletion: false
+  allow_file_movement: false
+  allow_label_modification: false
+  allow_automatic_relabeling: false
+  enable_near_duplicate_resolution: false
+  materialize_cleaned_dataset: false
+  enable_dataset_splitting: false
+  enable_model_conflict_resolution: false
+  visualization_settings:
+    figure_dpi: 150
+near_duplicate_detection:
+  enabled: true
+  population_mode: "dual_original_and_eligible"
+  expected_dataset_version: "original_20000"
+  expected_manifest_fingerprint: "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263"
+  expected_duplicate_audit_fingerprint: "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7"
+  expected_cleaning_policy_fingerprint: "b0ad4780f6ec07e23838f0e67c53edf7fbcf9f271a239440da687b21cbe38578"
+  input_manifest_dir: "dataset/processed/manifests/original_20000"
+  input_exact_audit_dir: "dataset/processed/duplicate_audit/original_20000/exact"
+  input_cleaning_decision_dir: "dataset/processed/cleaning_decisions/original_20000/exact"
+  output_audit_dir: "dataset/processed/duplicate_audit/original_20000/near"
+  search_method: "exhaustive_blocked_float64_gemm"
+  block_size: 512
+  memory_budget_mb: 512
+  max_rmse_threshold: 5.0
+  rmse_thresholds: [0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0]
+  ssim_thresholds: [0.95, 0.97, 0.98, 0.99, 0.995, 0.999]
+  ssim_window_size: 7
+  ssim_data_range: 255
+  phash_thresholds: [0, 1, 2, 4, 6]
+  perceptual_hash_size: 8
+  tier1_max_rmse: 2.0
+  tier1_min_ssim: 0.98
+  tier1_max_hash_dist: 2
+  tier2_max_rmse: 2.5
+  tier2_min_ssim: 0.95
+  tier2_max_hash_dist: 6
+  enable_transformation_audit: true
+  transform_rmse_threshold: 2.0
+  enable_threshold_sensitivity: true
+  grouping_policy_version: "ism_near_grouping_candidate_v1"
+  primary_grouping_policy_name: "conservative_multisignal_v1"
+  group_id_strategy: "canonical_sorted_members_sha256"
+  execution_device: "cpu"
+  random_seed: 42
+  generate_visualizations: true
+  strict_integrity_verification: true
+  allow_file_deletion: false
+  allow_file_movement: false
+  allow_sample_exclusion: false
+  allow_label_modification: false
+  allow_automatic_relabeling: false
+  materialize_cleaned_dataset: false
+  enable_dataset_splitting: false
+  enable_model_conflict_resolution: false
+  enable_training_or_inference: false
+  visualization_settings:
+    figure_dpi: 150
+    figure_style: "seaborn-v0_8-whitegrid"
+dataset_versioning:
+  enabled: true
+  source_dataset_version: "original_20000"
+  target_dataset_version: "clean_19972"
+  source_manifest_dir: "dataset/processed/manifests/original_20000"
+  source_exact_audit_dir: "dataset/processed/duplicate_audit/original_20000/exact"
+  source_cleaning_decision_dir: "dataset/processed/cleaning_decisions/original_20000/exact"
+  source_near_audit_dir: "dataset/processed/duplicate_audit/original_20000/near"
+  output_version_dir: "dataset/processed/clean_19972"
+  registry_path: "dataset/processed/dataset_version_registry.json"
+  expected_manifest_fingerprint: "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263"
+  expected_exact_audit_fingerprint: "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7"
+  expected_cleaning_policy_fingerprint: "b0ad4780f6ec07e23838f0e67c53edf7fbcf9f271a239440da687b21cbe38578"
+  expected_near_audit_fingerprint: "d33793a058ac56c7d641d7cc9a7e2384c28bf5476f50f4be5ce54ca4c6092fa6"
+  expected_candidate_grouping_fingerprint: "559e78ca3faa86dd7f50772a3f4541e93a0aa5f701c1997e1af6afa882bf3836"
+  approved_grouping_policy_name: "conservative_multisignal_v1"
+  grouping_policy_version: "ism_near_grouping_candidate_v1"
+  expected_eligible_count: 19972
+  expected_excluded_count: 28
+  expected_accepted_edge_count: 13
+  strict_integrity_verification: true
+  allow_incompatible_overwrite: false
+  allow_physical_image_copying: false
+  allow_file_deletion: false
+  allow_label_modification: false
+  allow_additional_exclusions: false
+  allow_dataset_splitting: false
+dataset_splitting:
+  enabled: true
+  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
+  source_dataset_version: "clean_19972"
+  source_version_dir: "dataset/processed/clean_19972"
+  output_splits_root: "dataset/processed/splits"
+  output_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
+  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+  approved_grouping_policy_name: "conservative_multisignal_v1"
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+  stratification_tolerance: 0.015
+  random_seed: 42
+  cv_enabled: true
+  cv_n_splits: 5
+  cv_shuffle: true
+  cv_random_seed: 42
+  enforce_test_set_lock: true
+  generate_visualizations: true
+  strict_integrity_verification: true
+  allow_incompatible_overwrite: false
+  allow_physical_image_copying: false
+  allow_preprocessing: false
+  allow_training: false
+  visualization_settings:
+    figure_dpi: 150
+    figure_style: "seaborn-v0_8-whitegrid"
+dal_foundation:
+  enabled: true
+  reuse_verified_artifacts: true
+  verify_environment: true
+  output_verification_dir: "dataset/processed/foundation_verification"
+  strict_integrity_verification: true
+  allow_preprocessing: false
+  allow_feature_extraction: false
+  allow_model_training: false
+preprocessing:
+  enabled: true
+  active_pipeline: "P0"
+  dataset_version: "clean_19972"
+  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
+  source_version_dir: "dataset/processed/clean_19972"
+  source_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
+  source_cv_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation"
+  output_preprocessing_root: "dataset/processed/preprocessing"
+  output_pipeline_dir: "dataset/processed/preprocessing/clean_19972/P0_raw_baseline"
+  pipelines_config_path: "Configuration/preprocessing_pipelines.yaml"
+  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+  expected_split_fingerprint: "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a"
+  expected_cv_fingerprint: "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6"
+  expected_foundation_fingerprint: "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b"
+  input:
+    width: 24
+    height: 40
+    channels: 1
+    dtype: "uint8"
+  raw_baseline:
+    enabled: true
+    output_dtype: "float32"
+    preserve_pixel_values: true
+    preserve_resolution: true
+    preserve_channels: true
+  normalization:
+    enabled: false
+  contrast_enhancement:
+    enabled: false
+  noise_reduction:
+    enabled: false
+  background_correction:
+    enabled: false
+  anomaly_region_extraction:
+    enabled: false
+  resizing:
+    enabled: false
+  augmentation:
+    enabled: false
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  enforce_test_set_lock: true
+  generate_visualizations: true
+  strict_integrity_verification: true
+  allow_incompatible_overwrite: false
+  visualization_settings:
+    figure_dpi: 150
+    figure_style: "seaborn-v0_8-whitegrid"
+normalization:
+  enabled: true
+  dataset_version: "clean_19972"
+  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
+  source_version_dir: "dataset/processed/clean_19972"
+  source_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
+  source_cv_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation"
+  source_baseline_dir: "dataset/processed/preprocessing/clean_19972/P0_raw_baseline"
+  output_preprocessing_root: "dataset/processed/preprocessing"
+  comparison_output_dir: "dataset/processed/preprocessing/clean_19972/normalization_comparison"
+  pipelines_config_path: "Configuration/preprocessing_pipelines.yaml"
+  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+  expected_split_fingerprint: "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a"
+  expected_cv_fingerprint: "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6"
+  expected_foundation_fingerprint: "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b"
+  expected_p0_pipeline_fingerprint: "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c"
+  expected_p0_preprocessing_fingerprint: "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba"
+  active_pipelines:
+    - "N1_fixed_scale"
+    - "N2_image_minmax"
+    - "N3_image_zscore"
+    - "N4_global_zscore"
+    - "N5_global_robust"
+    - "N6_global_percentile"
+    - "N7_image_percentile"
+  input:
+    width: 24
+    height: 40
+    channels: 1
+    dtype: "uint8"
+  output_dtype: "float32"
+  fixed_scale_divisor: 255.0
+  epsilon: 1.0e-8
+  std_ddof: 0
+  percentile_low: 2.0
+  percentile_high: 98.0
+  quantile_interpolation: "linear"
+  constant_image_policy: "zero"
+  fit_cv_fold_states: true
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  contrast_enhancement:
+    enabled: false
+  noise_reduction:
+    enabled: false
+  background_correction:
+    enabled: false
+  anomaly_region_extraction:
+    enabled: false
+  resizing:
+    enabled: false
+  augmentation:
+    enabled: false
+  enforce_test_set_lock: true
+  generate_visualizations: true
+  strict_integrity_verification: true
+  allow_incompatible_overwrite: false
+  visualization_settings:
+    figure_dpi: 150
+    figure_style: "seaborn-v0_8-whitegrid"
+
+# Phase 5.3: independent native contrast configurations; parameters live in the pipeline registry.
+contrast_enhancement:
+  enabled: true
+  active_pipelines:
+  - C1_histogram_equalization
+  - C2A_clahe_grid2x2_clip2
+  - C2B_clahe_grid3x5_clip2
+  - C2C_clahe_grid2x2_clip4
+  - C3A_gamma_0_7
+  - C3B_gamma_1_3
+  - C4A_local_contrast_3x3
+  - C4B_local_contrast_5x5
+  - C4C_local_contrast_7x7
+  algorithm_parameters: preprocessing_pipelines.yaml
+  input:
+    width: 24
+    height: 40
+    channels: 1
+    dtype: uint8
+  output_dtype: float32
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  enforce_test_set_lock: true
+  dataset_level_fitting: false
+  deterministic: true
+  allow_incompatible_overwrite: false
+  persist_artifacts: true
+  reuse_verified_artifacts: true
+  generate_visualizations: true
+  diagnostics:
+    entropy_bins: 32
+    spatial_max_samples: 1500
+    local_std_window: 3
+    bright_dark_fraction: 0.05
+  visualization_settings:
+    figure_dpi: 120
+    figure_style: seaborn-v0_8-whitegrid
+  augmentation: false
+  resizing: false
+  rgb_conversion: false
+  noise_reduction: false
+  background_correction: false
+  anomaly_region_extraction: false
+  feature_extraction: false
+  model_training: false
+
+# Phase 5.4 independent native-DN denoising.
+noise_reduction:
+  enabled: true
+  active_pipelines:
+  - D1_mean_3x3
+  - D2A_gaussian_3x3_sigma0_5
+  - D2B_gaussian_3x3_sigma0_8
+  - D3_median_3x3
+  - D4A_bilateral_d3_color10_space1
+  - D4B_bilateral_d3_color20_space1
+  - D5_wiener_3x3
+  - D6_nlm_patch3_search7_h3
+  algorithm_parameters: preprocessing_pipelines.yaml
+  input:
+    width: 24
+    height: 40
+    channels: 1
+    dtype: uint8
+  output_dtype: float32
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  enforce_test_set_lock: true
+  deterministic: true
+  persist_artifacts: true
+  reuse_verified_artifacts: true
+  generate_visualizations: true
+  diagnostics:
+    entropy_bins: 32
+    spatial_max_samples: 1500
+    bright_dark_fraction: 0.05
+  synthetic_validation:
+    enabled: true
+    seed: 54
+    gaussian_sigma_dn: 3.0
+    salt_pepper_probability: 0.01
+    ssim_window: 7
+    data_range: 255
+  visualization_settings:
+    figure_dpi: 150
+    figure_style: seaborn-v0_8-whitegrid
+  dataset_level_fitting: false
+  allow_incompatible_overwrite: false
+  augmentation: false
+  resizing: false
+  rgb_conversion: false
+  normalization: false
+  contrast_enhancement: false
+  background_correction: false
+  anomaly_region_extraction: false
+  feature_extraction: false
+  model_training: false
+
+background_correction:
+  enabled: true
+  active_pipelines:
+  - B1A_gaussian_k9_sigma2_v1
+  - B1B_gaussian_k15_sigma3_v1
+  - B2_median_k9_v1
+  - B3_white_tophat_square7_v1
+  - B4_black_tophat_square7_v1
+  - B5_plane_first_order_v1
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  preserve_native: true
+  preserve_labels: true
+  dataset_fitting: false
+  clip_signed_outputs: false
+  normalization: false
+  augmentation: false
+  rgb_conversion: false
+  feature_extraction: false
+  model_training: false
+  allow_incompatible_overwrite: false
+  reuse_verified_artifacts: true
+  generate_visualizations: true
+  synthetic_validation:
+    enabled: true
+    protocol: background_native_v1
+  diagnostics:
+    training_only: true
+    all_classes: true
+  visualization_settings:
+    figure_dpi: 120
+
+candidate_regions:
+  enabled: true
+  active_pipelines:
+  - R1_bright_p95_v1
+  - R2_dark_p5_v1
+  - R3_positive_local_median9_v1
+  - R4_negative_local_median9_v1
+  - R5_otsu_high_partition_v1
+  - R6B_white_tophat_candidates_v1
+  - R6D_black_tophat_candidates_v1
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  preserve_labels: true
+  keep_all_images: true
+  crop: false
+  minimum_component_size: 0
+  top_k: null
+  model_annotations: false
+  dataset_fitting: false
+  augmentation: false
+  feature_extraction: false
+  model_training: false
+  allow_incompatible_overwrite: false
+  connectivities:
+  - 4
+  - 8
+  synthetic_protocol: candidate_native_v1
+  generate_visualizations: true
+  figure_dpi: 100
+  reuse_verified_artifacts: true
+
+pipeline_integration:
+  enabled: true
+  integrated_pipelines_config_path: "Configuration/integrated_pipelines.yaml"
+  output_dir: "dataset/processed/preprocessing/clean_19972/pipeline_integration"
+  active_pipelines:
+    - "INT_P1_global_zscore_v1"
+    - "INT_P2_bilateral_rel_zscore_v1"
+    - "INT_P3_clahe_global_zscore_v1"
+    - "INT_P4_dual_zscore_bg_v1"
+    - "INT_P5_warp224_zscore_v1"
+    - "INT_P6_pad224_zscore_v1"
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  fit_cv_fold_states: true
+  preserve_labels: true
+  persist_full_arrays: false
+  generate_visualizations: true
+  figure_dpi: 120
+  reuse_verified_artifacts: true
+
+final_preprocessing_verification:
+  enabled: true
+  output_dir: "dataset/processed/preprocessing/clean_19972/final_preprocessing_verification"
+  expected_total_pipelines: 49
+  verify_test_set_lock: true
+  verify_source_hashes: true
+  generate_visualizations: true
+  figure_dpi: 120
+
+resolution_transformation:
+  enabled: true
+  native_identity_alias: P0
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  preserve_labels: true
+  channels: 1
+  dataset_fitting: false
+  augmentation: false
+  feature_extraction: false
+  model_training: false
+  pretrained_weights: false
+  rgb_replication: false
+  crop: false
+  clip: false
+  allow_incompatible_overwrite: false
+  persist_full_arrays: false
+  output_batch_size: 1
+  synthetic_protocol: resolution_native_v1
+  reference_absolute_tolerance_dn: 0.0005
+  active_pipelines:
+  - S1_nearest_80x48_v1
+  - S2_bilinear_80x48_v1
+  - S3_bicubic_80x48_v1
+  - S4_bilinear_224square_v1
+  - S5_bilinear_224pad_v1
+  generate_visualizations: true
+  figure_dpi: 100
+  reuse_verified_artifacts: true
+
+pipeline_integration:
+  enabled: true
+  integrated_pipelines_config_path: "Configuration/integrated_pipelines.yaml"
+  output_dir: "dataset/processed/preprocessing/clean_19972/pipeline_integration"
+  active_pipelines:
+    - "INT_P1_global_zscore_v1"
+    - "INT_P2_bilateral_rel_zscore_v1"
+    - "INT_P3_clahe_global_zscore_v1"
+    - "INT_P4_dual_zscore_bg_v1"
+    - "INT_P5_warp224_zscore_v1"
+    - "INT_P6_pad224_zscore_v1"
+  partition_access:
+    train: true
+    validation: true
+    test: false
+  fit_cv_fold_states: true
+  preserve_labels: true
+  persist_full_arrays: false
+  generate_visualizations: true
+  figure_dpi: 120
+  reuse_verified_artifacts: true
+
+final_preprocessing_verification:
+  enabled: true
+  output_dir: "dataset/processed/preprocessing/clean_19972/final_preprocessing_verification"
+  expected_total_pipelines: 49
+  verify_test_set_lock: true
+  verify_source_hashes: true
+  generate_visualizations: true
+  figure_dpi: 120

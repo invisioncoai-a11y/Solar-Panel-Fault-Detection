@@ -1,0 +1,34 @@
+issue_id,category,severity,image_id,image_filepath,anomaly_class,details
+1,Archive Metadata Artifact,Low,,InfraredSolarModules/.DS_Store,,Non-dataset macOS archive artifact (8196 bytes)
+2,Archive Metadata Artifact,Low,,__MACOSX/InfraredSolarModules/._.DS_Store,,Non-dataset macOS archive artifact (120 bytes)
+3,Cross-Class Exact Duplicate,High,161;4518,images/161.jpg;images/4518.jpg,Cell-Multi;Offline-Module,"Identical pixel array (pixel_sha256=84a8b37bc455...) assigned multiple classes: [('161', 'Offline-Module'), ('4518', 'Cell-Multi')]"
+4,Within-Class Exact Duplicate,Medium,188;556,images/188.jpg;images/556.jpg,Offline-Module,2 identical images in class Offline-Module (pixel_sha256=3c9668eac16d...)
+5,Cross-Class Exact Duplicate,High,450;7484,images/450.jpg;images/7484.jpg,Cracking;Offline-Module,"Identical pixel array (pixel_sha256=2450cef3d2b4...) assigned multiple classes: [('450', 'Offline-Module'), ('7484', 'Cracking')]"
+6,Cross-Class Exact Duplicate,High,483;6888,images/483.jpg;images/6888.jpg,Hot-Spot;Offline-Module,"Identical pixel array (pixel_sha256=51066deaa0a5...) assigned multiple classes: [('483', 'Offline-Module'), ('6888', 'Hot-Spot')]"
+7,Within-Class Exact Duplicate,Medium,505;640,images/505.jpg;images/640.jpg,Offline-Module,2 identical images in class Offline-Module (pixel_sha256=9bda89b214f0...)
+8,Cross-Class Exact Duplicate,High,543;5171,images/543.jpg;images/5171.jpg,Cell;Offline-Module,"Identical pixel array (pixel_sha256=7539c1417872...) assigned multiple classes: [('543', 'Offline-Module'), ('5171', 'Cell')]"
+9,Cross-Class Exact Duplicate,High,1124;7387,images/1124.jpg;images/7387.jpg,Cracking;Diode,"Identical pixel array (pixel_sha256=4fd1788bd1e8...) assigned multiple classes: [('1124', 'Diode'), ('7387', 'Cracking')]"
+10,Within-Class Exact Duplicate,Medium,1144;1585,images/1144.jpg;images/1585.jpg,Diode,2 identical images in class Diode (pixel_sha256=7d0238fcd7dc...)
+11,Within-Class Exact Duplicate,Medium,1566;2448,images/1566.jpg;images/2448.jpg,Diode,2 identical images in class Diode (pixel_sha256=f18e8fc1d9e4...)
+12,Within-Class Exact Duplicate,Medium,2584;3087,images/2584.jpg;images/3087.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=5050e2d67095...)
+13,Within-Class Exact Duplicate,Medium,2700;2889,images/2700.jpg;images/2889.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=e3795a71ef8c...)
+14,Within-Class Exact Duplicate,Medium,2746;2825,images/2746.jpg;images/2825.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=03cf321df498...)
+15,Within-Class Exact Duplicate,Medium,2755;3146,images/2755.jpg;images/3146.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=8ebdd09ac85c...)
+16,Within-Class Exact Duplicate,Medium,2790;3063,images/2790.jpg;images/3063.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=879a14cad428...)
+17,Within-Class Exact Duplicate,Medium,2858;2973,images/2858.jpg;images/2973.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=70d1f18bf812...)
+18,Within-Class Exact Duplicate,Medium,2860;3479,images/2860.jpg;images/3479.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=b0a491b956e1...)
+19,Within-Class Exact Duplicate,Medium,2908;3539,images/2908.jpg;images/3539.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=c5d3934899a6...)
+20,Within-Class Exact Duplicate,Medium,3071;3431,images/3071.jpg;images/3431.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=a0a897853ee7...)
+21,Within-Class Exact Duplicate,Medium,3179;3376,images/3179.jpg;images/3376.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=20b847a00a82...)
+22,Within-Class Exact Duplicate,Medium,3330;3449,images/3330.jpg;images/3449.jpg,Shadowing,2 identical images in class Shadowing (pixel_sha256=111279f337e5...)
+23,Cross-Class Exact Duplicate,High,3915;7027,images/3915.jpg;images/7027.jpg,Cell-Multi;Cracking,"Identical pixel array (pixel_sha256=2989ea724081...) assigned multiple classes: [('3915', 'Cell-Multi'), ('7027', 'Cracking')]"
+24,Within-Class Exact Duplicate,Medium,9227;9571,images/9227.jpg;images/9571.jpg,Vegetation,2 identical images in class Vegetation (pixel_sha256=3b68e2b51383...)
+26,README Count Mismatch,Low,,,Cracking,README.md reports 941 images; module_metadata.json contains 940 (-1)
+27,README Count Mismatch,Low,,,Hot-Spot,README.md reports 251 images; module_metadata.json contains 249 (-2)
+28,README Count Mismatch,Low,,,Hot-Spot-Multi,README.md reports 247 images; module_metadata.json contains 246 (-1)
+29,README Count Mismatch,Low,,,Soiling,README.md reports 205 images; module_metadata.json contains 204 (-1)
+30,README Count Mismatch,Low,,,Offline-Module,README.md reports 828 images; module_metadata.json contains 827 (-1)
+31,Cross-Class Near-Duplicate Conflict,High,5687;15571,images/5687.jpg;images/15571.jpg,Cell;No-Anomaly,Pixel RMSE=0.4587 MAE=0.2115 MaxAbsDiff=1 dHash=0 (Normal vs Anomaly conflict)
+32,Cross-Class Near-Duplicate Conflict,High,1448;16999,images/1448.jpg;images/16999.jpg,Diode;No-Anomaly,Pixel RMSE=0.4699 MAE=0.2052 MaxAbsDiff=2 dHash=0 (Normal vs Anomaly conflict)
+33,Cross-Class Near-Duplicate Conflict,High,1594;13046,images/1594.jpg;images/13046.jpg,Diode;No-Anomaly,Pixel RMSE=0.5664 MAE=0.3083 MaxAbsDiff=2 dHash=0 (Normal vs Anomaly conflict)
+34,Cross-Class Near-Duplicate Conflict,High,4616;10147,images/4616.jpg;images/10147.jpg,Cell-Multi;No-Anomaly,Pixel RMSE=1.0973 MAE=0.7542 MaxAbsDiff=4 dHash=1 (Normal vs Anomaly conflict)

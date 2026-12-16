@@ -1,0 +1,13 @@
+{
+  "file_sha256_overlap": {
+    "train_vs_validation": 0,
+    "train_vs_test": 0,
+    "validation_vs_test": 0
+  },
+  "pixel_sha256_overlap": {
+    "train_vs_validation": 0,
+    "train_vs_test": 0,
+    "validation_vs_test": 0
+  },
+  "zero_exact_overlap": true
+}

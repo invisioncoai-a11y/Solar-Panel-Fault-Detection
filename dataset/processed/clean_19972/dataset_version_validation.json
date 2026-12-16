@@ -1,0 +1,20 @@
+{
+  "dataset_version": "clean_19972",
+  "retained_samples_count": 19972,
+  "excluded_samples_count": 28,
+  "total_original_accounted": 20000,
+  "exact_eligible_match": true,
+  "exact_excluded_match": true,
+  "all_original_accounted": true,
+  "zero_remaining_exact_duplicates": true,
+  "zero_changed_labels": true,
+  "zero_additional_exclusions": true,
+  "single_similarity_group_per_sample": true,
+  "accepted_edges_preserved_and_verified": true,
+  "mixed_label_groups_preserved": true,
+  "ssim_math_verified": true,
+  "source_files_unchanged": true,
+  "no_physical_image_copies": true,
+  "passed": true,
+  "violations": []
+}

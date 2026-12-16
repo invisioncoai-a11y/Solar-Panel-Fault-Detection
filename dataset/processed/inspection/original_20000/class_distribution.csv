@@ -1,0 +1,13 @@
+class_id,original_class_name,binary_label,count,expected_count,delta,percentage_of_total,percentage_of_anomalies
+0,Cell,Anomaly (1),1877,1877,0,9.385,18.77
+1,Cell-Multi,Anomaly (1),1288,1288,0,6.44,12.88
+2,Cracking,Anomaly (1),940,940,0,4.7,9.4
+3,Hot-Spot,Anomaly (1),249,249,0,1.245,2.49
+4,Hot-Spot-Multi,Anomaly (1),246,246,0,1.23,2.46
+5,Shadowing,Anomaly (1),1056,1056,0,5.28,10.56
+6,Diode,Anomaly (1),1499,1499,0,7.495,14.99
+7,Diode-Multi,Anomaly (1),175,175,0,0.875,1.75
+8,Vegetation,Anomaly (1),1639,1639,0,8.195,16.39
+9,Soiling,Anomaly (1),204,204,0,1.02,2.04
+10,Offline-Module,Anomaly (1),827,827,0,4.135,8.27
+11,No-Anomaly,Normal (0),10000,10000,0,50.0,

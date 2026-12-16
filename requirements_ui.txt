@@ -1,0 +1,4 @@
+# Streamlit Interactive Explorer & Visualization UI
+-r requirements_core.txt
+scikit-learn==1.5.2
+streamlit==1.68.0

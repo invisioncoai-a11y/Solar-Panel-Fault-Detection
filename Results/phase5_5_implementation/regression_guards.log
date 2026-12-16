@@ -1,0 +1,47 @@
+test_01_p0_determinism_shape_dtype_and_pixel_preservation (Tests.test_preprocessing_and_features.TestTier3PreprocessingContracts.test_01_p0_determinism_shape_dtype_and_pixel_preservation) ... ok
+test_02_invalid_inputs_rejected_strictly (Tests.test_preprocessing_and_features.TestTier3PreprocessingContracts.test_02_invalid_inputs_rejected_strictly) ... ok
+test_03_operation_serialization_and_locked_registry (Tests.test_preprocessing_and_features.TestTier3PreprocessingContracts.test_03_operation_serialization_and_locked_registry) ... ok
+test_01_phase_guards_and_locked_future_subpackages (Tests.test_phase5_1_preprocessing.TestPhase51PreprocessingFoundation.test_01_phase_guards_and_locked_future_subpackages) ... [PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.9 are approved; generic Phase 5 and Phases 6-13 remain locked. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7', '5.8', '5.9'].
+[PHASE GUARD] Execution blocked: Phase 5 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.9 are approved; generic Phase 5 and Phases 6-13 remain locked. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7', '5.8', '5.9'].
+[PHASE GUARD] Execution blocked: Phase 6 is locked. Only Phases 1-3, 4.1-4.9, and 5.1-5.9 are approved; generic Phase 5 and Phases 6-13 remain locked. Approved phases: ['1', '2', '3', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7', '5.8', '5.9'].
+ok
+test_03_phase_guard_and_forbidden_config_locks (Tests.test_phase5_2_normalization.TestPhase52NormalizationAlgorithms.test_03_phase_guard_and_forbidden_config_locks) ... ok
+test_all_outputs_native_finite_immutable_and_repeatable (Tests.test_phase5_3_contrast.TestContrastMath.test_all_outputs_native_finite_immutable_and_repeatable) ... ok
+test_atomic_json_failed_replace_preserves_previous_file (Tests.test_phase5_3_contrast.TestContrastMath.test_atomic_json_failed_replace_preserves_previous_file) ... ok
+test_clahe_independent_reference_all_prespecified_grids (Tests.test_phase5_3_contrast.TestContrastMath.test_clahe_independent_reference_all_prespecified_grids) ... ok
+test_clahe_padding_and_small_tile_counts (Tests.test_phase5_3_contrast.TestContrastMath.test_clahe_padding_and_small_tile_counts) ... ok
+test_diagnostics_entropy_scale_and_signed_michelson (Tests.test_phase5_3_contrast.TestContrastMath.test_diagnostics_entropy_scale_and_signed_michelson) ... ok
+test_equalization_cdf_min_and_constant_policy (Tests.test_phase5_3_contrast.TestContrastMath.test_equalization_cdf_min_and_constant_policy) ... ok
+test_gamma_formula_identity_and_endpoints (Tests.test_phase5_3_contrast.TestContrastMath.test_gamma_formula_identity_and_endpoints) ... ok
+test_gamma_strict_monotonicity_without_quantization (Tests.test_phase5_3_contrast.TestContrastMath.test_gamma_strict_monotonicity_without_quantization) ... ok
+test_import_order_fresh_process (Tests.test_phase5_3_contrast.TestContrastMath.test_import_order_fresh_process) ... ok
+test_invalid_inputs_and_parameters_fail (Tests.test_phase5_3_contrast.TestContrastMath.test_invalid_inputs_and_parameters_fail) ... ok
+test_local_mean_and_population_variance_against_explicit_neighborhoods (Tests.test_phase5_3_contrast.TestContrastMath.test_local_mean_and_population_variance_against_explicit_neighborhoods) ... ok
+test_local_uniform_near_uniform_and_negative_outputs (Tests.test_phase5_3_contrast.TestContrastMath.test_local_uniform_near_uniform_and_negative_outputs) ... ok
+test_previous_pipeline_definitions_and_normalization_config_unchanged (Tests.test_phase5_3_contrast.TestContrastMath.test_previous_pipeline_definitions_and_normalization_config_unchanged) ... ok
+test_registry_ids_and_later_phase_locks (Tests.test_phase5_3_contrast.TestContrastMath.test_registry_ids_and_later_phase_locks) ... ok
+test_variant_parameters_are_independent (Tests.test_phase5_3_contrast.TestContrastMath.test_variant_parameters_are_independent) ... ok
+test_all_constant_images_preserved (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_all_constant_images_preserved) ... ok
+test_bilateral_manual_disk_weights_and_reflected_corner (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_bilateral_manual_disk_weights_and_reflected_corner) ... ok
+test_gaussian_normalized_coefficients_and_reference (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_gaussian_normalized_coefficients_and_reference) ... ok
+test_import_order_and_atomic_writer (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_import_order_and_atomic_writer) ... ok
+test_impulse_and_thin_line_attenuation_are_measured (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_impulse_and_thin_line_attenuation_are_measured) ... ok
+test_independent_references_random_and_boundary_fixtures (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_independent_references_random_and_boundary_fixtures) ... ok
+test_invalid_inputs_and_parameter_rejection (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_invalid_inputs_and_parameter_rejection) ... ok
+test_known_noise_suppression_does_not_erase_all_patterns (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_known_noise_suppression_does_not_erase_all_patterns) ... ok
+test_mean_explicit_neighborhoods_and_fractional_output (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_mean_explicit_neighborhoods_and_fractional_output) ... ok
+test_median_order_statistic_and_edges (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_median_order_statistic_and_edges) ... ok
+test_native_outputs_immutable_convex_and_deterministic (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_native_outputs_immutable_convex_and_deterministic) ... ok
+test_nlm_patch_search_convention_and_reference (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_nlm_patch_search_convention_and_reference) ... ok
+test_prior_definitions_and_hash_bound_sources_preserved (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_prior_definitions_and_hash_bound_sources_preserved) ... ok
+test_real_metrics_use_native_scale_and_no_quality_claim (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_real_metrics_use_native_scale_and_no_quality_claim) ... ok
+test_reference_error_metrics_and_infinite_psnr (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_reference_error_metrics_and_infinite_psnr) ... ok
+test_registry_independence_and_later_locks (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_registry_independence_and_later_locks) ... ok
+test_ssim_independent_uniform_population_calculation (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_ssim_independent_uniform_population_calculation) ... ok
+test_synthetic_seed_isolation_and_protocol (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_synthetic_seed_isolation_and_protocol) ... ok
+test_wiener_zero_variance_and_adaptive_formula (Tests.test_phase5_4_noise_reduction.TestNoiseMath.test_wiener_zero_variance_and_adaptive_formula) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 50.325s
+
+OK

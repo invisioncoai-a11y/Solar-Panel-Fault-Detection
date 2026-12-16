@@ -1,0 +1,109 @@
+{
+  "cv_n_splits": 5,
+  "cv_random_seed": 42,
+  "total_train_samples": 13965,
+  "total_cv_assignments": 13965,
+  "zero_outer_val_in_cv": true,
+  "zero_outer_test_in_cv": true,
+  "zero_group_overlap_across_folds": true,
+  "every_train_sample_in_one_val_fold": true,
+  "all_classes_in_every_fold": true,
+  "mixed_groups_atomic": true,
+  "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+  "fold_counts": {
+    "1": {
+      "fold_train": 11172,
+      "fold_val": 2793
+    },
+    "2": {
+      "fold_train": 11172,
+      "fold_val": 2793
+    },
+    "3": {
+      "fold_train": 11173,
+      "fold_val": 2792
+    },
+    "4": {
+      "fold_train": 11171,
+      "fold_val": 2794
+    },
+    "5": {
+      "fold_train": 11172,
+      "fold_val": 2793
+    }
+  },
+  "fold_class_distributions": {
+    "1": {
+      "Cell": 241,
+      "Cell-Multi": 177,
+      "Cracking": 144,
+      "Hot-Spot": 47,
+      "Hot-Spot-Multi": 36,
+      "Shadowing": 172,
+      "Diode": 218,
+      "Diode-Multi": 29,
+      "Vegetation": 212,
+      "Soiling": 32,
+      "Offline-Module": 127,
+      "No-Anomaly": 1358
+    },
+    "2": {
+      "Cell": 252,
+      "Cell-Multi": 169,
+      "Cracking": 133,
+      "Hot-Spot": 23,
+      "Hot-Spot-Multi": 38,
+      "Shadowing": 124,
+      "Diode": 191,
+      "Diode-Multi": 21,
+      "Vegetation": 271,
+      "Soiling": 33,
+      "Offline-Module": 108,
+      "No-Anomaly": 1430
+    },
+    "3": {
+      "Cell": 285,
+      "Cell-Multi": 176,
+      "Cracking": 129,
+      "Hot-Spot": 31,
+      "Hot-Spot-Multi": 35,
+      "Shadowing": 142,
+      "Diode": 193,
+      "Diode-Multi": 26,
+      "Vegetation": 230,
+      "Soiling": 27,
+      "Offline-Module": 116,
+      "No-Anomaly": 1402
+    },
+    "4": {
+      "Cell": 275,
+      "Cell-Multi": 178,
+      "Cracking": 104,
+      "Hot-Spot": 40,
+      "Hot-Spot-Multi": 26,
+      "Shadowing": 151,
+      "Diode": 226,
+      "Diode-Multi": 24,
+      "Vegetation": 202,
+      "Soiling": 30,
+      "Offline-Module": 113,
+      "No-Anomaly": 1425
+    },
+    "5": {
+      "Cell": 256,
+      "Cell-Multi": 198,
+      "Cracking": 144,
+      "Hot-Spot": 33,
+      "Hot-Spot-Multi": 37,
+      "Shadowing": 140,
+      "Diode": 217,
+      "Diode-Multi": 23,
+      "Vegetation": 229,
+      "Soiling": 21,
+      "Offline-Module": 109,
+      "No-Anomaly": 1386
+    }
+  },
+  "passed": true,
+  "violations": []
+}

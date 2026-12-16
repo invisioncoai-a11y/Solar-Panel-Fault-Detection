@@ -1,0 +1,25 @@
+{
+  "experiment_id": "E0",
+  "status": "COMPLETED_AND_VERIFIED",
+  "test_images_decoded": 0,
+  "comparisons": [
+    {
+      "model_id": "CM-01_logreg",
+      "clean_group_val_macro_f1": 0.429295,
+      "clean_group_val_accuracy": 0.566389,
+      "naive_ungrouped_macro_f1": 0.431432,
+      "naive_ungrouped_accuracy": 0.570383,
+      "macro_f1_inflation_delta": 0.002136,
+      "accuracy_inflation_delta": 0.003993
+    },
+    {
+      "model_id": "CM-03_random_forest",
+      "clean_group_val_macro_f1": 0.438286,
+      "clean_group_val_accuracy": 0.700499,
+      "naive_ungrouped_macro_f1": 0.444407,
+      "naive_ungrouped_accuracy": 0.716805,
+      "macro_f1_inflation_delta": 0.006121,
+      "accuracy_inflation_delta": 0.016306
+    }
+  ]
+}

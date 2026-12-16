@@ -1,0 +1,13 @@
+Paper,Year,Model,Task,Input Resolution,Parameters,FLOPs_MACs,Model Size,Inference Latency,Throughput,Accuracy,Hardware,Source
+Ayunts et al. (2025),2025,SlantNet,12-class / Binary,40x40x1,3.36M,3.55 MMac,12.82 MB,0.018 ms/img (implied),"55,431 img/s (BS=32)",82.75% (12-cl) / 95.10% (Bin),GPU (BS=32),"Table 7, p. 17"
+Lee et al. (2023),2023,LIRNet,8-class merged,Native / 32x16 map,0.9M,0.01G MACs,Not Reported,1.3 ms (1.39 ms Abs),"2,784 img/s",89.1% (K=8),RTX 3080 10G,"Table 4, p. 9"
+Disken (2026),2026,DiffConv + TOC-Softmax,Binary,40x24x1,1.4M,Not Reported,Not Reported,Not Reported,Not Reported,94.98% (aug) / 93.68% (raw),Not Reported,"Table 4, 7"
+Zhang et al. (2023),2023,Siamese CNN-AF,6-class subset,24x40x3,0.9M,Not Reported,Not Reported,0.10 s (predict time),Not Reported,83.90% (6-cl),RTX 2080 Ti,"Table 2, p. 10"
+Suarez-Gomez (2024),2024,TinyML Model 1b (int8),12-class / Binary,Not Reported,Not Reported,Not Reported,331.3K Flash / 36.1K RAM,190 ms (12-cl) / 132 ms (Bin),~5.3 / 7.6 img/s,68.8% (12-cl) / 87.7% (Bin),Arduino Nano 33 BLE,"Table 3, p. 9"
+Qader & Albalooshi (2025),2025,SolarAttnNet,12-class,224x224,12.3M,4.2 GFLOPs,Not Reported,18.5 ms,~54 img/s,92.1%,Tesla T4,"Table 7, p. 16"
+Rahman et al. (2026),2026,MobileNetV3-Large (+AC-GAN),12-class,24x40 (GAN),2.0M (AC-GAN),Not Reported,Not Reported,7.07 ms,~141 img/s,80.99% (Conv) / 78.35% (GAN),Tesla T4,"Sec. 4, p. 11"
+Ayunts et al. (2026),2026,SlantNet (Hierarchical),8-class,80x80x1,26.36M,21M FLOPs,100.56 MB,0.76 ms (GPU),"42,072 GPU / 1,980 CPU",86.15%,GPU / CPU,"Table 13, p. 21"
+Ayunts et al. (2026),2026,Swin-T (Hierarchical),8-class,224x224x3,55.17M,"4,680M FLOPs",210.46 MB,57.08 ms (GPU),561 GPU / 24 CPU,89.48%,GPU / CPU,"Table 13, p. 21"
+Pamungkas et al. (2023),2023,Coupled UDenseNet,12-class,24x40x1,13.9M,Not Reported,Not Reported,Not Reported,Not Reported,80.4% (raw) / 95.72% (GT pre-split),RTX 3080Ti,Tables 7-9
+Azimidokht et al. (2026),2026,JEFFNet,12-class / Binary,224x224x3,108.6M,Not Reported,Not Reported,Not Reported,Not Reported,83.88% (12-cl) / 94.78% (Bin),NVIDIA A100-40G,"Sec. I, III-C"
+Wang et al. (2026),2026,NAS-FSPM vs ViT-ANN,Binary screening,Not Reported,Not Reported,Not Reported,Not Reported,22.9 ms (in-house),Not Reported,92.67% vs 94.12%,Jetson Orin Nano 8G,"Table 4, p. 20"

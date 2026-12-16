@@ -1,0 +1,30 @@
+id,group,year,orig_res,target_res,interp,gray_to_rgb,norm,enhance,aug_ops,aug_timing,aug_phys_valid
+Millendorf2020,A,2020,24x40,24x40,Not Applicable,No (1-ch L),Not Reported,None,None,Not Applicable,Not Applicable
+Duranay2023,A,2023,24x40,224x224 + 16x(56x56),Not Reported,Yes (3-ch implied),Feature z-score in SVM,None,None,None,Not Applicable
+SuarezGomez2024,A,2024,24x40,Not Reported,Not Reported,Not Reported,Edge Impulse default,None,None,None,Not Applicable
+Nichida2024,A,2024,24x40,Not Reported,Not Reported,Not Reported,"[0, 1] scaling",None,"Rotations, H/V flips, brightness/contrast (Scen 2-4)",Before CV in Scen 2-4,Partial
+Ayunts2025,A,2025,24x40,40x40 (SlantNet),Not Reported,No (1-ch for SlantNet),Not Reported,BIE contrast stretch + INFERNO->TIA decolorization (train aug),"H/V/HV flips, BIE stretch, TIA decolor",Strictly AFTER split (train-only),Mostly (flips/contrast)
+Qader2025,A,2025,24x40,224x224,Not Reported,Yes (implied),Train mean/std z-score,None,"H/V flips, +-10 deg rotation",Strictly AFTER split (train-only),Yes
+Azimidokht2026,A,2026,24x40,224x224,Not Reported,Yes (3-ch ImageNet),ImageNet mean/std,None,"H/V flips (p=0.5), brightness jitter (0.5)",Strictly AFTER split (train-only),Mostly (brightness alters intensity)
+Rahman2026,A,2026,24x40,24x40 (AC-GAN); Not Reported (MobileNetV3),Not Reported,Not Reported,"[-1, 1] for AC-GAN",None,"H-flip, +-10 deg rot, 5% shift, mild Gaussian noise, intensity scale",Strictly AFTER split (train-only),Yes
+Herve2026,A,2026,24x40,24x40,Not Reported,Not Reported,Not Reported,None,Not Reported,Not Reported,Not Applicable
+Acikgoz2022,B,2022,24x40,227x227 / 224x224,Not Reported,Yes (3-ch),Not Reported,Gaussian sharpen/filter as aug,"180-deg rot, 2D Gaussian filter, Gaussian sharpen (SD=1.5)",After split (train-only per Sec. 2),Yes
+Bharathi2022,B,2022,24x40,62x62,Not Reported,No (grayscale),Not Reported,None,"45,000 GAN images",BEFORE split (high leakage),Synthetic
+Dhamale2023,B,2023,24x40,224x224,Not Reported,Yes (3-ch),"[0, 1] (/255)",None,Contradictory in text,Unclear/contradictory,Unable to Verify
+Lee2023,B,2023,24x40,32x16 conv map implied,Not Reported,Not Reported,Not Reported,None,Hand-crafted under/oversampling,BEFORE split (Phase 1 before Phase 2),Not Reported
+Pamungkas2023,B,2023,24x40,24x40,None (native),No (1-ch),Not Reported,Brightness aug,"H/V flip, shift, brightness, DCGAN",BEFORE split (for GT/GAN); Raw also reported,Mostly
+Bharathi2023,B,2023,24x40 (40x28 noted),32x32,Not Reported,Yes (3-ch),/255,None,"DCGAN, RandomCrop, RandomFlip",BEFORE split,Synthetic
+Zhang2023,B,2023,24x40,24x40,None (native),Yes (3x24x40),Not Reported,None,None,None,Not Applicable
+Ayunts2024,B,2024,24x40,224x224 / 227x227,Not Reported,Yes (implied),Not Reported,BIE contrast stretch (A4),H/V/HV flips + BIE contrast stretch,Multiplied val & test sets (Table 2),Yes
+Eristi2024,B,2024,24x40,Not Reported,Not Reported,Yes (Jet colormap),Not Reported,Jet false-color mapping,"H-flip, +-45 deg rot, +-4 px shift",Strictly train-only,Yes
+Aksoy2025,B,2025,24x40,128x128 (CNN) / 224x224 (ViT),Cubic,Yes (3x replication),/255 or mean/std 0.5,None,None (explicitly omitted),None (omitted),Not Applicable
+Dekhandji2025,B,2025,24x40,24x40,None (native),No (grayscale),Not Reported,None,"Rotations, flips, scaling, elastic distortions",Unclear (likely before split),Partial
+Kim2025,B,2025,24x40,227x227,Not Reported,Yes (implied),Not Reported,None,None reported,None reported,Not Applicable
+Silveira2025,B,2025,40x24,40x24,None (native),No (1-ch),Not Reported,None,"H/V flip, offset, WGAN, DDPM",BEFORE split (WGAN/DDPM/GT trained on entire 10k/20k dataset),Synthetic
+Abdulkhaleq2026,B,2026,24x40,24x40 / 40x24,None,Yes (OpenCV JET),None,JET pseudo-colormap,None stated,Unexplained 2x doubling,Not Applicable
+Agbonifo2026,B,2026,24x40,128x213 (vs 640x512 check),Bicubic,Yes (implied),"/255 [0, 1]",Hist eq tested,Contradictory in text,Contradictory (Sec 3.2 vs 4.2),Unable to Verify
+Ayunts2026,B,2026,24x40,80x80 (SlantNet) / 224x224,Not Reported,No (SlantNet) / Yes (others),Contrast-preserving MixUp,STD-matched MixUp,H/V flips + contrast-preserving MixUp,Strictly AFTER split (train-only),Yes
+Disken2026,B,2026,24x40,40x24 (native),None (native),No (1-ch grayscale),Not Reported,None,"H/V flip, <=10% shift, [0.8,1.2] brightness",Strictly AFTER split (online train-only),Yes
+Khaleeq2026,B,2026,24x40,224x224,Bilinear,Yes (method unreported),Not Reported,Contrast adjust in QA,"Rot, H/V flip, shear, zoom, brightness/contrast, Gaussian noise, elastic",Unclear,Partial
+Wang2026,B,2026,24x40,Unified resolution (unreported),Not Reported,Not Reported,Normalized (unreported),None,None reported for ISM,Not Reported,Not Applicable
+Yu2026,B,2026,24x40,Not Reported,Not Reported,Not Reported,Not Reported,None,Mixup,BEFORE split (Mixup & 10k/10k selection before 8:1:1),Synthetic linear blend

@@ -1,0 +1,30 @@
+id,group,year,task,best_bin_acc,best_bin_f1,best_multi_acc,best_multi_f1,other_metrics
+Millendorf2020,A,2020,Dataset Benchmark Definition,Not Reported,Not Reported,Not Reported,Not Reported,Real-world anomaly rate 2.2% cited (Fig. 2)
+Duranay2023,A,2023,12-class,Not Reported,Not Reported,93.93%,89.82% (Avg F1),"Avg Sens 88.28%, Avg Spec 99.33%, Avg Prec 91.50%"
+SuarezGomez2024,A,2024,12-class & Binary,87.7% (float32 & int8),Not Reported,69.0% (float32) / 68.8% (int8),Not Reported,"ROC-AUC 0.90 (12-cl), 0.88 (bin)"
+Nichida2024,A,2024,12-class (Scen 1); 3-class (Scen 4),Not Applicable,Not Applicable,Not Reported (Avg Recall 50.80% raw; 85.29% Scen 3),Not Reported,3-class O&M Avg Recall 95.23%
+Ayunts2025,A,2025,12-class & Binary,95.10% (SlantNet),"95.10% (calc from P=95.48, R=94.72? Not explicitly printed)",82.75% (SlantNet),"Not Reported (Macro P=69.52%, R=66.83%)",Spec 98.15%; Val 84.30%
+Qader2025,A,2025,12-class,Not Applicable,Not Applicable,92.1 +/- 0.2%,91.5 +/- 0.3%,"Other datasets: PV Systems-AD 94.1%, Roboflow 89.6%"
+Azimidokht2026,A,2026,12-class & Binary,94.78 +/- 0.56%,94.69 +/- 0.59%,83.88 +/- 0.73%,72.60 +/- 1.96% (Macro),"Macro AUC 96.47%, MCC 77.33% (12-cl)"
+Rahman2026,A,2026,12-class (and 11-class),Not Applicable,Not Applicable,80.99 +/- 0.31% (Conv Aug); 78.35 +/- 0.46% (AC-GAN),0.6777 (Conv Aug); 0.6168 (AC-GAN),ECE 0.0150 (AC-GAN); 11-cl Acc 69%
+Herve2026,A,2026,12-class (text says 11),Not Applicable,Not Applicable,>90% val; >95% selected faults,Not Reported,"Hotspot 96%, Diode 95.5%, Multi-diode 100%"
+Acikgoz2022,B,2022,Binary Subset (Hotspot vs No-Anomaly),98.65% (AlexNet),98.67% (AlexNet),Not Applicable,Not Applicable,"MobileNetV2 97.30%, ResNet50 94.59%"
+Bharathi2022,B,2022,8-class & 12-class (GAN-balanced),Not Applicable,Not Applicable,82.41% (12-cl); 91.77% (8-cl),Not Reported,"5-fold loss 1.53 (12-cl), 1.01 (8-cl)"
+Dhamale2023,B,2023,4-class Subset,Not Applicable,Not Applicable,90.7% (4-class),Not Reported,Val ~95%
+Lee2023,B,2023,K=8 Merged (+ K=12 ablation),Not Applicable,Not Applicable,89.1% (K=8); 80.0% (12-cl),0.69 (K=8); 0.62 (12-cl),"0.9M params, 1.3 ms, 0.01G MACs"
+Pamungkas2023,B,2023,"12-class, 11-class, Binary (Raw + Aug)",93.91% (raw); 99.39% (GT pre-split),94% (raw); 99.39% (GT),80.4% (raw 12-cl); 95.72% (GT pre-split),65% (raw 12-cl); 96-97% (GT),"11-cl raw 67.9%, GT 96.65%"
+Bharathi2023,B,2023,11-class Fault-Only (DCGAN),Not Applicable,Not Applicable,"92.2% (11-class, 8x8 patch)",Not Reported,Top-5 Acc 99.04%; 4x4 patch collapsed to 1.85%
+Zhang2023,B,2023,6-class Subset (Siamese),Not Applicable,Not Applicable,83.90% (6-class),Not Reported,0.10s predict time
+Ayunts2024,B,2024,Binary (20k -> 100k aug),"94.59% (MobileNetV3, A4); 92.65% (A0 raw)","Not Reported (P=94.18%, R=94.64%)",Not Applicable,Not Applicable,Spec 97.23%; SwinV2 93.85%
+Eristi2024,B,2024,Binary Subset (Hotspot vs No-Anomaly),96.64% (Jet); 93.96% (orig),96.69% (MobileNetV2 Jet); 96.64% (ResNet18 Jet),Not Applicable,Not Applicable,Spec 96.0% (ResNet18 Jet)
+Aksoy2025,B,2025,Binary (20k) & 11-class Fault-Only (10k),"94% (ViT-Tiny, Swin-Tiny)",0.94 Macro F1,73% (11-cl Swin-Tiny),0.70 Macro F1 (Swin-Tiny),Weighted F1 0.73; Soiling F1 0.27
+Dekhandji2025,B,2025,12-class (Undersampled + Oversampled),Not Applicable,Not Applicable,68.50% (LR=5e-4); 66.81% (LR=1e-4),0.8146 (LR=5e-4); 0.7796 (LR=1e-4),AUC-PR 0.7090; G-Mean 0.8522
+Kim2025,B,2025,"Binary Subset (10,682 IR + EL)",98.50%,98.96%,Not Applicable,Not Applicable,ROC-AUC 0.913; 24-img ext 100%
+Silveira2025,B,2025,Binary (60k) & 11-class Fault-Only (33k),99.27% (DDPM pre-split); 88.65-90.01% (GT),Not Reported,89.83% (11-cl DDPM pre-split); 47.01% (bal raw),Not Reported,WGAN 11-cl 86.98%
+Abdulkhaleq2026,B,2026,"12-class (Doubled 40,000-image set)",Not Applicable,Not Applicable,98.82% (40k Table 1); 99.06% (claimed),0.9882,"ResNet50 70.4%, VGG16 70.0%, InceptionV3 69.0%"
+Agbonifo2026,B,2026,Binary (Defected vs Non-Defected),89.65%,89.15%,Not Applicable,Not Applicable,"PR-AUC 0.9613, ROC-AUC ~0.97"
+Ayunts2026,B,2026,"8-Class Hierarchical (19,173 imgs)",96.41% (MobileNet-V3); 96.25% (Swin-T),96.19% (MobileNet-V3),89.48% (8-cl Swin-T); 86.15% (SlantNet),80.50% Macro F1 (Swin-T); 73.03% (SlantNet),"Weighted F1 89.43%; SlantNet 21M FLOPs, 0.76 ms"
+Disken2026,B,2026,Binary (Fault vs No-Fault),94.98% (aug); 93.68% (raw); 92.27 +/- 0.98% (10-fold CV),0.946,Not Applicable,Not Applicable,Subclass recalls 71.95%-98.94% (Offline-Module lowest)
+Khaleeq2026,B,2026,Binary in Results (12/11 in text),91.1% (Table 3) / 91.2% (text) ResNet18,91.5% (ResNet18),Not Reported,Not Reported,Grayscale 24x40 CNN 72.0% Acc
+Wang2026,B,2026,Binary Screening (+ In-house Localization),94.12% (ViT-ANN); 92.67% (NAS-FSPM),93.75% (ViT-ANN); 92.43% (NAS-FSPM),Not Applicable,Not Applicable,"Jetson Orin Nano: 6.47W (NAS-FSPM) vs 10.62W (ViT-ANN); Shadowing TPR 92.10%, Soiling TPR 89.46%"
+Yu2026,B,2026,12-class (Mixup before 8:1:1 split),Not Applicable,Not Applicable,85.18%,84.52% (micro/weighted recall=acc),Noise test (0.03 S&P): 82.89% Acc; Cell-Multi recall 0.38

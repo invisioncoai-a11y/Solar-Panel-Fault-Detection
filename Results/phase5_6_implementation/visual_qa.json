@@ -1,0 +1,18 @@
+{
+    "status":  "PASS",
+    "review_date":  "2026-12-08",
+    "reviewed_figure_sha256":  {
+                                   "01_training_all_classes_candidates.png":  "0a1bcdc78bfb2f736792e9d995978016a91e68347a743a5d5ac90b434c881852",
+                                   "02_training_candidate_summary.png":  "edea749fd8269ca86e990074485b65bcafaa9854121daaee46a3eba549cbb0e7",
+                                   "03_training_class_coverage.png":  "4afda08f3e7df7c1e5bf237c567bafe36e3dab6035a6e29a61eaf7aab18253fa",
+                                   "04_synthetic_candidate_controls.png":  "92863e4d8eecee04cc1594419cd9b9488b7ba9b5a1d8551b79949086b811c593"
+                               },
+    "observations":  [
+                         "All four full-size figures and the contact sheet were inspected.",
+                         "Twelve training classes, original sample IDs, separate bright/dark methods, and native geometry are legible.",
+                         "The training summary includes coverage, empty-mask frequency and a component-count cumulative distribution.",
+                         "Synthetic controls are explicitly separated; empty constants, small structures and broad-region suppression are visible.",
+                         "Otsu high-intensity partition is visibly broad in many real images and is not presented as verified fault localization.",
+                         "No clipped labels or overlapping legends were observed."
+                     ]
+}

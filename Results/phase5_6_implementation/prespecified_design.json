@@ -1,0 +1,237 @@
+{
+  "configurations": {
+    "R1_bright_p95_v1": {
+      "description": "Independent relative-intensity candidate mask; no ground-truth localization claim",
+      "authorized_phase": "5.6",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "candidate_mask_1ch",
+      "output_dtype": "bool",
+      "intensity_scale": "binary_candidate",
+      "representation_type": "candidate_mask",
+      "steps": [
+        {
+          "op": "candidate_bright_percentile",
+          "op_id": "OP-19B",
+          "op_version": "1.0.0",
+          "percentile": 95.0,
+          "comparison": "strict",
+          "method": "linear"
+        }
+      ]
+    },
+    "R2_dark_p5_v1": {
+      "description": "Independent relative-intensity candidate mask; no ground-truth localization claim",
+      "authorized_phase": "5.6",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "candidate_mask_1ch",
+      "output_dtype": "bool",
+      "intensity_scale": "binary_candidate",
+      "representation_type": "candidate_mask",
+      "steps": [
+        {
+          "op": "candidate_dark_percentile",
+          "op_id": "OP-19D",
+          "op_version": "1.0.0",
+          "percentile": 5.0,
+          "comparison": "strict",
+          "method": "linear"
+        }
+      ]
+    },
+    "R3_positive_local_median9_v1": {
+      "description": "Independent relative-intensity candidate mask; no ground-truth localization claim",
+      "authorized_phase": "5.6",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "candidate_mask_1ch",
+      "output_dtype": "bool",
+      "intensity_scale": "binary_candidate",
+      "representation_type": "candidate_mask",
+      "steps": [
+        {
+          "op": "candidate_positive_local",
+          "op_id": "OP-20B",
+          "op_version": "1.0.0",
+          "background": "B2_median_k9_v1",
+          "relative_fraction": 0.1,
+          "minimum_deviation_dn": 3.0,
+          "comparison": "strict"
+        }
+      ]
+    },
+    "R4_negative_local_median9_v1": {
+      "description": "Independent relative-intensity candidate mask; no ground-truth localization claim",
+      "authorized_phase": "5.6",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "candidate_mask_1ch",
+      "output_dtype": "bool",
+      "intensity_scale": "binary_candidate",
+      "representation_type": "candidate_mask",
+      "steps": [
+        {
+          "op": "candidate_negative_local",
+          "op_id": "OP-20D",
+          "op_version": "1.0.0",
+          "background": "B2_median_k9_v1",
+          "relative_fraction": 0.1,
+          "minimum_deviation_dn": 3.0,
+          "comparison": "strict"
+        }
+      ]
+    },
+    "R5_otsu_high_partition_v1": {
+      "description": "Independent relative-intensity candidate mask; no ground-truth localization claim",
+      "authorized_phase": "5.6",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "candidate_mask_1ch",
+      "output_dtype": "bool",
+      "intensity_scale": "binary_candidate",
+      "representation_type": "candidate_mask",
+      "steps": [
+        {
+          "op": "candidate_otsu",
+          "op_id": "OP-21",
+          "op_version": "1.0.0",
+          "comparison": "strict",
+          "tie_policy": "smallest_maximizer",
+          "constant_policy": "empty"
+        }
+      ]
+    },
+    "R6B_white_tophat_candidates_v1": {
+      "description": "Independent relative-intensity candidate mask; no ground-truth localization claim",
+      "authorized_phase": "5.6",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "candidate_mask_1ch",
+      "output_dtype": "bool",
+      "intensity_scale": "binary_candidate",
+      "representation_type": "candidate_mask",
+      "steps": [
+        {
+          "op": "candidate_morph_bright",
+          "op_id": "OP-22B",
+          "op_version": "1.0.0",
+          "background": "B3_white_tophat_square7_v1",
+          "threshold_dn": 3.0,
+          "comparison": "strict"
+        }
+      ]
+    },
+    "R6D_black_tophat_candidates_v1": {
+      "description": "Independent relative-intensity candidate mask; no ground-truth localization claim",
+      "authorized_phase": "5.6",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "candidate_mask_1ch",
+      "output_dtype": "bool",
+      "intensity_scale": "binary_candidate",
+      "representation_type": "candidate_mask",
+      "steps": [
+        {
+          "op": "candidate_morph_dark",
+          "op_id": "OP-22D",
+          "op_version": "1.0.0",
+          "background": "B4_black_tophat_square7_v1",
+          "threshold_dn": 3.0,
+          "comparison": "strict"
+        }
+      ]
+    }
+  },
+  "settings": {
+    "enabled": true,
+    "active_pipelines": [
+      "R1_bright_p95_v1",
+      "R2_dark_p5_v1",
+      "R3_positive_local_median9_v1",
+      "R4_negative_local_median9_v1",
+      "R5_otsu_high_partition_v1",
+      "R6B_white_tophat_candidates_v1",
+      "R6D_black_tophat_candidates_v1"
+    ],
+    "partition_access": {
+      "train": true,
+      "validation": true,
+      "test": false
+    },
+    "preserve_labels": true,
+    "keep_all_images": true,
+    "crop": false,
+    "minimum_component_size": 0,
+    "top_k": null,
+    "model_annotations": false,
+    "dataset_fitting": false,
+    "augmentation": false,
+    "feature_extraction": false,
+    "model_training": false,
+    "allow_incompatible_overwrite": false,
+    "connectivities": [
+      4,
+      8
+    ],
+    "synthetic_protocol": "candidate_native_v1",
+    "generate_visualizations": true,
+    "figure_dpi": 100,
+    "reuse_verified_artifacts": true
+  },
+  "mask_outputs_per_image": 7,
+  "expected_real_mask_outputs": 118790,
+  "expected_component_label_outputs": 237580,
+  "small_component_filter": false,
+  "percentile_ties": "strict comparisons; equality excluded; constant images produce empty masks",
+  "local_criterion": "abs signed median9 deviation in chosen polarity > max(3 DN, 0.10*abs(local median))",
+  "morphology_criterion": "verified white/black top-hat residual > 3 DN; separate representations",
+  "otsu": "exact rational between-class variance; smallest maximizing integer threshold; strict high partition; constants empty",
+  "reference_sources": [
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.label.html",
+    "https://numpy.org/doc/stable/reference/generated/numpy.percentile.html",
+    "https://docs.opencv.org/4.13.0/d7/d4d/tutorial_py_thresholding.html"
+  ]
+}

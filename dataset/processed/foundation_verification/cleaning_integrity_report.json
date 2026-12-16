@@ -1,0 +1,24 @@
+{
+  "exact_audit_fingerprint": "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7",
+  "cleaning_policy_fingerprint": "b0ad4780f6ec07e23838f0e67c53edf7fbcf9f271a239440da687b21cbe38578",
+  "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+  "original_samples": 20000,
+  "eligible_samples": 19972,
+  "excluded_samples": 28,
+  "same_class_copies_excluded": 16,
+  "quarantined_conflict_samples": 12,
+  "checks": {
+    "exact_audit_fingerprint_match": true,
+    "cleaning_policy_fingerprint_match": true,
+    "cleaning_validation_passed": true,
+    "clean_sample_count_match": true,
+    "excluded_sample_count_match": true,
+    "total_accounted_match": true,
+    "zero_duplicate_file_hashes_in_clean": true,
+    "zero_duplicate_pixel_hashes_in_clean": true,
+    "original_labels_unchanged": true,
+    "version_validation_passed": true,
+    "version_fingerprint_consistent": true
+  },
+  "passed": true
+}

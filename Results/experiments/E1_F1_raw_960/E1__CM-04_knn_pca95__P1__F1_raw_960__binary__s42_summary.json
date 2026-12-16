@@ -1,0 +1,67 @@
+{
+  "run_id": "E1__CM-04_knn_pca95__P1__F1_raw_960__binary__s42",
+  "model_id": "CM-04_knn_pca95",
+  "estimator_name": "KNeighborsClassifier",
+  "task_type": "binary",
+  "best_hyperparameters": {
+    "n_neighbors": 5,
+    "metric": "cosine",
+    "weights": "distance"
+  },
+  "best_cv_macro_f1": 0.686653,
+  "cv_search": [
+    {
+      "hyperparameters": {
+        "n_neighbors": 5,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "cv_macro_f1": 0.686653305998174,
+      "cv_balanced_accuracy": 0.6870461539054772,
+      "cv_overall_accuracy": 0.6871464375223774
+    }
+  ],
+  "reduced_dim": 8,
+  "val_metrics": {
+    "task_type": "binary",
+    "split_role": "val",
+    "macro_f1": 0.7017778507646788,
+    "balanced_accuracy": 0.7022505929140896,
+    "overall_accuracy": 0.7021630615640599,
+    "weighted_f1": 0.7017528833980524,
+    "mcc": 0.40561851551986206,
+    "roc_auc": 0.774589877093804,
+    "pr_auc": 0.7602987677746389,
+    "top2_accuracy": null,
+    "ece": 0.09115610629088612,
+    "brier_score": 0.20301699895673642,
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.6871127633209417,
+        "recall": 0.7398265510340227,
+        "f1": 0.7124959845807902,
+        "support": 1499
+      },
+      "Anomaly": {
+        "precision": 0.719626168224299,
+        "recall": 0.6646746347941567,
+        "f1": 0.6910597169485675,
+        "support": 1506
+      }
+    },
+    "confusion_matrix": [
+      [
+        1109,
+        390
+      ],
+      [
+        505,
+        1001
+      ]
+    ]
+  },
+  "train_wall_time_sec": 40.9742,
+  "infer_b1_ms": 15.7953,
+  "infer_b64_ms": 0.35702,
+  "disk_size_mb": 0.5338
+}

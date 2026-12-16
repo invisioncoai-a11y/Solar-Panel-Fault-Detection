@@ -1,0 +1,133 @@
+{
+  "pipeline_results": [
+    {
+      "pipeline_id": "C2A_clahe_grid2x2_clip2",
+      "operation_id": "OP-08",
+      "parameters": {
+        "tile_grid": [
+          2,
+          2
+        ],
+        "clip_limit": 2.0,
+        "output_dtype": "float32"
+      },
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "output_range": [
+        0.007843,
+        1.0
+      ],
+      "train_stats": {
+        "pixel_count": 13406400,
+        "min": 0.007843,
+        "max": 1.0,
+        "mean": 0.769186,
+        "std": 0.177135,
+        "p2": 0.321569,
+        "q25": 0.662745,
+        "median": 0.811765,
+        "q75": 0.913725,
+        "p98": 0.988235,
+        "iqr": 0.25098
+      },
+      "validation_stats": {
+        "pixel_count": 2884800,
+        "min": 0.007843,
+        "max": 1.0,
+        "mean": 0.769402,
+        "std": 0.176159,
+        "p2": 0.32549,
+        "q25": 0.662745,
+        "median": 0.811765,
+        "q75": 0.909804,
+        "p98": 0.988235,
+        "iqr": 0.247059
+      },
+      "diagnostics": {
+        "pipeline_id": "C2A_clahe_grid2x2_clip2",
+        "output_dynamic_range": 0.5492462173291685,
+        "output_rms": 0.10989804810793309,
+        "output_mean": 0.7691857403959148,
+        "michelson": 0.430471814746934,
+        "shape_rms": 0.2001544621557096,
+        "shape_entropy_bits": 4.274606440297522,
+        "shape_local_std_3x3": 0.05111946501474312,
+        "shape_gradient": 0.06613763329023828,
+        "output_unique_levels": 115.81697099892588,
+        "input_unique_levels": 87.4499820981024,
+        "unit_zero_fraction": 0.0,
+        "unit_one_fraction": 0.002477398854278635,
+        "samples": 13965,
+        "between_image_mean_std": 0.13402872107467192,
+        "michelson_defined_samples": 13965,
+        "analysis_scale": "per-image min-max [0,1] for shape_* metrics; native operation scale for output_*",
+        "low_contrast_samples": 1397,
+        "low_contrast_shape_rms": 0.19347411092236785,
+        "low_contrast_output_rms": 0.054619053206209876
+      },
+      "invalid_outputs_count": 0,
+      "deterministic_checks": 16970,
+      "pipeline_fingerprint": "2c6834bcaeffd7cddd30b4673387b59badbd483c6f8b590a8e3ba9fa7c96e572",
+      "preprocessing_fingerprint": "0dfdcbafffd728f359c61b9410781f35af3a6b0397bdf8a2b06ae6b55f88a253",
+      "runtime_seconds": 23.55068,
+      "peak_memory_mb": 311.68917083740234,
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2",
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\operation_config.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\contrast_diagnostic_summary.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\C2A_clahe_grid2x2_clip2\\artifact_checksums.json"
+      ],
+      "status": "COMPLETED_AND_VERIFIED",
+      "reused_verified_artifacts": true
+    }
+  ],
+  "total_image_transformations": 0,
+  "total_transformation_coverage": 16970,
+  "reused_pipeline_count": 1,
+  "test_images_accessed": 0,
+  "fitted_states_count": 0,
+  "comparison_fingerprint": "97b2968af6292bbcdf0de02a0956cfd3d8bc765f21a30a4670e6eb68b45b40e9",
+  "comparison_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2",
+  "comparison_artifacts": [
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\contrast_algorithm_comparison.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\contrast_partition_statistics.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\per_class_contrast_statistics.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\contrast_information_preservation.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\contrast_parameter_sensitivity.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\contrast_quantization_analysis.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\contrast_spatial_pattern_analysis.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\contrast_integrity_validation.json",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\Contrast_Enhancement_Comparison_Report.md"
+  ],
+  "generated_visualizations": [
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\01_p0_versus_all_contrast_variants.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\02_all_twelve_classes.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\03_histogram_equalization.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\04_clahe_grid_counts.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\05_clahe_clip_limits.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\06_gamma_conventions.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\07_local_contrast_windows.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\08_low_contrast_training_example.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\09_hot_spot_and_diode_examples.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\10_original_and_processed_histograms.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\11_spatial_intensity_profiles.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\12_quantization_ties_and_reversals.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\13_contrast_statistics.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\contrast_enhancement_comparison\\selected\\C2A_clahe_grid2x2_clip2\\visualizations\\14_relative_bright_dark_preservation.png"
+  ],
+  "runtime_seconds": 128.85812,
+  "peak_memory_mb": 245.89408588409424,
+  "status": "COMPLETED_AND_VERIFIED",
+  "errors": [],
+  "warnings": []
+}

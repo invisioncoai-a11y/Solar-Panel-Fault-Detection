@@ -1,0 +1,11 @@
+feature_set_id,dimensions,groups,p1_cache_exists,p1_cache_size_mb
+F1_raw_960,960,F1_raw_960,True,14.039
+F2_global_stats,18,F2_global_stats,False,0.0
+F3_hist_features,19,F3_hist_features,False,0.0
+F4_spatial_zoning,52,F4_spatial_zoning,False,0.0
+F5_texture,56,F5_texture,False,0.0
+F6_gradient_hog,208,F6_gradient_hog,False,0.0
+F7_thermal_blob,26,F7_thermal_blob,False,0.0
+F8_frequency_optional,32,F8_frequency_optional,False,0.0
+F_all_core,379,F2_global_stats|F3_hist_features|F4_spatial_zoning|F5_texture|F6_gradient_hog|F7_thermal_blob,False,0.0
+F_all_plus_freq,411,F2_global_stats|F3_hist_features|F4_spatial_zoning|F5_texture|F6_gradient_hog|F7_thermal_blob|F8_frequency_optional,True,20.759

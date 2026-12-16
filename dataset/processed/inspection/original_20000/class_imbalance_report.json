@@ -1,0 +1,30 @@
+{
+  "total_samples": 20000,
+  "num_classes": 12,
+  "binary_distribution": {
+    "Normal": 10000,
+    "Anomaly": 10000
+  },
+  "binary_imbalance_ratio": 1.0,
+  "majority_class": {
+    "name": "No-Anomaly",
+    "count": 10000
+  },
+  "minority_class": {
+    "name": "Diode-Multi",
+    "count": 175
+  },
+  "multiclass_imbalance_ratio": 57.1429,
+  "anomaly_majority_class": {
+    "name": "Cell",
+    "count": 1877
+  },
+  "anomaly_minority_class": {
+    "name": "Diode-Multi",
+    "count": 175
+  },
+  "anomaly_only_imbalance_ratio": 10.7257,
+  "class_entropy_bits": 2.556637,
+  "max_possible_entropy_bits": 3.584963,
+  "normalized_class_entropy": 0.713156
+}

@@ -1,0 +1,422 @@
+{
+  "pipelines": {
+    "P0": {
+      "description": "Native raw-pixel baseline preserving original 0-255 intensities (uint8 -> float32 cast, scale=1.0)",
+      "authorized_phase": "5.1",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "preserve_pixel_values": true,
+      "steps": [
+        {
+          "op_id": "OP-01A",
+          "op": "raw_identity",
+          "op_version": "1.0.0"
+        },
+        {
+          "op_id": "OP-01",
+          "op": "raw_float",
+          "op_version": "1.0.0",
+          "scale": 1.0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N1_fixed_scale": {
+      "description": "N1 Fixed range scaling: float32(input) / 255.0 -> [0, 1] (Replaces legacy P0 /255.0 draft)",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_fixed",
+      "steps": [
+        {
+          "op_id": "OP-01B",
+          "op": "fixed_range_scale",
+          "op_version": "1.0.0",
+          "divisor": 255.0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N2_image_minmax": {
+      "description": "N2 Per-image min-max normalization -> [0, 1] with constant-image zero fallback",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_per_image",
+      "steps": [
+        {
+          "op_id": "OP-02B",
+          "op": "per_image_minmax",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N3_image_zscore": {
+      "description": "N3 Per-image Z-score standardization (population std ddof=0; unbounded float32)",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "standardized_unbounded_per_image",
+      "steps": [
+        {
+          "op_id": "OP-02",
+          "op": "per_image_zscore",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "ddof": 0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N4_global_zscore": {
+      "description": "N4 Training-fitted global Z-score standardization (Phase 3 P1 research equivalent)",
+      "research_alias": "P1",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "standardized_unbounded_global",
+      "steps": [
+        {
+          "op_id": "OP-04",
+          "op": "global_zscore",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "ddof": 0,
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N5_global_robust": {
+      "description": "N5 Training-fitted global robust scaling: (image - median_train) / IQR_train",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "robust_standardized_unbounded_global",
+      "steps": [
+        {
+          "op_id": "OP-05G",
+          "op": "global_robust_scaling",
+          "op_version": "1.0.0",
+          "eps": 1e-08,
+          "interpolation": "linear",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N6_global_percentile": {
+      "description": "N6 Training-fitted global [P2, P98] percentile clipping and scaling -> [0, 1]",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_clipped_global_percentile",
+      "steps": [
+        {
+          "op_id": "OP-06G",
+          "op": "global_percentile_norm",
+          "op_version": "1.0.0",
+          "p_low": 2.0,
+          "p_high": 98.0,
+          "eps": 1e-08,
+          "interpolation": "linear",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "N7_image_percentile": {
+      "description": "N7 Per-image [P2, P98] percentile clipping and scaling -> [0, 1]",
+      "authorized_phase": "5.2",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_1_clipped_per_image_percentile",
+      "steps": [
+        {
+          "op_id": "OP-06I",
+          "op": "per_image_percentile_norm",
+          "op_version": "1.0.0",
+          "p_low": 2.0,
+          "p_high": 98.0,
+          "eps": 1e-08,
+          "interpolation": "linear",
+          "output_dtype": "float32"
+        }
+      ]
+    },
+    "P1": {
+      "description": "Legacy Phase 3 research alias for N4_global_zscore (raw_float /255.0 + global_zscore; affine-equivalent to N4)",
+      "alias_target": "N4_global_zscore",
+      "authorized_phase": "5.8",
+      "enabled": false,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "steps": [
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "global_zscore",
+          "eps": 1e-06
+        }
+      ]
+    },
+    "P2": {
+      "description": "Bilateral denoising + per-image Z-score relative thermal contrast (Locked until Phase 5.4)",
+      "authorized_phase": "5.4",
+      "enabled": false,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "steps": [
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "bilateral",
+          "d": 3,
+          "sigma_color": 0.06,
+          "sigma_space": 1.5
+        },
+        {
+          "op": "per_image_zscore",
+          "eps": 1e-06
+        }
+      ]
+    },
+    "P3": {
+      "description": "CLAHE adaptive contrast enhancement + train global Z-score (Locked until Phase 5.3)",
+      "authorized_phase": "5.3",
+      "enabled": false,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "gray_1ch",
+      "steps": [
+        {
+          "op": "clahe",
+          "clip_limit": 2.0,
+          "tile_grid": [
+            4,
+            4
+          ]
+        },
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "global_zscore",
+          "eps": 1e-06
+        }
+      ]
+    },
+    "P4": {
+      "description": "Dual-channel global Z-score + local background subtraction (Locked until Phase 5.5)",
+      "authorized_phase": "5.5",
+      "enabled": false,
+      "fit_on_train_only": true,
+      "fit_scope": "train_only",
+      "target_size": [
+        40,
+        24
+      ],
+      "channel_mode": "dual_2ch",
+      "steps": [
+        {
+          "op": "raw_float",
+          "scale": 255.0
+        },
+        {
+          "op": "global_zscore",
+          "eps": 1e-06
+        },
+        {
+          "op": "tophat_bg_sub",
+          "sigma_bg": 5.0
+        }
+      ]
+    },
+    "P5_warp": {
+      "description": "Transfer learning square warp 224x224 bicubic + ImageNet stats (Locked until Phase 5.7)",
+      "authorized_phase": "5.7",
+      "enabled": false,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": false,
+      "channel_mode": "rgb_repeat_3ch",
+      "interpolation": "bicubic"
+    },
+    "P5_aspect_pad": {
+      "description": "Transfer learning aspect-preserving 224x136 + pad to 224x224 (Locked until Phase 5.7)",
+      "authorized_phase": "5.7",
+      "enabled": false,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "rgb_repeat_3ch",
+      "interpolation": "bicubic"
+    }
+  },
+  "base_config_sections": {
+    "normalization": {
+      "enabled": true,
+      "dataset_version": "clean_19972",
+      "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+      "source_version_dir": "dataset/processed/clean_19972",
+      "source_split_dir": "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1",
+      "source_cv_dir": "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation",
+      "source_baseline_dir": "dataset/processed/preprocessing/clean_19972/P0_raw_baseline",
+      "output_preprocessing_root": "dataset/processed/preprocessing",
+      "comparison_output_dir": "dataset/processed/preprocessing/clean_19972/normalization_comparison",
+      "pipelines_config_path": "Configuration/preprocessing_pipelines.yaml",
+      "expected_dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+      "expected_split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+      "expected_cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+      "expected_foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+      "expected_p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+      "expected_p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+      "active_pipelines": [
+        "N1_fixed_scale",
+        "N2_image_minmax",
+        "N3_image_zscore",
+        "N4_global_zscore",
+        "N5_global_robust",
+        "N6_global_percentile",
+        "N7_image_percentile"
+      ],
+      "input": {
+        "width": 24,
+        "height": 40,
+        "channels": 1,
+        "dtype": "uint8"
+      },
+      "output_dtype": "float32",
+      "fixed_scale_divisor": 255.0,
+      "epsilon": 1e-08,
+      "std_ddof": 0,
+      "percentile_low": 2.0,
+      "percentile_high": 98.0,
+      "quantile_interpolation": "linear",
+      "constant_image_policy": "zero",
+      "fit_cv_fold_states": true,
+      "partition_access": {
+        "train": true,
+        "validation": true,
+        "test": false
+      },
+      "contrast_enhancement": {
+        "enabled": false
+      },
+      "noise_reduction": {
+        "enabled": false
+      },
+      "background_correction": {
+        "enabled": false
+      },
+      "anomaly_region_extraction": {
+        "enabled": false
+      },
+      "resizing": {
+        "enabled": false
+      },
+      "augmentation": {
+        "enabled": false
+      },
+      "enforce_test_set_lock": true,
+      "generate_visualizations": true,
+      "strict_integrity_verification": true,
+      "allow_incompatible_overwrite": false,
+      "visualization_settings": {
+        "figure_dpi": 150,
+        "figure_style": "seaborn-v0_8-whitegrid"
+      }
+    }
+  }
+}

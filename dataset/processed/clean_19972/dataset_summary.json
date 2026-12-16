@@ -1,0 +1,30 @@
+{
+  "target_dataset_version": "clean_19972",
+  "total_original_samples": 20000,
+  "retained_samples": 19972,
+  "excluded_samples": 28,
+  "class_distribution": {
+    "Cell": 1876,
+    "Cell-Multi": 1286,
+    "Cracking": 937,
+    "Hot-Spot": 248,
+    "Hot-Spot-Multi": 246,
+    "Shadowing": 1045,
+    "Diode": 1496,
+    "Diode-Multi": 175,
+    "Vegetation": 1638,
+    "Soiling": 204,
+    "Offline-Module": 821,
+    "No-Anomaly": 10000
+  },
+  "binary_distribution": {
+    "Normal": 10000,
+    "Anomaly": 9972
+  },
+  "similarity_groups_count": 19959,
+  "singleton_groups_count": 19947,
+  "multi_member_groups_count": 12,
+  "mixed_label_groups_count": 4,
+  "accepted_edges_count": 13,
+  "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+}

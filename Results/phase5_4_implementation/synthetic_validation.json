@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "pipelines": {
+    "D1_mean_3x3": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    },
+    "D2A_gaussian_3x3_sigma0_5": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    },
+    "D2B_gaussian_3x3_sigma0_8": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    },
+    "D3_median_3x3": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    },
+    "D4A_bilateral_d3_color10_space1": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    },
+    "D4B_bilateral_d3_color20_space1": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    },
+    "D5_wiener_3x3": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    },
+    "D6_nlm_patch3_search7_h3": {
+      "status": "PASS",
+      "synthetic_outputs": 33,
+      "exact_reference_hashes": 33,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "deterministic_checks": 33,
+      "dataset_images_added": 0,
+      "augmentation": 0,
+      "configuration": {
+        "enabled": true,
+        "seed": 54,
+        "gaussian_sigma_dn": 3.0,
+        "salt_pepper_probability": 0.01,
+        "ssim_window": 7,
+        "data_range": 255
+      }
+    }
+  },
+  "synthetic_dataset_images_added": 0,
+  "notes": "Known synthetic references only; no real-image restoration ground truth."
+}

@@ -1,0 +1,69 @@
+{
+  "run_id": "E1__CM-03_random_forest__P1__F1_raw_960__binary__s42",
+  "model_id": "CM-03_random_forest",
+  "estimator_name": "RandomForestClassifier",
+  "task_type": "binary",
+  "best_hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 20,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced"
+  },
+  "best_cv_macro_f1": 0.794601,
+  "cv_search": [
+    {
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.7946011474535074,
+      "cv_balanced_accuracy": 0.7961759134926241,
+      "cv_overall_accuracy": 0.7964196204797709
+    }
+  ],
+  "reduced_dim": 960,
+  "val_metrics": {
+    "task_type": "binary",
+    "split_role": "val",
+    "macro_f1": 0.7931027594965553,
+    "balanced_accuracy": 0.7948829542847069,
+    "overall_accuracy": 0.794675540765391,
+    "weighted_f1": 0.7930607386229603,
+    "mcc": 0.5991933526704019,
+    "roc_auc": 0.8829848495721362,
+    "pr_auc": 0.8935498082805595,
+    "top2_accuracy": null,
+    "ece": 0.1019100310939202,
+    "brier_score": 0.15381894801044968,
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.7494343891402715,
+        "recall": 0.8839226150767178,
+        "f1": 0.8111417202326293,
+        "support": 1499
+      },
+      "Anomaly": {
+        "precision": 0.8593371059013742,
+        "recall": 0.7058432934926959,
+        "f1": 0.7750637987604813,
+        "support": 1506
+      }
+    },
+    "confusion_matrix": [
+      [
+        1325,
+        174
+      ],
+      [
+        443,
+        1063
+      ]
+    ]
+  },
+  "train_wall_time_sec": 66.4666,
+  "infer_b1_ms": 45.21735,
+  "infer_b64_ms": 0.64426,
+  "disk_size_mb": 18.6616
+}

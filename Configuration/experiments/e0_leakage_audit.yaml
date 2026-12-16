@@ -1,0 +1,7 @@
+experiment_id: "E0"
+experiment_name: "Leakage Audit Benchmark"
+target_phase: 4
+focus: "clean_19972 vs raw_20000"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

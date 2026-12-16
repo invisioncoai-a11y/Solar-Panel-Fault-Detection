@@ -1,0 +1,35 @@
+{
+  "pipeline_id": "INT_P6_pad224_zscore_v1",
+  "research_alias": "P5_aspect_pad",
+  "requires_fitting": true,
+  "fit_scope": "train_only",
+  "output_shape": [
+    224,
+    224
+  ],
+  "output_channels": 1,
+  "channel_mode": "gray_1ch",
+  "fit_scope_token": {
+    "fit_scope": "cv_fold_train_only",
+    "population_fingerprint": "1bddcc6e707dd1924560c239dd5e50713a410dd87c47ce169a1ad3cf254a27c3",
+    "sample_count": 11171,
+    "cv_fold_id": 4
+  },
+  "branches": [
+    {
+      "branch_name": "main",
+      "fitted_params": {
+        "1": {
+          "mean": 0.6196272831959715,
+          "std": 0.154616059411491,
+          "eps": 1e-08,
+          "ddof": 0,
+          "fallback_zero": false,
+          "pixel_count": 10724160,
+          "image_count": 11171
+        }
+      }
+    }
+  ],
+  "state_fingerprint": "617c75a98cbd22880b503fb1024c1f4cc78b58f25d2b7f49249980db6b5a0d71"
+}

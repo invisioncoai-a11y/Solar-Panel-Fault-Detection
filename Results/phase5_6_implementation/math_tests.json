@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "Tests.test_phase5_6_candidates.TestCandidateMath",
+    "-v"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 5.774442800087854,
+  "tests_discovered": 20,
+  "runner_seconds": 2.904,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 20
+}

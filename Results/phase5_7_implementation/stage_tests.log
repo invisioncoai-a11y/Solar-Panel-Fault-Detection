@@ -1,0 +1,54 @@
+test_cli_standalone_reuse (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_cli_standalone_reuse) ... [Phase 5.7] Verifying original sources and all 38 earlier pipelines before resolution processing...
+[Phase 5.7] S5_bilinear_224pad_v1: verified reuse, zero new transformations.
+ok
+test_compatible_missing_marker_repair (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_compatible_missing_marker_repair) ... ok
+test_corrupt_artifact_fails_before_decode (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_corrupt_artifact_fails_before_decode) ... ok
+test_coverage_and_bound_references (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_coverage_and_bound_references) ... ok
+test_lazy_bounded_arrays_and_validity_metadata (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_lazy_bounded_arrays_and_validity_metadata) ... ok
+test_prior_artifacts_test_guard_and_s0_alias (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_prior_artifacts_test_guard_and_s0_alias) ... ok
+test_reuse_without_decode_and_unchanged_bundles (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_reuse_without_decode_and_unchanged_bundles) ... ok
+test_strict_safeguards_and_ordering (Tests.test_phase5_7_resolution.TestResolutionIntegration.test_strict_safeguards_and_ordering) ... ok
+test_bilinear_known_half_pixel_weights (Tests.test_phase5_7_resolution.TestResolutionMath.test_bilinear_known_half_pixel_weights) ... ok
+test_bilinear_replicated_border (Tests.test_phase5_7_resolution.TestResolutionMath.test_bilinear_replicated_border) ... ok
+test_closest_integer_aspect_and_warp_distortion (Tests.test_phase5_7_resolution.TestResolutionMath.test_closest_integer_aspect_and_warp_distortion) ... ok
+test_constant_content_and_fixed_padding (Tests.test_phase5_7_resolution.TestResolutionMath.test_constant_content_and_fixed_padding) ... ok
+test_cubic_kernel_known_values (Tests.test_phase5_7_resolution.TestResolutionMath.test_cubic_kernel_known_values) ... ok
+test_cubic_overshoot_is_retained (Tests.test_phase5_7_resolution.TestResolutionMath.test_cubic_overshoot_is_retained) ... ok
+test_five_independent_gray_outputs (Tests.test_phase5_7_resolution.TestResolutionMath.test_five_independent_gray_outputs) ... ok
+test_float_helper_no_hidden_quantization (Tests.test_phase5_7_resolution.TestResolutionMath.test_float_helper_no_hidden_quantization) ... ok
+test_import_order_and_phase6_lock (Tests.test_phase5_7_resolution.TestResolutionMath.test_import_order_and_phase6_lock) ... ok
+test_independent_references_random_extremes (Tests.test_phase5_7_resolution.TestResolutionMath.test_independent_references_random_extremes) ... ok
+test_input_immutable_and_byte_repeatability (Tests.test_phase5_7_resolution.TestResolutionMath.test_input_immutable_and_byte_repeatability) ... ok
+test_invalid_masks_channels_shapes_and_dtypes (Tests.test_phase5_7_resolution.TestResolutionMath.test_invalid_masks_channels_shapes_and_dtypes) ... ok
+test_linear_coordinate_ramp_interior (Tests.test_phase5_7_resolution.TestResolutionMath.test_linear_coordinate_ramp_interior) ... ok
+test_nearest_exact_two_by_two_replication (Tests.test_phase5_7_resolution.TestResolutionMath.test_nearest_exact_two_by_two_replication) ... ok
+test_padding_exact_geometry_and_hash (Tests.test_phase5_7_resolution.TestResolutionMath.test_padding_exact_geometry_and_hash) ... ok
+test_prespecified_parameter_and_geometry_rejections (Tests.test_phase5_7_resolution.TestResolutionMath.test_prespecified_parameter_and_geometry_rejections) ... ok
+test_registered_fingerprints_and_memory (Tests.test_phase5_7_resolution.TestResolutionMath.test_registered_fingerprints_and_memory) ... ok
+test_synthetic_seventy_five_outputs (Tests.test_phase5_7_resolution.TestResolutionMath.test_synthetic_seventy_five_outputs) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 381.137s
+
+OK
+{
+  "phase": "5.7",
+  "total_image_transformations": 0,
+  "total_transformation_coverage": 312,
+  "reused_pipeline_count": 1,
+  "synthetic_transformations": 0,
+  "runtime_seconds": 33.685238100006245,
+  "peak_memory_mb": 74.05465888977051,
+  "comparison_dir": "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmpnfpeffo5\\dataset\\processed\\preprocessing\\clean_19972\\resolution_comparison\\selected\\S5_bilinear_224pad_v1",
+  "comparison_fingerprint": "c1f66361449d7a6ea30cbceea0a788f429953325519cd4f30f1652e1cd085393",
+  "generated_visualizations": [
+    "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmpnfpeffo5\\dataset\\processed\\preprocessing\\clean_19972\\resolution_comparison\\selected\\S5_bilinear_224pad_v1\\visualizations\\01_training_all_classes_resolution.png",
+    "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmpnfpeffo5\\dataset\\processed\\preprocessing\\clean_19972\\resolution_comparison\\selected\\S5_bilinear_224pad_v1\\visualizations\\02_synthetic_resolution_controls.png",
+    "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmpnfpeffo5\\dataset\\processed\\preprocessing\\clean_19972\\resolution_comparison\\selected\\S5_bilinear_224pad_v1\\visualizations\\03_geometry_memory_and_profiles.png"
+  ],
+  "test_images_accessed": 0,
+  "fitted_states_count": 0,
+  "status": "COMPLETED_AND_VERIFIED",
+  "errors": [],
+  "warnings": []
+}

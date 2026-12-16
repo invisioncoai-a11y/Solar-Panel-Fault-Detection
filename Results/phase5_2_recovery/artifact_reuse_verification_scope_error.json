@@ -1,0 +1,28 @@
+{
+  "artifacts_checked": 131,
+  "changed_contents_or_timestamps": [
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/cv_parameter_stability.csv",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/execution_summary.json",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/fitted_parameter_comparison.csv",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/normalization_algorithm_comparison.csv",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/normalization_clipping_analysis.csv",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/Normalization_Comparison_Report.md",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/normalization_information_preservation.csv",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/normalization_partition_statistics.csv",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/per_class_normalization_statistics.csv",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/source_integrity_validation.json",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/01_p0_vs_all_seven_normalizations.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/02_representative_12_classes_normalized_grid.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/03_original_vs_normalized_intensity_histograms.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/04_low_contrast_sample_comparison.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/05_high_intensity_sample_comparison.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/06_normal_vs_anomaly_intensity_distribution.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/07_local_bright_region_preservation.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/08_local_dark_region_preservation.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/09_horizontal_and_vertical_intensity_profiles.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/10_clipping_information_loss_comparison.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/11_fitted_global_parameter_comparison.png",
+    "dataset/processed/preprocessing/clean_19972/normalization_comparison/visualizations/12_cv_fold_fitted_parameter_stability.png"
+  ],
+  "status": "FAIL"
+}

@@ -1,0 +1,29 @@
+{
+  "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+  "test_sample_count": 3002,
+  "locked": true,
+  "test_sample_ids_sha256_expected": "5c94dbdd521908a5e9bbce48df4eb948129483698f90759ed8d58ee2f7d1c820",
+  "test_sample_ids_sha256_verified": "5c94dbdd521908a5e9bbce48df4eb948129483698f90759ed8d58ee2f7d1c820",
+  "guard_blocks_pre_eval_fitting": true,
+  "guard_blocks_test_sample_overlap": true,
+  "guard_locks_pre_phase10_eval": true,
+  "authorized_evaluation_phase": "10",
+  "forbidden_operations": [
+    "preprocessing_parameter_fitting",
+    "feature_scaler_fitting",
+    "pca_fitting",
+    "lda_fitting",
+    "feature_selection",
+    "hyperparameter_optimization",
+    "model_selection",
+    "early_stopping",
+    "checkpoint_selection",
+    "threshold_tuning",
+    "class_weight_calculation",
+    "oversampling_or_smote",
+    "undersampling",
+    "data_augmentation",
+    "model_training"
+  ],
+  "passed": true
+}

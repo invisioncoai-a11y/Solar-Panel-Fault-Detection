@@ -1,0 +1,178 @@
+[
+  {
+    "pipeline_id": "D1_mean_3x3",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 6.366241923882471,
+    "psnr_db": 34.96126226180059,
+    "ssim": 0.8835086010096597,
+    "edge_strength_retention": 0.21700539124351734,
+    "noise_variance_reduction_fraction": -5.7356369359996044
+  },
+  {
+    "pipeline_id": "D1_mean_3x3",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 8.564605317555397,
+    "psnr_db": 30.203863716631837,
+    "ssim": 0.7590974325299528,
+    "edge_strength_retention": 0.24575499503974862,
+    "noise_variance_reduction_fraction": 0.4476335020405516
+  },
+  {
+    "pipeline_id": "D2A_gaussian_3x3_sigma0_5",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 3.069203425651537,
+    "psnr_db": 38.854663294449495,
+    "ssim": 0.9440474264715331,
+    "edge_strength_retention": 0.7117729045243608,
+    "noise_variance_reduction_fraction": -0.12769161651117708
+  },
+  {
+    "pipeline_id": "D2A_gaussian_3x3_sigma0_5",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 9.370888970531057,
+    "psnr_db": 28.782582164711997,
+    "ssim": 0.7456419326620017,
+    "edge_strength_retention": 0.7911328901324106,
+    "noise_variance_reduction_fraction": 0.5113900666330538
+  },
+  {
+    "pipeline_id": "D2B_gaussian_3x3_sigma0_8",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 4.855332413732708,
+    "psnr_db": 36.519198710388224,
+    "ssim": 0.9265152785120201,
+    "edge_strength_retention": 0.3922735758943367,
+    "noise_variance_reduction_fraction": -2.6358415864031945
+  },
+  {
+    "pipeline_id": "D2B_gaussian_3x3_sigma0_8",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 7.829496778184462,
+    "psnr_db": 30.55205365571147,
+    "ssim": 0.7815427234542586,
+    "edge_strength_retention": 0.42590932019204086,
+    "noise_variance_reduction_fraction": 0.6005413774530389
+  },
+  {
+    "pipeline_id": "D3_median_3x3",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 6.878334194303065,
+    "psnr_db": 34.46189621478513,
+    "ssim": 0.8621376021793062,
+    "edge_strength_retention": 0.2523804713498128,
+    "noise_variance_reduction_fraction": -7.208789743877234
+  },
+  {
+    "pipeline_id": "D3_median_3x3",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 6.630367738493688,
+    "psnr_db": 33.70907450844683,
+    "ssim": 0.8750025638586222,
+    "edge_strength_retention": 0.23654252177854293,
+    "noise_variance_reduction_fraction": 0.5227437631802802
+  },
+  {
+    "pipeline_id": "D4A_bilateral_d3_color10_space1",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 1.606686367505486,
+    "psnr_db": 44.04219541612141,
+    "ssim": 0.9728466225120997,
+    "edge_strength_retention": 1.0043719147976784,
+    "noise_variance_reduction_fraction": 0.7218022014491153
+  },
+  {
+    "pipeline_id": "D4A_bilateral_d3_color10_space1",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 13.536140401528213,
+    "psnr_db": 25.636829250971235,
+    "ssim": 0.7008665382907986,
+    "edge_strength_retention": 1.162598833399135,
+    "noise_variance_reduction_fraction": -4.638707572295947e-05
+  },
+  {
+    "pipeline_id": "D4B_bilateral_d3_color20_space1",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 1.605007601518173,
+    "psnr_db": 44.226801632887344,
+    "ssim": 0.9749031127117337,
+    "edge_strength_retention": 0.9863456149328137,
+    "noise_variance_reduction_fraction": 0.7084436560536427
+  },
+  {
+    "pipeline_id": "D4B_bilateral_d3_color20_space1",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 13.551047296981455,
+    "psnr_db": 25.626283973333216,
+    "ssim": 0.6994276652015757,
+    "edge_strength_retention": 1.1465611717399349,
+    "noise_variance_reduction_fraction": -0.0024950294623026833
+  },
+  {
+    "pipeline_id": "D5_wiener_3x3",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 2.0660686146865,
+    "psnr_db": 44.04773251486128,
+    "ssim": 0.9668482259933757,
+    "edge_strength_retention": 0.898546908876823,
+    "noise_variance_reduction_fraction": 0.08033455652957096
+  },
+  {
+    "pipeline_id": "D5_wiener_3x3",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 12.56996952148959,
+    "psnr_db": 26.282888786037873,
+    "ssim": 0.685109258625907,
+    "edge_strength_retention": 0.9366733309648806,
+    "noise_variance_reduction_fraction": 0.11238443525551296
+  },
+  {
+    "pipeline_id": "D6_nlm_patch3_search7_h3",
+    "noise_type": "gaussian",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 3.046948369464094,
+    "rmse_dn": 1.3479477436602403,
+    "psnr_db": 45.94751806874904,
+    "ssim": 0.9858753880612515,
+    "edge_strength_retention": 1.014575339724042,
+    "noise_variance_reduction_fraction": 0.7869239982024095
+  },
+  {
+    "pipeline_id": "D6_nlm_patch3_search7_h3",
+    "noise_type": "salt_pepper",
+    "fixtures": 11,
+    "noisy_input_rmse_dn": 13.535754085188186,
+    "rmse_dn": 13.535799377441792,
+    "psnr_db": 25.63701216189802,
+    "ssim": 0.7009353952265165,
+    "edge_strength_retention": 1.1644558777613723,
+    "noise_variance_reduction_fraction": -4.896922092288071e-06
+  }
+]

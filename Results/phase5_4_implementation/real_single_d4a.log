@@ -1,0 +1,12 @@
+[Phase 5.4] Verifying original sources, P0, seven normalization bundles, eighteen states and nine contrast bundles...
+[Phase 5.4] Loading authorized native uint8 images; test decoding remains blocked...
+[Phase 5.4] D4A_bilateral_d3_color10_space1: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] Rendering sixteen figures, separating training examples from synthetic references...
+PHASE 5.4 INDEPENDENT NOISE REDUCTION
+Status: COMPLETED_AND_VERIFIED
+Configurations: 1; new real transformations: 0; coverage: 16,970; reused: 1
+New isolated synthetic outputs: 0; test accesses: 0; dataset fits: 0
+D4A_bilateral_d3_color10_space1: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+Fingerprint: e4e1f58b405cb5d21b3c7a54e2e8967ea475aa71b83d92d43313485be63b3d38
+Runtime: 226.581s; peak traced: 245.918 MiB
+Artifacts: A:\first semester 2027\pattern recognition\project\dataset\processed\preprocessing\clean_19972\noise_reduction_comparison\selected\D4A_bilateral_d3_color10_space1

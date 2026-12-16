@@ -1,0 +1,22 @@
+test_all_outputs_native_finite_immutable_and_repeatable (Tests.test_phase5_3_contrast.TestContrastMath.test_all_outputs_native_finite_immutable_and_repeatable) ... ok
+test_atomic_json_failed_replace_preserves_previous_file (Tests.test_phase5_3_contrast.TestContrastMath.test_atomic_json_failed_replace_preserves_previous_file) ... ok
+test_clahe_independent_reference_all_prespecified_grids (Tests.test_phase5_3_contrast.TestContrastMath.test_clahe_independent_reference_all_prespecified_grids) ... ok
+test_clahe_padding_and_small_tile_counts (Tests.test_phase5_3_contrast.TestContrastMath.test_clahe_padding_and_small_tile_counts) ... ok
+test_diagnostics_entropy_scale_and_signed_michelson (Tests.test_phase5_3_contrast.TestContrastMath.test_diagnostics_entropy_scale_and_signed_michelson) ... ok
+test_equalization_cdf_min_and_constant_policy (Tests.test_phase5_3_contrast.TestContrastMath.test_equalization_cdf_min_and_constant_policy) ... ok
+test_gamma_formula_identity_and_endpoints (Tests.test_phase5_3_contrast.TestContrastMath.test_gamma_formula_identity_and_endpoints) ... ok
+test_gamma_strict_monotonicity_without_quantization (Tests.test_phase5_3_contrast.TestContrastMath.test_gamma_strict_monotonicity_without_quantization) ... ok
+test_import_order_fresh_process (Tests.test_phase5_3_contrast.TestContrastMath.test_import_order_fresh_process) ... ok
+test_invalid_inputs_and_parameters_fail (Tests.test_phase5_3_contrast.TestContrastMath.test_invalid_inputs_and_parameters_fail) ... ok
+test_local_mean_and_population_variance_against_explicit_neighborhoods (Tests.test_phase5_3_contrast.TestContrastMath.test_local_mean_and_population_variance_against_explicit_neighborhoods) ... ok
+test_local_uniform_near_uniform_and_negative_outputs (Tests.test_phase5_3_contrast.TestContrastMath.test_local_uniform_near_uniform_and_negative_outputs) ... ok
+test_previous_pipeline_definitions_and_normalization_config_unchanged (Tests.test_phase5_3_contrast.TestContrastMath.test_previous_pipeline_definitions_and_normalization_config_unchanged) ... ok
+test_registry_ids_and_later_phase_locks (Tests.test_phase5_3_contrast.TestContrastMath.test_registry_ids_and_later_phase_locks) ... ok
+test_01_p0_determinism_shape_dtype_and_pixel_preservation (Tests.test_preprocessing_and_features.TestTier3PreprocessingContracts.test_01_p0_determinism_shape_dtype_and_pixel_preservation) ... ok
+test_02_invalid_inputs_rejected_strictly (Tests.test_preprocessing_and_features.TestTier3PreprocessingContracts.test_02_invalid_inputs_rejected_strictly) ... ok
+test_03_operation_serialization_and_locked_registry (Tests.test_preprocessing_and_features.TestTier3PreprocessingContracts.test_03_operation_serialization_and_locked_registry) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.370s
+
+OK

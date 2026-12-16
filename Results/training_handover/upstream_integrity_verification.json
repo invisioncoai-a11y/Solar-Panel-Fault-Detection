@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "all_fingerprints_match": true,
+  "test_set_locked": true,
+  "fingerprints": {
+    "original_zip_sha256": {
+      "path": "dataset/InfraredSolarModules/2020-02-14_InfraredSolarModules.zip",
+      "expected": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+      "actual": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+      "match": true
+    },
+    "dataset_version_fingerprint": {
+      "path": "dataset/processed/clean_19972/dataset_version_fingerprint.sha256",
+      "expected": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+      "actual": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+      "match": true
+    },
+    "split_fingerprint": {
+      "path": "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/split_fingerprint.sha256",
+      "expected": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+      "actual": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+      "match": true
+    },
+    "cv_fingerprint": {
+      "path": "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation/cv_fingerprint.sha256",
+      "expected": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+      "actual": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+      "match": true
+    },
+    "foundation_fingerprint": {
+      "path": "dataset/processed/foundation_verification/foundation_fingerprint.sha256",
+      "expected": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+      "actual": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+      "match": true
+    }
+  }
+}

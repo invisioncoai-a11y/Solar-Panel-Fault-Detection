@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "RUN.py",
+    "--mode",
+    "preprocess-normalization",
+    "--pipeline",
+    "N4_global_zscore",
+    "--config",
+    "Configuration/base_config.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 105.58364369999617
+}

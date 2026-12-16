@@ -1,0 +1,29 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "tested_python_version": "3.12.10",
+  "requirement_files": [
+    "requirements.txt",
+    "requirements_core.txt",
+    "requirements_training.txt",
+    "requirements_ui.txt",
+    "requirements_dev.txt"
+  ],
+  "installed_packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3",
+    "PyYAML": "6.0.3",
+    "Pillow": "12.2.0",
+    "scikit-learn": "1.5.2",
+    "scikit-image": "0.26.0",
+    "opencv-python": "4.13.0.92",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "matplotlib": "3.9.4",
+    "seaborn": "0.13.2",
+    "streamlit": "1.68.0",
+    "pytest": "9.2.0",
+    "psutil": "7.2.2",
+    "joblib": "1.5.3"
+  }
+}

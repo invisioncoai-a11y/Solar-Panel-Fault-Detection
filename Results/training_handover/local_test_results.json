@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "suite": [
+    "Tests.test_architecture_contracts",
+    "Tests.test_dal_leakage_invariants",
+    "Tests.test_phase6_features",
+    "Tests.test_evaluation_metrics",
+    "Tests.test_models_and_training",
+    "Tests.test_handover_readiness"
+  ],
+  "tests_run": 19,
+  "passed": 19,
+  "failed": 0,
+  "errors": 0,
+  "duration_sec": 31.317,
+  "status": "PASS",
+  "synthetic_only_smoke_checks": true,
+  "production_training_executed": false
+}

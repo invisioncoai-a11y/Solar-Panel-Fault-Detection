@@ -1,0 +1,3477 @@
+[
+  {
+    "path": "Configuration/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Configuration/schema_validator.py",
+    "lines": 1296,
+    "definitions": [
+      "ConfigurationError",
+      "resolve_project_root",
+      "resolve_relative_to_root",
+      "_require_mapping",
+      "_require_non_empty_str",
+      "_require_positive_int",
+      "ConfigurationValidator",
+      "load_resolution_config",
+      "load_candidate_config",
+      "load_background_config",
+      "load_noise_reduction_config",
+      "load_contrast_config",
+      "__init__",
+      "load_base_config",
+      "load_acquisition_config",
+      "load_loading_config",
+      "load_inspection_config",
+      "load_exact_duplicate_config",
+      "load_exact_resolution_config",
+      "load_near_duplicate_config",
+      "load_dataset_versioning_config",
+      "load_dataset_splitting_config",
+      "load_dal_foundation_config",
+      "load_preprocessing_config",
+      "load_normalization_config",
+      "_req_float_list",
+      "_req_num"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Contracts/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Contracts/dataset_contracts.py",
+    "lines": 1430,
+    "definitions": [
+      "ImageRecord",
+      "DatasetManifest",
+      "DuplicateGroup",
+      "SplitAssignment",
+      "SplitManifest",
+      "SplitIntegrityReport",
+      "DatasetAcquisitionConfig",
+      "DatasetAcquisitionResult",
+      "DatasetLoadingConfig",
+      "DatasetSampleRecord",
+      "ImmutableDatasetManifest",
+      "DatasetLoadingResult",
+      "DatasetInspectionConfig",
+      "ManifestValidationResult",
+      "ImageQualityRecord",
+      "ImageStatisticsRecord",
+      "ClassDistributionRecord",
+      "DatasetQualityIssue",
+      "DatasetInspectionResult",
+      "ExactDuplicateDetectionConfig",
+      "BinaryDuplicateGroup",
+      "PixelDuplicateGroup",
+      "ExactMatchVerificationResult",
+      "UnifiedExactDuplicateGroup",
+      "DuplicateLabelConflict",
+      "DuplicateDistributionSummary",
+      "DuplicatePolicyPreview",
+      "ExactDuplicateAuditResult",
+      "ExactDuplicateResolutionConfig",
+      "RepresentativeSelectionResult",
+      "SampleRetentionDecision",
+      "ExclusionDecision",
+      "AmbiguousAnnotationRecord",
+      "ClassDistributionReconciliation",
+      "DuplicateResolutionSummary",
+      "CleaningPolicyValidationResult",
+      "ExactDuplicateResolutionResult",
+      "NearDuplicateDetectionConfig",
+      "PixelDistanceMetrics",
+      "StructuralSimilarityMetrics",
+      "PerceptualHashMetrics",
+      "SimilarityCandidatePair",
+      "SimilarityVerificationResult",
+      "TransformationSimilarityRecord",
+      "SimilarityConflictRecord",
+      "SimilarityGraphEdge",
+      "SimilarityGroup",
+      "SimilarityGroupAssignment",
+      "GroupConsistencyReport",
+      "ThresholdSensitivityResult",
+      "NearDuplicateAuditResult",
+      "DatasetVersioningConfig",
+      "CleanSampleRecord",
+      "DatasetVersionValidationResult",
+      "DatasetVersionResult",
+      "DatasetSplittingConfig",
+      "GroupPartitionAssignment",
+      "SplitLeakageValidationResult",
+      "CrossValidationIntegrityReport",
+      "TestSetLock",
+      "DatasetSplittingResult",
+      "DALFoundationConfig",
+      "FoundationVerificationResult"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Contracts/evaluation_contracts.py",
+    "lines": 65,
+    "definitions": [
+      "PredictionRecord",
+      "EvaluationMetrics",
+      "StatTestResult",
+      "RunResult"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Contracts/experiment_contracts.py",
+    "lines": 44,
+    "definitions": [
+      "ExperimentConfig",
+      "RuntimeProfile",
+      "PipelineStatus"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Contracts/feature_contracts.py",
+    "lines": 500,
+    "definitions": [
+      "PreprocessingSpec",
+      "FeatureSchema",
+      "FeatureMatrix",
+      "ReductionPipelineArtifact",
+      "PreprocessingConfig",
+      "OperationMetadata",
+      "PipelineRegistryEntry",
+      "FitScopeToken",
+      "PartitionSampleRef",
+      "SampleNumericalValidationRecord",
+      "PreprocessingResult",
+      "NormalizationConfig",
+      "FittedNormalizationState",
+      "NormalizationPipelineResult",
+      "NormalizationComparisonResult",
+      "ContrastConfig",
+      "ContrastPipelineResult",
+      "ContrastComparisonResult",
+      "NoiseReductionConfig",
+      "NoiseReductionPipelineResult",
+      "NoiseReductionComparisonResult",
+      "BackgroundCorrectionConfig",
+      "BackgroundPipelineResult",
+      "BackgroundComparisonResult",
+      "RepresentationConfig",
+      "RepresentationPipelineResult",
+      "RepresentationStageResult"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Contracts/model_contracts.py",
+    "lines": 54,
+    "definitions": [
+      "ModelSpec",
+      "TrainingConfig",
+      "CheckpointMetadata",
+      "ModelComplexitySummary"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/dal_core.py",
+    "lines": 410,
+    "definitions": [
+      "DALCore",
+      "__init__",
+      "run_acquisition",
+      "run_dataset_loading",
+      "run_dataset_inspection",
+      "run_exact_duplicate_detection",
+      "run_exact_duplicate_resolution",
+      "run_near_duplicate_detection",
+      "run_dataset_versioning",
+      "run_dataset_splitting",
+      "run_foundation_verification",
+      "run_data_foundation",
+      "run_preprocessing_baseline",
+      "run_normalization",
+      "run_background",
+      "run_resolution",
+      "run_anomaly_regions",
+      "run_noise_reduction",
+      "run_contrast",
+      "execute_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/Data_Acquisition/__init__.py",
+    "lines": 11,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Acquisition/acquisition_status_reporter.py",
+    "lines": 108,
+    "definitions": [
+      "_deduplicate_messages",
+      "AcquisitionOrchestrationService",
+      "format_acquisition_summary",
+      "execute"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Acquisition/archive_discovery.py",
+    "lines": 47,
+    "definitions": [
+      "ArchiveDiscoveryReport",
+      "discover_archive"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Acquisition/checksum_verifier.py",
+    "lines": 85,
+    "definitions": [
+      "ChecksumVerificationReport",
+      "verify_archive_checksum"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Acquisition/extracted_dataset_discovery.py",
+    "lines": 62,
+    "definitions": [
+      "ExtractedDatasetDiscoveryReport",
+      "discover_extracted_dataset"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Acquisition/local_dataset_discovery.py",
+    "lines": 37,
+    "definitions": [
+      "LocalDatasetDiscoveryReport",
+      "discover_local_dataset"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Acquisition/path_resolver.py",
+    "lines": 36,
+    "definitions": [
+      "ResolvedDatasetPaths",
+      "resolve_dataset_paths",
+      "_to_path"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Acquisition/structure_verifier.py",
+    "lines": 94,
+    "definitions": [
+      "StructureVerificationReport",
+      "verify_dataset_structure"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/__init__.py",
+    "lines": 11,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/binary_duplicate_detector.py",
+    "lines": 67,
+    "definitions": [
+      "_id_sort_key",
+      "detect_binary_duplicate_candidates"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_group_builder.py",
+    "lines": 157,
+    "definitions": [
+      "_sample_sort_key",
+      "build_unified_duplicate_groups",
+      "_find",
+      "_union"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_label_analyzer.py",
+    "lines": 134,
+    "definitions": [
+      "analyze_labels_and_distributions"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_policy_preview.py",
+    "lines": 126,
+    "definitions": [
+      "_numeric_key",
+      "build_policy_preview"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_reporter.py",
+    "lines": 312,
+    "definitions": [
+      "_csv_str",
+      "persist_exact_duplicate_artifacts",
+      "_w_csv",
+      "_w_json",
+      "_w_text",
+      "_conf_rows"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_risk_analyzer.py",
+    "lines": 41,
+    "definitions": [
+      "build_duplicate_leakage_risk_markdown"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/exact_duplicate_service.py",
+    "lines": 362,
+    "definitions": [
+      "ExactDuplicateAuditService",
+      "format_exact_duplicate_summary",
+      "execute",
+      "_failed"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/exact_match_verifier.py",
+    "lines": 146,
+    "definitions": [
+      "verify_binary_candidate_group",
+      "verify_pixel_candidate_group",
+      "verify_all_candidate_groups"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/pixel_duplicate_detector.py",
+    "lines": 65,
+    "definitions": [
+      "_id_sort_key",
+      "detect_pixel_duplicate_candidates"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/__init__.py",
+    "lines": 59,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/ambiguity_registry.py",
+    "lines": 87,
+    "definitions": [
+      "_evidence_ref",
+      "build_ambiguous_annotations_registry"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/class_distribution_reconciler.py",
+    "lines": 131,
+    "definitions": [
+      "reconcile_class_distributions"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/cleaning_policy_validator.py",
+    "lines": 242,
+    "definitions": [
+      "validate_cleaning_policy"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/cross_binary_conflict_handler.py",
+    "lines": 113,
+    "definitions": [
+      "CrossBinaryConflictOutput",
+      "_evidence_ref",
+      "resolve_cross_binary_conflicts"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/cross_class_conflict_handler.py",
+    "lines": 114,
+    "definitions": [
+      "CrossClassConflictOutput",
+      "_evidence_ref",
+      "resolve_cross_class_conflicts"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/duplicate_audit_validator.py",
+    "lines": 365,
+    "definitions": [
+      "LoadedExactAuditBundle",
+      "_parse_bool",
+      "_split_semi",
+      "_read_csv_rows",
+      "_failed_bundle",
+      "validate_and_load_exact_audit",
+      "valid"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/exclusion_manifest_builder.py",
+    "lines": 143,
+    "definitions": [
+      "collect_exclusion_decisions",
+      "build_exclusions_summary_markdown"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/representative_selector.py",
+    "lines": 83,
+    "definitions": [
+      "_parse_numeric_image_id",
+      "select_deterministic_representative"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/resolution_reporter.py",
+    "lines": 338,
+    "definitions": [
+      "_csv_str",
+      "_check_existing_compatibility",
+      "persist_exact_resolution_artifacts",
+      "_w_csv",
+      "_w_json",
+      "_w_text"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/resolution_service.py",
+    "lines": 361,
+    "definitions": [
+      "ExactDuplicateResolutionService",
+      "format_resolution_summary_console",
+      "execute",
+      "_failed"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/retention_decision_builder.py",
+    "lines": 81,
+    "definitions": [
+      "build_complete_retention_decisions"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Label_Conflict_Handling/same_class_duplicate_resolver.py",
+    "lines": 134,
+    "definitions": [
+      "SameClassResolutionOutput",
+      "_evidence_ref",
+      "resolve_same_class_duplicates"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/__init__.py",
+    "lines": 91,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/candidate_pair_discovery.py",
+    "lines": 196,
+    "definitions": [
+      "CandidateDiscoveryOutput",
+      "_make_pair_id",
+      "discover_candidate_pairs"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/connected_component_grouper.py",
+    "lines": 394,
+    "definitions": [
+      "GroupingBundle",
+      "_UnionFind",
+      "_deterministic_group_id",
+      "_compute_diameter_and_bridges",
+      "build_connected_component_groups",
+      "detect_excluded_sample_bridges",
+      "assess_minority_class_impact",
+      "__init__",
+      "find",
+      "union"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/group_consistency_validator.py",
+    "lines": 142,
+    "definitions": [
+      "validate_group_consistency"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/native_image_cache.py",
+    "lines": 79,
+    "definitions": [
+      "NativeImageCache",
+      "build_native_image_cache"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/near_duplicate_reporter.py",
+    "lines": 484,
+    "definitions": [
+      "_csv_str",
+      "_check_existing_compatibility",
+      "_pair_headers",
+      "_verification_row",
+      "_sensitivity_headers",
+      "_sensitivity_row",
+      "persist_near_duplicate_artifacts",
+      "_w_csv",
+      "_w_json",
+      "_w_text"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/near_duplicate_service.py",
+    "lines": 671,
+    "definitions": [
+      "_build_markdown_narratives",
+      "NearDuplicateAuditService",
+      "format_near_duplicate_summary_console",
+      "execute",
+      "_failed"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/perceptual_hash_metrics.py",
+    "lines": 140,
+    "definitions": [
+      "PerceptualHashTable",
+      "compute_ahash_bits",
+      "compute_dhash_bits",
+      "compute_phash_bits",
+      "hamming_distance",
+      "compute_single_pair_hash_metrics",
+      "precompute_perceptual_hash_table",
+      "compute_batch_hash_metrics"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/pixel_distance_metrics.py",
+    "lines": 73,
+    "definitions": [
+      "compute_pixel_distance_metrics",
+      "compute_batch_pixel_distances"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/resolution_manifest_validator.py",
+    "lines": 297,
+    "definitions": [
+      "LoadedResolutionBundle",
+      "_read_csv_rows",
+      "_failed_bundle",
+      "validate_and_load_resolution_state",
+      "valid"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_config_validator.py",
+    "lines": 50,
+    "definitions": [
+      "validate_similarity_runtime_config"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_conflict_analyzer.py",
+    "lines": 127,
+    "definitions": [
+      "analyze_similarity_conflicts",
+      "build_similarity_conflict_markdown"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_graph_builder.py",
+    "lines": 106,
+    "definitions": [
+      "policy_accepts_verification",
+      "_deterministic_edge_id",
+      "build_similarity_graph_edges"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_pair_verifier.py",
+    "lines": 114,
+    "definitions": [
+      "classify_similarity_tier",
+      "verify_candidate_pairs",
+      "summarize_tier_counts"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/structural_similarity_metrics.py",
+    "lines": 129,
+    "definitions": [
+      "compute_structural_metrics",
+      "compute_batch_structural_metrics"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/threshold_sensitivity_analyzer.py",
+    "lines": 261,
+    "definitions": [
+      "_evaluate_rule_on_population",
+      "run_threshold_sensitivity_and_policy_comparison"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/transformation_similarity_analyzer.py",
+    "lines": 296,
+    "definitions": [
+      "_pair_key",
+      "_scan_transform_against_native",
+      "_scan_global_offset_matches",
+      "run_transformation_similarity_audit"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/__init__.py",
+    "lines": 11,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/__init__.py",
+    "lines": 9,
+    "definitions": [
+      "execute_locked_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/candidate_configuration.py",
+    "lines": 57,
+    "definitions": [
+      "parse_candidate_config",
+      "build_candidate",
+      "verify_dependencies",
+      "implementation_fingerprint",
+      "identity"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/candidate_operations.py",
+    "lines": 76,
+    "definitions": [
+      "otsu_threshold",
+      "CandidateOperation",
+      "BrightPercentileOperation",
+      "DarkPercentileOperation",
+      "PositiveLocalOperation",
+      "NegativeLocalOperation",
+      "OtsuCandidateOperation",
+      "MorphBrightOperation",
+      "MorphDarkOperation",
+      "__init__",
+      "serialize_fitted_state",
+      "validate_output",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/candidate_reporter.py",
+    "lines": 28,
+    "definitions": [
+      "report_comparison"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/candidate_service.py",
+    "lines": 93,
+    "definitions": [
+      "aggregate",
+      "CandidateService",
+      "execute"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/components.py",
+    "lines": 33,
+    "definitions": [
+      "validate_mask",
+      "connected_components",
+      "component_records",
+      "pack_mask",
+      "unpack_mask"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/synthetic_validation.py",
+    "lines": 38,
+    "definitions": [
+      "fixtures",
+      "run_synthetic"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/__init__.py",
+    "lines": 9,
+    "definitions": [
+      "execute_locked_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/background_artifact_repository.py",
+    "lines": 67,
+    "definitions": [
+      "verify_dependencies",
+      "implementation_fingerprint",
+      "bundle_identity",
+      "load_background_bundle",
+      "persist_background_bundle"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/background_configuration.py",
+    "lines": 39,
+    "definitions": [
+      "parse_background_config"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/background_metrics.py",
+    "lines": 31,
+    "definitions": [
+      "image_metrics",
+      "analyze_training"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/background_reporter.py",
+    "lines": 30,
+    "definitions": [
+      "report_comparison"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/background_service.py",
+    "lines": 83,
+    "definitions": [
+      "BackgroundService",
+      "format_background_summary",
+      "execute"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/background_validator.py",
+    "lines": 34,
+    "definitions": [
+      "BackgroundOperation",
+      "parameters",
+      "validate_output",
+      "transform",
+      "estimate_background"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/gaussian_background.py",
+    "lines": 18,
+    "definitions": [
+      "GaussianBackgroundOperation",
+      "__init__",
+      "estimate_background"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/median_background.py",
+    "lines": 15,
+    "definitions": [
+      "MedianBackgroundOperation",
+      "__init__",
+      "estimate_background"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/morphological_tophat.py",
+    "lines": 25,
+    "definitions": [
+      "WhiteTopHatOperation",
+      "BlackTopHatOperation",
+      "__init__",
+      "estimate_background"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/plane_background.py",
+    "lines": 22,
+    "definitions": [
+      "PlaneBackgroundOperation",
+      "__init__",
+      "estimate_background"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Background_Correction/synthetic_validation.py",
+    "lines": 59,
+    "definitions": [
+      "fixtures",
+      "run_synthetic",
+      "add"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/__init__.py",
+    "lines": 12,
+    "definitions": [
+      "execute_locked_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/clahe.py",
+    "lines": 37,
+    "definitions": [
+      "tile_geometry",
+      "CLAHEOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_artifact_repository.py",
+    "lines": 143,
+    "definitions": [
+      "write_rows",
+      "verify_dependencies",
+      "implementation_fingerprint",
+      "bundle_identity",
+      "preprocessing_fingerprint",
+      "load_contrast_bundle",
+      "persist_contrast_bundle"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_configuration.py",
+    "lines": 55,
+    "definitions": [
+      "parse_contrast_config"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_information_analysis.py",
+    "lines": 48,
+    "definitions": [
+      "analyze_training"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_metrics.py",
+    "lines": 49,
+    "definitions": [
+      "image_contrast_metrics",
+      "MetricAccumulator",
+      "__init__",
+      "add",
+      "summary"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_reporter.py",
+    "lines": 54,
+    "definitions": [
+      "report_comparison"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_service.py",
+    "lines": 121,
+    "definitions": [
+      "plot_samples",
+      "ContrastService",
+      "format_contrast_summary_console",
+      "execute"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/contrast_validator.py",
+    "lines": 45,
+    "definitions": [
+      "ContrastOperation",
+      "finite_positive",
+      "validate_contrast_sample",
+      "validate_output",
+      "check_params"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/gamma_correction.py",
+    "lines": 19,
+    "definitions": [
+      "GammaCorrectionOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/histogram_equalization.py",
+    "lines": 26,
+    "definitions": [
+      "HistogramEqualizationOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Contrast_Enhancement/local_contrast_normalization.py",
+    "lines": 42,
+    "definitions": [
+      "local_moments",
+      "LocalContrastNormalizationOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/__init__.py",
+    "lines": 9,
+    "definitions": [
+      "execute_locked_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/bilateral_filter.py",
+    "lines": 26,
+    "definitions": [
+      "BilateralFilterOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/edge_preservation_analyzer.py",
+    "lines": 24,
+    "definitions": [
+      "gradient",
+      "ratio",
+      "edge_metrics",
+      "detail"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/gaussian_filter.py",
+    "lines": 21,
+    "definitions": [
+      "gaussian_kernel",
+      "GaussianFilterOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/impulse_preservation_analyzer.py",
+    "lines": 15,
+    "definitions": [
+      "peak_metrics"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/mean_filter.py",
+    "lines": 14,
+    "definitions": [
+      "MeanFilterOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/median_filter.py",
+    "lines": 12,
+    "definitions": [
+      "MedianFilterOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_artifact_repository.py",
+    "lines": 80,
+    "definitions": [
+      "verify_dependencies",
+      "implementation_fingerprint",
+      "bundle_identity",
+      "load_noise_bundle",
+      "persist_noise_bundle"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_configuration.py",
+    "lines": 50,
+    "definitions": [
+      "parse_noise_config"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_metrics.py",
+    "lines": 35,
+    "definitions": [
+      "image_metrics",
+      "summary",
+      "analyze_training"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_reporter.py",
+    "lines": 55,
+    "definitions": [
+      "report_comparison"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_service.py",
+    "lines": 98,
+    "definitions": [
+      "NoiseReductionService",
+      "format_noise_summary",
+      "execute"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/noise_reduction_validator.py",
+    "lines": 31,
+    "definitions": [
+      "NoiseOperation",
+      "fixed_three",
+      "parameters",
+      "finish"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/non_local_means.py",
+    "lines": 31,
+    "definitions": [
+      "NonLocalMeansOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/synthetic_validation.py",
+    "lines": 89,
+    "definitions": [
+      "clean_fixtures",
+      "fixture_inputs",
+      "ssim",
+      "restoration_metrics",
+      "run_synthetic",
+      "flat"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Noise_Reduction/wiener_filter.py",
+    "lines": 18,
+    "definitions": [
+      "WienerFilterOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/__init__.py",
+    "lines": 45,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/fixed_range_scaling.py",
+    "lines": 52,
+    "definitions": [
+      "FixedRangeScalingOperation",
+      "__init__",
+      "validate_output",
+      "transform",
+      "transform_batch",
+      "inverse_transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/global_percentile_normalization.py",
+    "lines": 114,
+    "definitions": [
+      "GlobalPercentileNormalizationOperation",
+      "__init__",
+      "validate_output",
+      "_fit_impl",
+      "transform_with_meta",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/global_robust_scaling.py",
+    "lines": 104,
+    "definitions": [
+      "GlobalRobustScalingOperation",
+      "__init__",
+      "validate_output",
+      "_fit_impl",
+      "transform",
+      "transform_batch",
+      "inverse_transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/global_zscore.py",
+    "lines": 101,
+    "definitions": [
+      "GlobalZScoreOperation",
+      "__init__",
+      "validate_output",
+      "_fit_impl",
+      "transform",
+      "transform_batch",
+      "inverse_transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_artifact_reuse.py",
+    "lines": 122,
+    "definitions": [
+      "implementation_fingerprint",
+      "_jsonable",
+      "_restore",
+      "persist_completed_bundle",
+      "load_verified_bundle"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_integrity.py",
+    "lines": 180,
+    "definitions": [
+      "read_rows",
+      "read_json",
+      "require",
+      "verify_normalization_sources"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_reporter.py",
+    "lines": 222,
+    "definitions": [
+      "_csv_str",
+      "_check_existing_compatibility",
+      "persist_pipeline_normalization_artifacts",
+      "persist_normalization_comparison_artifacts",
+      "_w_text",
+      "_w_json",
+      "_w_csv"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_service.py",
+    "lines": 855,
+    "definitions": [
+      "_read_sha256_token",
+      "NormalizationService",
+      "format_normalization_summary_console",
+      "execute",
+      "_to_loader_proxy",
+      "_build_operation",
+      "_run_single_pipeline"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_state.py",
+    "lines": 60,
+    "definitions": [
+      "build_fitted_normalization_state"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_state_repository.py",
+    "lines": 48,
+    "definitions": [
+      "persist_fitted_state"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_statistics.py",
+    "lines": 189,
+    "definitions": [
+      "compute_histogram_256",
+      "histogram_mean_std",
+      "histogram_quantile",
+      "compute_float_array_statistics",
+      "_jaccard_topk",
+      "_safe_corr",
+      "compute_domain_information_preservation",
+      "_val_at_rank"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/normalization_validator.py",
+    "lines": 141,
+    "definitions": [
+      "NormalizationSampleValidation",
+      "validate_normalized_sample"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/per_image_minmax.py",
+    "lines": 64,
+    "definitions": [
+      "PerImageMinMaxOperation",
+      "__init__",
+      "validate_output",
+      "transform_with_meta",
+      "transform",
+      "inverse_transform_with_meta"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/per_image_percentile_normalization.py",
+    "lines": 80,
+    "definitions": [
+      "PerImagePercentileNormalizationOperation",
+      "__init__",
+      "validate_output",
+      "transform_with_meta",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Normalization/per_image_zscore.py",
+    "lines": 65,
+    "definitions": [
+      "PerImageZScoreOperation",
+      "__init__",
+      "validate_output",
+      "transform_with_meta",
+      "transform",
+      "inverse_transform_with_meta"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/__init__.py",
+    "lines": 37,
+    "definitions": [
+      "__getattr__"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/background_pipeline_builder.py",
+    "lines": 19,
+    "definitions": [
+      "build_background_pipeline"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/base_preprocessing_operation.py",
+    "lines": 157,
+    "definitions": [
+      "BasePreprocessingOperation",
+      "__init__",
+      "validate_input",
+      "validate_output",
+      "fit",
+      "_fit_impl",
+      "transform",
+      "fit_transform",
+      "serialize_fitted_state",
+      "get_fingerprint",
+      "to_metadata"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/fit_scope_guard.py",
+    "lines": 209,
+    "definitions": [
+      "FitScopeGuard",
+      "__init__",
+      "authorize_outer_train_fit",
+      "authorize_cv_fold_fit",
+      "assert_token_valid_for_cv_fold",
+      "assert_partition_transform_allowed",
+      "run_self_verification_checks"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/noise_pipeline_builder.py",
+    "lines": 19,
+    "definitions": [
+      "build_noise_pipeline"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/operation_registry.py",
+    "lines": 212,
+    "definitions": [
+      "OperationRegistry",
+      "PipelineRegistry",
+      "__init__",
+      "instantiate",
+      "list_metadata",
+      "__init__",
+      "_load_entries",
+      "get",
+      "list_all"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/partition_aware_loader.py",
+    "lines": 236,
+    "definitions": [
+      "_read_csv_rows",
+      "_read_sha256_token",
+      "LoadedPartitionBundle",
+      "PartitionAwareLoader",
+      "__init__",
+      "validate_and_load_manifests",
+      "iter_partition_samples",
+      "_to_refs"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/pipeline_builder.py",
+    "lines": 61,
+    "definitions": [
+      "build_authorized_pipeline",
+      "build_contrast_pipeline"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/pipeline_executor.py",
+    "lines": 273,
+    "definitions": [
+      "execute_contrast_partition",
+      "PipelineExecutionStats",
+      "execute_baseline_pipeline",
+      "_finalize_stats"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/preprocessing_artifact_repository.py",
+    "lines": 201,
+    "definitions": [
+      "_csv_str",
+      "_check_existing_compatibility",
+      "persist_preprocessing_artifacts",
+      "_w_text",
+      "_w_json"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Pipeline_Management/representation_artifact_repository.py",
+    "lines": 96,
+    "definitions": [
+      "array_hash",
+      "fingerprint",
+      "manifest_row",
+      "validate_rows",
+      "load_bundle",
+      "persist_bundle"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/preprocessing_core.py",
+    "lines": 264,
+    "definitions": [
+      "PreprocessingCore",
+      "format_preprocessing_summary_console",
+      "execute_resolution",
+      "execute_candidates",
+      "execute_background",
+      "execute_noise_reduction",
+      "execute_contrast",
+      "execute_baseline",
+      "execute_normalization"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Preprocessing_Validation/__init__.py",
+    "lines": 31,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Preprocessing_Validation/input_validator.py",
+    "lines": 73,
+    "definitions": [
+      "InputValidationOutcome",
+      "validate_native_input"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Preprocessing_Validation/numerical_validator.py",
+    "lines": 81,
+    "definitions": [
+      "NumericalComparisonOutcome",
+      "evaluate_numerical_preservation"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Preprocessing_Validation/output_validator.py",
+    "lines": 76,
+    "definitions": [
+      "OutputValidationOutcome",
+      "validate_preprocessed_output"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Preprocessing_Validation/pixel_preservation_validator.py",
+    "lines": 10,
+    "definitions": [
+      "verify_exact_pixel_preservation"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Preprocessing_Validation/preprocessing_integrity_validator.py",
+    "lines": 31,
+    "definitions": [
+      "validate_preprocessing_run_integrity"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Raw_Baseline/__init__.py",
+    "lines": 13,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Raw_Baseline/dtype_conversion.py",
+    "lines": 59,
+    "definitions": [
+      "Float32RepresentationOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Raw_Baseline/raw_baseline_pipeline.py",
+    "lines": 49,
+    "definitions": [
+      "RawBaselinePipeline",
+      "__init__",
+      "from_config",
+      "transform",
+      "get_fingerprint"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Raw_Baseline/raw_identity.py",
+    "lines": 41,
+    "definitions": [
+      "RawPixelIdentityOperation",
+      "__init__",
+      "transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Resolution_Transformation/__init__.py",
+    "lines": 9,
+    "definitions": [
+      "execute_locked_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Resolution_Transformation/resolution_configuration.py",
+    "lines": 61,
+    "definitions": [
+      "parse_resolution_config",
+      "build_resolution",
+      "verify_dependencies",
+      "implementation_fingerprint",
+      "identity"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Resolution_Transformation/resolution_operations.py",
+    "lines": 68,
+    "definitions": [
+      "resize_float",
+      "validity_mask",
+      "ResolutionOperation",
+      "Nearest2xOperation",
+      "Bilinear2xOperation",
+      "Bicubic2xOperation",
+      "Square224Operation",
+      "AspectPad224Operation",
+      "__init__",
+      "transform",
+      "validate_output"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Resolution_Transformation/resolution_reporter.py",
+    "lines": 30,
+    "definitions": [
+      "report_comparison"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Resolution_Transformation/resolution_service.py",
+    "lines": 89,
+    "definitions": [
+      "aggregate",
+      "ResolutionService",
+      "execute"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Preprocessing/Resolution_Transformation/synthetic_validation.py",
+    "lines": 42,
+    "definitions": [
+      "fixtures",
+      "check_output",
+      "run_synthetic"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/__init__.py",
+    "lines": 45,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/class_target_calculator.py",
+    "lines": 41,
+    "definitions": [
+      "_apportion_integer",
+      "compute_target_allocations"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/cross_validation_splitter.py",
+    "lines": 181,
+    "definitions": [
+      "CrossValidationResult",
+      "build_training_only_cv_folds"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/dataset_split_config.py",
+    "lines": 44,
+    "definitions": [
+      "resolve_expected_version_fingerprint"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/group_assignment_loader.py",
+    "lines": 111,
+    "definitions": [
+      "LoadedCleanVersionBundle",
+      "_read_csv",
+      "load_clean_version_for_splitting",
+      "valid"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/split_assignment_builder.py",
+    "lines": 37,
+    "definitions": [
+      "build_sample_split_manifests"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/split_distribution_analyzer.py",
+    "lines": 128,
+    "definitions": [
+      "SplitDistributionSummary",
+      "analyze_split_distributions"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/split_fingerprint.py",
+    "lines": 66,
+    "definitions": [
+      "compute_split_fingerprint",
+      "compute_cv_fingerprint"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/split_leakage_validator.py",
+    "lines": 247,
+    "definitions": [
+      "LeakageAuditOutputs",
+      "validate_split_leakage_and_diagnostics",
+      "_pair_overlap"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/split_repository.py",
+    "lines": 226,
+    "definitions": [
+      "_csv_str",
+      "_check_existing_compatibility",
+      "persist_split_artifacts",
+      "_w_csv",
+      "_w_json",
+      "_w_text"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/splitting_service.py",
+    "lines": 327,
+    "definitions": [
+      "_build_split_report_md",
+      "DatasetSplittingService",
+      "format_splitting_summary_console",
+      "execute",
+      "_failed"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/stratified_group_splitter.py",
+    "lines": 157,
+    "definitions": [
+      "GroupSplitResult",
+      "assign_groups_stratified",
+      "_multi_key"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Data_Splitting/test_set_guard.py",
+    "lines": 84,
+    "definitions": [
+      "create_test_set_lock",
+      "assert_test_set_protected"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/__init__.py",
+    "lines": 11,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/annotation_quality_inspector.py",
+    "lines": 59,
+    "definitions": [
+      "inspect_annotation_quality"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/class_distribution_analyzer.py",
+    "lines": 41,
+    "definitions": [
+      "analyze_class_distribution"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/class_imbalance_analyzer.py",
+    "lines": 61,
+    "definitions": [
+      "analyze_class_imbalance"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/dataset_ordering_inspector.py",
+    "lines": 82,
+    "definitions": [
+      "inspect_dataset_ordering"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/dataset_quality_reporter.py",
+    "lines": 243,
+    "definitions": [
+      "_csv_str",
+      "persist_inspection_artifacts"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/dataset_structure_inspector.py",
+    "lines": 60,
+    "definitions": [
+      "inspect_dataset_structure"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/image_quality_inspector.py",
+    "lines": 114,
+    "definitions": [
+      "compute_jpeg_blockiness_ratio",
+      "assess_image_quality"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/inspection_service.py",
+    "lines": 332,
+    "definitions": [
+      "DatasetInspectionOrchestrationService",
+      "format_inspection_summary",
+      "execute",
+      "_failed"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/manifest_validator.py",
+    "lines": 277,
+    "definitions": [
+      "LoadedManifestBundle",
+      "_parse_bool",
+      "validate_and_load_manifest"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/pixel_statistics_inspector.py",
+    "lines": 212,
+    "definitions": [
+      "compute_image_pixel_statistics",
+      "summarize_histogram",
+      "PixelStatisticsAccumulator",
+      "__init__",
+      "update",
+      "_summarize_image_distributions",
+      "finalize"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/quality_issue_registry.py",
+    "lines": 134,
+    "definitions": [
+      "build_quality_issue_registry",
+      "_add"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Inspection_and_Validation/spatial_intensity_analyzer.py",
+    "lines": 118,
+    "definitions": [
+      "SpatialIntensityAccumulator",
+      "__init__",
+      "update",
+      "_center_border_metrics",
+      "finalize"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/__init__.py",
+    "lines": 11,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/annotation_mapper.py",
+    "lines": 102,
+    "definitions": [
+      "MappedSamplePair",
+      "AnnotationMappingReport",
+      "map_annotations_to_images"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/annotation_parser.py",
+    "lines": 126,
+    "definitions": [
+      "ParsedAnnotationEntry",
+      "AnnotationParseSummary",
+      "parse_annotations"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/image_loader.py",
+    "lines": 71,
+    "definitions": [
+      "NativeImageLoadResult",
+      "load_native_image"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/image_path_resolver.py",
+    "lines": 66,
+    "definitions": [
+      "ResolvedImagePathResult",
+      "resolve_safe_image_path"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/image_property_inspector.py",
+    "lines": 118,
+    "definitions": [
+      "ImageInspectionReport",
+      "inspect_image_properties"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/label_encoder.py",
+    "lines": 51,
+    "definitions": [
+      "encode_multiclass_label",
+      "encode_binary_label",
+      "export_class_mapping_metadata"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/loading_status_reporter.py",
+    "lines": 235,
+    "definitions": [
+      "_deduplicate",
+      "DatasetLoadingOrchestrationService",
+      "format_loading_summary",
+      "execute",
+      "_failure_result"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/manifest_builder.py",
+    "lines": 175,
+    "definitions": [
+      "ManifestBuildOutcome",
+      "compute_manifest_fingerprint",
+      "build_immutable_manifest"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/manifest_repository.py",
+    "lines": 217,
+    "definitions": [
+      "IncompatibleManifestError",
+      "_csv_to_string",
+      "_check_existing_compatibility",
+      "persist_manifest_bundle"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/metadata_loader.py",
+    "lines": 227,
+    "definitions": [
+      "OriginalIntegrityReport",
+      "RawMetadataLoadReport",
+      "_count_line_endings",
+      "_stream_zip_member_sha256",
+      "verify_extracted_against_archive",
+      "load_raw_metadata",
+      "_reject_duplicate_pairs"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Loading/sample_builder.py",
+    "lines": 94,
+    "definitions": [
+      "_canonical_id_sort_key",
+      "build_sample_records"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/dataset_providers.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/Dataset_Versioning/__init__.py",
+    "lines": 33,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/clean_manifest_builder.py",
+    "lines": 93,
+    "definitions": [
+      "build_clean_manifest"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/dataset_version_registry.py",
+    "lines": 67,
+    "definitions": [
+      "register_dataset_version"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/dataset_version_repository.py",
+    "lines": 241,
+    "definitions": [
+      "_csv_str",
+      "_check_existing_compatibility",
+      "persist_dataset_version_artifacts",
+      "_w_csv",
+      "_w_json",
+      "_w_text"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/dataset_version_validator.py",
+    "lines": 141,
+    "definitions": [
+      "validate_dataset_version"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/eligibility_resolver.py",
+    "lines": 78,
+    "definitions": [
+      "ResolvedEligibilitySet",
+      "resolve_eligibility"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/exclusion_lineage_builder.py",
+    "lines": 33,
+    "definitions": [
+      "build_exclusion_lineage"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/similarity_group_integrator.py",
+    "lines": 74,
+    "definitions": [
+      "IntegratedSimilarityGroups",
+      "integrate_similarity_groups"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/source_artifact_validator.py",
+    "lines": 242,
+    "definitions": [
+      "LoadedVersioningSources",
+      "_read_csv",
+      "_verify_ssim_implementation",
+      "validate_and_load_versioning_sources",
+      "valid",
+      "_fail"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/version_fingerprint.py",
+    "lines": 63,
+    "definitions": [
+      "compute_dataset_version_fingerprint"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Dataset_Versioning/versioning_service.py",
+    "lines": 318,
+    "definitions": [
+      "_build_version_report_md",
+      "DatasetVersioningService",
+      "format_versioning_summary_console",
+      "execute",
+      "_failed"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/duplicate_resolver.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/Foundation_Verification/__init__.py",
+    "lines": 13,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Foundation_Verification/environment_inspector.py",
+    "lines": 55,
+    "definitions": [
+      "_pkg_version",
+      "collect_environment_manifest"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/Foundation_Verification/foundation_audit_service.py",
+    "lines": 633,
+    "definitions": [
+      "_read_json",
+      "_read_csv_rows",
+      "_read_sha256_token",
+      "_canonical_hash",
+      "_scan_image_files_under",
+      "FoundationAuditService",
+      "format_foundation_summary_console",
+      "execute",
+      "_build_markdown_report",
+      "_write_j",
+      "_write_t"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "DAL/leakage_aware_splitter.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/metadata_loader.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/preprocessing_ops.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "DAL/preprocessing_pipeline.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Evaluation/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Evaluation/calibration_and_errors.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Evaluation/classification_metrics.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Evaluation/efficiency_profiler.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Evaluation/evaluation_core.py",
+    "lines": 19,
+    "definitions": [
+      "EvaluationCore",
+      "__init__",
+      "execute_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Evaluation/statistical_tests.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/base_experiment.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/experiments_core.py",
+    "lines": 19,
+    "definitions": [
+      "ExperimentsCore",
+      "__init__",
+      "execute_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/runner_ablations.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/runner_baselines.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/runner_comparison.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/runner_deep_learning.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Experiments/runner_leakage_audit.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/base_extractor.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/dimensionality_reduction.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/feature_engineering_core.py",
+    "lines": 19,
+    "definitions": [
+      "FeatureEngineeringCore",
+      "__init__",
+      "execute_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/feature_registry.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/frequency_features.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/global_hist_features.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/gradient_hog_features.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/spatial_zoning_features.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/texture_features.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Feature_Engineering/thermal_blob_features.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/base_model.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/classical/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/classical/classical_wrappers.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/classical/ensemble_wrappers.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/deep_learning/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/deep_learning/literature_approx.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/deep_learning/native_pv_cnn.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/deep_learning/transfer_backbones.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Models/models_core.py",
+    "lines": 19,
+    "definitions": [
+      "ModelsCore",
+      "__init__",
+      "execute_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Tests/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Tests/test_architecture_contracts.py",
+    "lines": 64,
+    "definitions": [
+      "TestPhase3Architecture",
+      "test_phase_guard_locks_future_phases",
+      "test_all_21_contracts_instantiate_cleanly",
+      "test_required_config_files_exist"
+    ],
+    "test_methods": 3,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_dal_leakage_invariants.py",
+    "lines": 105,
+    "definitions": [
+      "TestDALLleakageInvariants",
+      "test_01_test_set_lock_blocks_all_pre_eval_leakage_operations",
+      "test_02_real_materialized_clean_version_and_splits_invariants_if_present",
+      "_load"
+    ],
+    "test_methods": 2,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_evaluation_metrics.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Tests/test_models_and_training.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Tests/test_phase4_1_acquisition.py",
+    "lines": 221,
+    "definitions": [
+      "_build_temp_dataset_workspace",
+      "TestPhase41DatasetAcquisition",
+      "test_01_valid_configuration_loading_and_relative_resolution",
+      "test_02_missing_and_invalid_configurations",
+      "test_03_phase_guard_subphase_restrictions",
+      "test_04_discovery_and_checksum_negative_cases_using_temp_fixtures",
+      "test_05_real_dataset_dal_orchestration_read_only_and_cli"
+    ],
+    "test_methods": 5,
+    "placeholder": true
+  },
+  {
+    "path": "Tests/test_phase4_2_dataset_loading.py",
+    "lines": 326,
+    "definitions": [
+      "_make_gray_jpeg_bytes",
+      "_create_temp_phase42_workspace",
+      "TestPhase42DatasetLoading",
+      "test_01_metadata_json_parsing_malformed_duplicate_and_schema",
+      "test_02_path_traversal_unannotated_and_missing_image_detection",
+      "test_03_native_image_loader_and_invalid_image_properties",
+      "test_04_deterministic_encoding_manifest_fingerprint_and_overwrite_guard",
+      "test_05_archive_member_comparison_and_semantic_diff_stop",
+      "test_06_phase_guard_and_cli_execution"
+    ],
+    "test_methods": 6,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase4_3_inspection.py",
+    "lines": 294,
+    "definitions": [
+      "_encode_gray",
+      "_create_phase43_temp_workspace",
+      "TestPhase43DatasetInspection",
+      "test_01_pixel_statistics_and_numerical_stability",
+      "test_02_image_quality_indicators_on_synthetic_arrays",
+      "test_03_class_imbalance_and_spatial_stats",
+      "test_04_manifest_corruption_detection_and_end_to_end_pipeline",
+      "test_05_phase_guard_and_zero_circular_dependency_between_visualization_and_dal"
+    ],
+    "test_methods": 5,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase4_4_exact_duplicates.py",
+    "lines": 380,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_encode_gray_png",
+      "_create_temp_phase44_workspace",
+      "TestPhase44ExactDuplicates",
+      "test_01_zero_duplicates_distinct_images_and_shape_guard",
+      "test_02_multi_member_group_categories_a_b_c_and_policy_preview",
+      "test_03_pixel_identical_but_binary_different_detection",
+      "test_04_simulated_hash_collision_and_manifest_corruption_stop_safely",
+      "test_05_config_audit_only_guard_phase_lock_and_cli"
+    ],
+    "test_methods": 5,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase4_5_resolution.py",
+    "lines": 503,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_create_temp_phase45_workspace",
+      "_build_synthetic_all_categories_dataset",
+      "TestPhase45ExactDuplicateResolution",
+      "test_01_config_validation_and_forbidden_flags",
+      "test_02_deterministic_representative_selector_order_independence",
+      "test_03_end_to_end_resolution_all_categories_determinism_and_immutability",
+      "test_04_negative_corrupt_audit_and_incompatible_overwrite_guard",
+      "test_05_visualization_decoupling_and_cli_execution",
+      "_rec"
+    ],
+    "test_methods": 5,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase4_6_near_duplicates.py",
+    "lines": 558,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_create_temp_phase46_workspace",
+      "_build_synthetic_near_dup_dataset",
+      "TestPhase46NearDuplicateDetection",
+      "test_01_config_validation_forbidden_flags_and_phase_guard",
+      "test_02_pixel_structural_and_perceptual_hash_mathematical_correctness",
+      "test_03_exhaustive_discovery_chaining_bridges_hflip_and_determinism",
+      "test_04_negative_bad_fingerprints_missing_inputs_and_overwrite_guard",
+      "test_05_visualization_decoupling_and_cli_execution"
+    ],
+    "test_methods": 5,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase4_7_versioning.py",
+    "lines": 388,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_build_synthetic_dataset",
+      "_create_temp_phase47_workspace",
+      "TestPhase47DatasetVersioning",
+      "test_01_forbidden_versioning_flags_rejected",
+      "test_02_end_to_end_versioning_determinism_and_overwrite_guard",
+      "test_03_cli_materialize_dataset_mode"
+    ],
+    "test_methods": 3,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase4_8_splitting.py",
+    "lines": 412,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_build_synthetic_splitting_dataset",
+      "_create_temp_phase48_workspace",
+      "TestPhase48DatasetSplitting",
+      "test_01_forbidden_splitting_flags_rejected",
+      "test_02_test_set_lock_blocks_fitting_and_hpo",
+      "test_03_visualization_decoupling_from_dal",
+      "test_04_end_to_end_splitting_zero_leakage_cv_and_determinism"
+    ],
+    "test_methods": 4,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase4_9_foundation.py",
+    "lines": 385,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_create_full_temp_foundation_workspace",
+      "TestPhase49FoundationIntegration",
+      "test_01_phase_guards_and_forbidden_foundation_flags",
+      "test_02_end_to_end_foundation_orchestration_and_reproducibility"
+    ],
+    "test_methods": 2,
+    "placeholder": true
+  },
+  {
+    "path": "Tests/test_phase5_1_preprocessing.py",
+    "lines": 534,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_create_temp_phase51_workspace",
+      "TestPhase51PreprocessingFoundation",
+      "test_01_phase_guards_and_locked_future_subpackages",
+      "test_02_visualization_ast_decoupled_from_dal",
+      "test_03_forbidden_config_flags_and_fit_scope_safeguards",
+      "test_04_end_to_end_p0_baseline_determinism_cli_and_overwrite_guard"
+    ],
+    "test_methods": 4,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase5_2_normalization.py",
+    "lines": 662,
+    "definitions": [
+      "_encode_gray_jpeg",
+      "_create_temp_phase52_workspace",
+      "TestPhase52NormalizationAlgorithms",
+      "test_01_histogram_statistics_match_numpy_linear_exactly",
+      "test_02_all_seven_algorithms_math_constants_and_invertibility",
+      "test_03_phase_guard_and_forbidden_config_locks",
+      "test_04_end_to_end_seven_pipelines_state_counts_determinism_and_cli"
+    ],
+    "test_methods": 4,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase5_2_recovery.py",
+    "lines": 165,
+    "definitions": [
+      "TestNormalizationRecoveryMath",
+      "TestNormalizationRecoveryIntegration",
+      "test_all_formulas_extremes_near_constants_and_immutability",
+      "test_stateful_zero_denominators_and_unauthorized_fit_inputs",
+      "test_histogram_interpolation_all_supported_methods_and_rank_ties",
+      "test_population_std_and_nonfinite_parameters_rejected",
+      "test_fresh_process_imports_preserve_cli_and_package_exports",
+      "test_all_fold_leakage_boundaries",
+      "setUpClass",
+      "tearDownClass",
+      "test_changed_cv_membership_and_label_metadata_fail_before_decode",
+      "test_test_partition_loader_blocks_before_decode",
+      "test_pipeline_parameters_are_independent_and_chains_rejected"
+    ],
+    "test_methods": 9,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase5_3_contrast.py",
+    "lines": 276,
+    "definitions": [
+      "TestContrastMath",
+      "TestContrastIntegration",
+      "setUpClass",
+      "test_equalization_cdf_min_and_constant_policy",
+      "test_clahe_independent_reference_all_prespecified_grids",
+      "test_clahe_padding_and_small_tile_counts",
+      "test_gamma_formula_identity_and_endpoints",
+      "test_gamma_strict_monotonicity_without_quantization",
+      "test_local_mean_and_population_variance_against_explicit_neighborhoods",
+      "test_local_uniform_near_uniform_and_negative_outputs",
+      "test_all_outputs_native_finite_immutable_and_repeatable",
+      "test_invalid_inputs_and_parameters_fail",
+      "test_diagnostics_entropy_scale_and_signed_michelson",
+      "test_registry_ids_and_later_phase_locks",
+      "test_previous_pipeline_definitions_and_normalization_config_unchanged",
+      "test_variant_parameters_are_independent",
+      "test_import_order_fresh_process",
+      "test_atomic_json_failed_replace_preserves_previous_file",
+      "setUpClass",
+      "tearDownClass",
+      "test_nine_independent_pipelines_coverage_hashes_and_visualizations",
+      "test_reuse_core_and_cli_preserve_bundles",
+      "test_forbidden_config_and_chained_pipeline_rejected",
+      "test_corruption_and_incompatible_overwrite_rejected_before_decode",
+      "test_test_loader_and_tampered_source_block_before_decode",
+      "test_missing_compatible_artifact_is_repaired_without_fitted_states"
+    ],
+    "test_methods": 21,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase5_4_noise_reduction.py",
+    "lines": 329,
+    "definitions": [
+      "TestNoiseMath",
+      "TestNoiseIntegration",
+      "setUpClass",
+      "test_mean_explicit_neighborhoods_and_fractional_output",
+      "test_gaussian_normalized_coefficients_and_reference",
+      "test_median_order_statistic_and_edges",
+      "test_bilateral_manual_disk_weights_and_reflected_corner",
+      "test_wiener_zero_variance_and_adaptive_formula",
+      "test_nlm_patch_search_convention_and_reference",
+      "test_all_constant_images_preserved",
+      "test_native_outputs_immutable_convex_and_deterministic",
+      "test_invalid_inputs_and_parameter_rejection",
+      "test_independent_references_random_and_boundary_fixtures",
+      "test_synthetic_seed_isolation_and_protocol",
+      "test_reference_error_metrics_and_infinite_psnr",
+      "test_ssim_independent_uniform_population_calculation",
+      "test_impulse_and_thin_line_attenuation_are_measured",
+      "test_known_noise_suppression_does_not_erase_all_patterns",
+      "test_real_metrics_use_native_scale_and_no_quality_claim",
+      "test_registry_independence_and_later_locks",
+      "test_prior_definitions_and_hash_bound_sources_preserved",
+      "test_import_order_and_atomic_writer",
+      "setUpClass",
+      "tearDownClass",
+      "test_all_coverage_synthetic_isolation_and_figures",
+      "test_every_fixture_production_hash_and_reference",
+      "test_verified_reuse_and_standalone_cli",
+      "test_independent_audit_distinguishes_hash_and_numeric_agreement",
+      "test_forbidden_config_and_chaining",
+      "test_corruption_and_incompatible_config_before_decode",
+      "test_test_access_and_changed_source_labels_blocked",
+      "test_missing_completion_marker_repaired_with_stable_fingerprint",
+      "test_persistence_direct_incompatible_overwrite_rejected",
+      "test_previous_processed_artifacts_unchanged"
+    ],
+    "test_methods": 29,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase5_5_background.py",
+    "lines": 215,
+    "definitions": [
+      "TestBackgroundMath",
+      "TestBackgroundIntegration",
+      "setUpClass",
+      "test_six_arms_five_families_and_native_metadata",
+      "test_constant_images",
+      "test_gaussian_normalized_coefficients",
+      "test_gaussian_impulse_formula",
+      "test_explicit_reflection_at_all_borders",
+      "test_median_exact_order_statistic",
+      "test_morphological_anti_extensive_and_extensive",
+      "test_tophat_polarity_and_duality",
+      "test_plane_removes_exact_affine_surface",
+      "test_plane_residual_orthogonality",
+      "test_signed_values_not_clipped_or_normalized",
+      "test_independent_reference_random_and_constructed",
+      "test_input_immutable_and_exact_repeatability",
+      "test_reconstruction_for_every_fixture",
+      "test_synthetic_protocol_counts_and_large_pattern_loss",
+      "test_reject_wrong_inputs_and_invalid_parameters",
+      "test_descriptive_metrics_keep_signed_polarity",
+      "test_all_previous_definitions_and_hash_bound_sources_frozen",
+      "test_requested_phase_authorization_and_later_locks",
+      "test_import_order",
+      "setUpClass",
+      "tearDownClass",
+      "test_coverage_figures_and_synthetic_isolation",
+      "test_all_independent_fixture_outputs",
+      "test_reuse_no_decoding_and_immutable_files",
+      "test_cli_standalone_reuse",
+      "test_corruption_and_incompatible_parameters_before_decode",
+      "test_incomplete_marker_repair_and_prior_artifacts",
+      "test_configuration_safeguards_and_no_chaining",
+      "test_test_access_and_source_labels_preserved"
+    ],
+    "test_methods": 28,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase5_6_candidates.py",
+    "lines": 185,
+    "definitions": [
+      "TestCandidateMath",
+      "TestCandidateIntegration",
+      "setUpClass",
+      "test_seven_masks_six_requested_methods",
+      "test_constants_empty",
+      "test_percentile_linear_independent",
+      "test_percentile_strict_ties_not_forced",
+      "test_local_relative_deviation_strict_boundary",
+      "test_local_floor_handles_zero_background",
+      "test_morphology_strict_boundary_and_polarity",
+      "test_otsu_exact_tie_smallest",
+      "test_all_independent_masks_random_and_synthetic",
+      "test_connectivity_diagonal_and_raster_ids",
+      "test_component_references_random_dense_sparse",
+      "test_all_tiny_components_retained",
+      "test_component_administrative_extent_and_mask",
+      "test_lossless_packed_masks",
+      "test_reject_masks_as_intensity_and_bad_shapes",
+      "test_immutable_repeatable_and_no_dataset_fit",
+      "test_parameters_fingerprints_and_registered_metadata",
+      "test_synthetic_outputs_isolated_and_no_real_metrics",
+      "test_native_geometry_and_polarity_complements_not_assumed",
+      "test_later_phase_locks_and_import_order",
+      "setUpClass",
+      "tearDownClass",
+      "test_coverage_representations_and_every_reference",
+      "test_reuse_without_decode_and_immutable_bundles",
+      "test_corruption_rejected_before_decode",
+      "test_missing_completion_marker_repair",
+      "test_configuration_and_ordering_rejected",
+      "test_prior_bundles_labels_and_test_access_protected",
+      "test_cli_standalone_reuse"
+    ],
+    "test_methods": 27,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_phase5_7_resolution.py",
+    "lines": 178,
+    "definitions": [
+      "TestResolutionMath",
+      "TestResolutionIntegration",
+      "setUpClass",
+      "test_five_independent_gray_outputs",
+      "test_nearest_exact_two_by_two_replication",
+      "test_bilinear_known_half_pixel_weights",
+      "test_bilinear_replicated_border",
+      "test_linear_coordinate_ramp_interior",
+      "test_cubic_kernel_known_values",
+      "test_cubic_overshoot_is_retained",
+      "test_constant_content_and_fixed_padding",
+      "test_padding_exact_geometry_and_hash",
+      "test_closest_integer_aspect_and_warp_distortion",
+      "test_independent_references_random_extremes",
+      "test_synthetic_seventy_five_outputs",
+      "test_input_immutable_and_byte_repeatability",
+      "test_invalid_masks_channels_shapes_and_dtypes",
+      "test_float_helper_no_hidden_quantization",
+      "test_prespecified_parameter_and_geometry_rejections",
+      "test_registered_fingerprints_and_memory",
+      "test_import_order_and_phase6_lock",
+      "setUpClass",
+      "tearDownClass",
+      "test_coverage_and_bound_references",
+      "test_lazy_bounded_arrays_and_validity_metadata",
+      "test_reuse_without_decode_and_unchanged_bundles",
+      "test_corrupt_artifact_fails_before_decode",
+      "test_compatible_missing_marker_repair",
+      "test_strict_safeguards_and_ordering",
+      "test_prior_artifacts_test_guard_and_s0_alias",
+      "test_cli_standalone_reuse"
+    ],
+    "test_methods": 26,
+    "placeholder": false
+  },
+  {
+    "path": "Tests/test_preprocessing_and_features.py",
+    "lines": 130,
+    "definitions": [
+      "_MockStatefulMeanOp",
+      "TestTier3PreprocessingContracts",
+      "_fit_impl",
+      "transform",
+      "test_01_p0_determinism_shape_dtype_and_pixel_preservation",
+      "test_02_invalid_inputs_rejected_strictly",
+      "test_03_operation_serialization_and_locked_registry"
+    ],
+    "test_methods": 3,
+    "placeholder": false
+  },
+  {
+    "path": "Training/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Training/augmentations.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Training/classical_trainer.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Training/losses.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Training/pytorch_trainer.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Training/training_core.py",
+    "lines": 19,
+    "definitions": [
+      "TrainingCore",
+      "__init__",
+      "execute_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "UI/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "UI/dashboard_app.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "UI/ui_core.py",
+    "lines": 19,
+    "definitions": [
+      "UICore",
+      "__init__",
+      "execute_placeholder"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Utilities/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Utilities/background_reference.py",
+    "lines": 30,
+    "definitions": [
+      "neighborhoods",
+      "reference_background"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/candidate_reference.py",
+    "lines": 58,
+    "definitions": [
+      "percentile_sorted",
+      "otsu_reference",
+      "candidate_reference",
+      "flood_fill_reference",
+      "component_reference"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/contrast_reference.py",
+    "lines": 64,
+    "definitions": [
+      "equalize_reference",
+      "clahe_reference",
+      "local_reference",
+      "reference_transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/hashing.py",
+    "lines": 32,
+    "definitions": [
+      "compute_file_sha256",
+      "compute_bytes_sha256",
+      "compute_canonical_json_sha256"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/io_utils.py",
+    "lines": 49,
+    "definitions": [
+      "load_yaml_dict",
+      "atomic_write_text",
+      "atomic_write_json"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/logging_utils.py",
+    "lines": 35,
+    "definitions": [
+      "get_logger",
+      "log_warnings_and_errors"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/noise_reference.py",
+    "lines": 39,
+    "definitions": [
+      "reference_transform"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/phase_guard.py",
+    "lines": 64,
+    "definitions": [
+      "PhaseLockError",
+      "normalize_phase_token",
+      "assert_phase_approved"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/reproducibility.py",
+    "lines": 4,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Utilities/resolution_reference.py",
+    "lines": 39,
+    "definitions": [
+      "cubic_kernel",
+      "weights",
+      "interpolate_reference",
+      "resolution_reference"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/verify_phase5_2_outputs.py",
+    "lines": 135,
+    "definitions": [
+      "main"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/verify_phase5_3_outputs.py",
+    "lines": 63,
+    "definitions": [
+      "main"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/verify_phase5_4_outputs.py",
+    "lines": 81,
+    "definitions": [
+      "verify_outputs",
+      "main"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Utilities/verify_phase5_5_outputs.py",
+    "lines": 67,
+    "definitions": [
+      "verify_outputs",
+      "main"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Visualization/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Visualization/background_plots.py",
+    "lines": 53,
+    "definitions": [
+      "generate_background_suite",
+      "save",
+      "panel"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Visualization/candidate_plots.py",
+    "lines": 43,
+    "definitions": [
+      "generate_candidate_suite",
+      "save"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Visualization/comparison_plots.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Visualization/contrast_plots.py",
+    "lines": 105,
+    "definitions": [
+      "generate_contrast_suite",
+      "scale",
+      "label",
+      "save",
+      "grid"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Visualization/data_and_feature_plots.py",
+    "lines": 1688,
+    "definitions": [
+      "_read_csv_rows",
+      "_load_gray_uint8",
+      "generate_phase43_eda_suite",
+      "generate_phase44_duplicate_suite",
+      "generate_phase45_resolution_suite",
+      "generate_phase46_near_duplicate_suite",
+      "generate_phase48_splitting_suite",
+      "generate_phase51_raw_baseline_suite",
+      "generate_phase52_normalization_suite",
+      "_save",
+      "_class_boxplot",
+      "_save",
+      "_render_pair_gallery",
+      "_save",
+      "_save",
+      "_pair_gallery",
+      "_save",
+      "_save",
+      "_save",
+      "_fixed_vlim"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Visualization/evaluation_plots.py",
+    "lines": 1,
+    "definitions": [],
+    "test_methods": 0,
+    "placeholder": true
+  },
+  {
+    "path": "Visualization/noise_reduction_plots.py",
+    "lines": 90,
+    "definitions": [
+      "generate_noise_suite",
+      "short",
+      "save",
+      "image",
+      "grid",
+      "synthetic_grid"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Visualization/resolution_plots.py",
+    "lines": 46,
+    "definitions": [
+      "generate_resolution_suite",
+      "save"
+    ],
+    "test_methods": 0,
+    "placeholder": false
+  },
+  {
+    "path": "Visualization/visualization_core.py",
+    "lines": 237,
+    "definitions": [
+      "VisualizationCore",
+      "render_phase5_4_noise_visualizations",
+      "render_phase5_3_contrast_visualizations",
+      "__init__",
+      "render_phase4_3_eda_visualizations",
+      "render_phase4_4_duplicate_visualizations",
+      "render_phase4_5_resolution_visualizations",
+      "render_phase4_6_near_duplicate_visualizations",
+      "render_phase4_8_splitting_visualizations",
+      "render_phase5_1_baseline_visualizations",
+      "render_phase5_2_normalization_visualizations",
+      "render_phase5_5_background_visualizations",
+      "execute_placeholder",
+      "render_phase5_7_resolution_visualizations",
+      "render_phase5_6_candidate_visualizations"
+    ],
+    "test_methods": 0,
+    "placeholder": true
+  }
+]

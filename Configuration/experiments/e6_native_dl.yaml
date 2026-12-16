@@ -1,0 +1,7 @@
+experiment_id: "E6"
+experiment_name: "Native-Resolution Deep Learning Study"
+target_phase: 8
+focus: "PVNativeCNN 1x40x24"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "pipelines": {
+    "B1A_gaussian_k9_sigma2_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 13,
+      "exact_reference_hashes": 1,
+      "maximum_reference_error_dn": 5.684341886080802e-14,
+      "reference_atol_dn": 3.1e-05,
+      "maximum_reconstruction_error_dn": 1.4169976196853895e-06,
+      "deterministic_checks": 13,
+      "dataset_images_added": 0
+    },
+    "B1B_gaussian_k15_sigma3_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 13,
+      "exact_reference_hashes": 1,
+      "maximum_reference_error_dn": 8.526512829121202e-14,
+      "reference_atol_dn": 3.1e-05,
+      "maximum_reconstruction_error_dn": 1.8202133134082032e-06,
+      "deterministic_checks": 13,
+      "dataset_images_added": 0
+    },
+    "B2_median_k9_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 13,
+      "exact_reference_hashes": 13,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "maximum_reconstruction_error_dn": 0.0,
+      "deterministic_checks": 13,
+      "dataset_images_added": 0
+    },
+    "B3_white_tophat_square7_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 13,
+      "exact_reference_hashes": 13,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "maximum_reconstruction_error_dn": 0.0,
+      "deterministic_checks": 13,
+      "dataset_images_added": 0
+    },
+    "B4_black_tophat_square7_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 13,
+      "exact_reference_hashes": 13,
+      "maximum_reference_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "maximum_reconstruction_error_dn": 0.0,
+      "deterministic_checks": 13,
+      "dataset_images_added": 0
+    },
+    "B5_plane_first_order_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 13,
+      "exact_reference_hashes": 11,
+      "maximum_reference_error_dn": 1.5631940186722204e-13,
+      "reference_atol_dn": 3.1e-05,
+      "maximum_reconstruction_error_dn": 1.6693970508185885e-06,
+      "deterministic_checks": 13,
+      "dataset_images_added": 0
+    }
+  },
+  "synthetic_images_added": 0
+}

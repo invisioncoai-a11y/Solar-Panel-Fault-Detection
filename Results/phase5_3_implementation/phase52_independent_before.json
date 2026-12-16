@@ -1,0 +1,314 @@
+{
+  "status": "PASS",
+  "source_integrity": {
+    "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+    "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+    "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+    "foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+    "original_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+    "original_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+    "source_images_verified_administratively": 20000,
+    "source_images_modified": 0,
+    "original_labels_modified": 0,
+    "test_pixels_decoded": 0,
+    "p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+    "p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+    "passed": true
+  },
+  "pipelines": [
+    {
+      "pipeline_id": "N1_fixed_scale",
+      "output_hashes_verified": 16970,
+      "fingerprint": "5a7f0af554e6b88afdc3b97572a81616efd597614f69a6c59f56b3f7aad02bc8",
+      "clipped_pixels_verified": 0,
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "N2_image_minmax",
+      "output_hashes_verified": 16970,
+      "fingerprint": "8af9da10fbe07958d72b4b45870b3c54b6c7461063ee39c76a44bbf2d8983a71",
+      "clipped_pixels_verified": 0,
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "N3_image_zscore",
+      "output_hashes_verified": 16970,
+      "fingerprint": "661b26322e2addb43e4f202a35d4ea5c1017106a4d52db80725373d78921792c",
+      "clipped_pixels_verified": 0,
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "N4_global_zscore",
+      "output_hashes_verified": 16970,
+      "fingerprint": "10fdeab40c1df9a4e0e6d7763579286ae183517a359ca392355b0e5daa6f6648",
+      "clipped_pixels_verified": 0,
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "output_hashes_verified": 16970,
+      "fingerprint": "3fd36178f3bb1eeda03b114c07dfd4a4005cae1c8c3da525a00a70bd08a4fdd2",
+      "clipped_pixels_verified": 0,
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "output_hashes_verified": 16970,
+      "fingerprint": "7d8972ab2d1aecf6b5a7da7d926202d43c230d439453d8bbd9344358bb1349c5",
+      "clipped_pixels_verified": 618794,
+      "status": "PASS"
+    },
+    {
+      "pipeline_id": "N7_image_percentile",
+      "output_hashes_verified": 16970,
+      "fingerprint": "236c8549a136bd901278cec0622855e8dcba9ac5f61e8722b56b0058456949c6",
+      "clipped_pixels_verified": 576655,
+      "status": "PASS"
+    }
+  ],
+  "fitted_states": [
+    {
+      "pipeline_id": "N4_global_zscore",
+      "population": "outer",
+      "samples": 13965,
+      "pixels": 13406400,
+      "parameters": {
+        "train_mean": 157.81203455066236,
+        "train_std": 39.590116806530645
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "2419b286f7492ca5d1f77ae111d5a24da6c6107738cbd9e97e1e9fc65b8f1170"
+    },
+    {
+      "pipeline_id": "N4_global_zscore",
+      "population": "fold_01",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_mean": 157.46994802855352,
+        "train_std": 39.79835875871925
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "26c3278e34a3642d7f71a8aa38499cf8185c1eca0d3a0a1506cc75dd82acec62"
+    },
+    {
+      "pipeline_id": "N4_global_zscore",
+      "population": "fold_02",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_mean": 157.6273551251641,
+        "train_std": 39.49391749860275
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "644326ffdaa8cf7a2b6970c9ca1addbffc38e24b26657f9a5e0a3c019308352a"
+    },
+    {
+      "pipeline_id": "N4_global_zscore",
+      "population": "fold_03",
+      "samples": 11173,
+      "pixels": 10726080,
+      "parameters": {
+        "train_mean": 157.9763532436827,
+        "train_std": 39.55419259254213
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "7f95384d70c5ca418a125e2eab90f822cdc6e09b6bf4bed671a22ee71a4d342d"
+    },
+    {
+      "pipeline_id": "N4_global_zscore",
+      "population": "fold_04",
+      "samples": 11171,
+      "pixels": 10724160,
+      "parameters": {
+        "train_mean": 158.00495311520902,
+        "train_std": 39.427094870392814
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "50cd344d34f825106e834b7baa73d146a801712b9be27b70919c8c4e97d67e2a"
+    },
+    {
+      "pipeline_id": "N4_global_zscore",
+      "population": "fold_05",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_mean": 157.98156580066237,
+        "train_std": 39.6728234008044
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "7df35a11f0fff314441dafc4dccf8f31540fa64bfeb68cb73539a03e23b17974"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "population": "outer",
+      "samples": 13965,
+      "pixels": 13406400,
+      "parameters": {
+        "train_q25": 134.0,
+        "train_median": 164.0,
+        "train_q75": 185.0,
+        "train_iqr": 51.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "fca7b98928b6b2963eb28e7e330deeef31a49b4360a46363c7eac4bb94ae5dd2"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "population": "fold_01",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_q25": 133.0,
+        "train_median": 164.0,
+        "train_q75": 185.0,
+        "train_iqr": 52.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "4f41c7b08776efa1cfaad80952700477fd924d7c1ca6c33d21c4bde8806b5da2"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "population": "fold_02",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_q25": 133.0,
+        "train_median": 164.0,
+        "train_q75": 185.0,
+        "train_iqr": 52.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "0e3028e0067cc08b4e4eac2a441ac0fadc6e51ec75eeb06cf62d001b988011a3"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "population": "fold_03",
+      "samples": 11173,
+      "pixels": 10726080,
+      "parameters": {
+        "train_q25": 134.0,
+        "train_median": 164.0,
+        "train_q75": 185.0,
+        "train_iqr": 51.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "f4696b4951df1aeac3196fa33f896501eace3d969041157db79a4cf8d0f95234"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "population": "fold_04",
+      "samples": 11171,
+      "pixels": 10724160,
+      "parameters": {
+        "train_q25": 134.0,
+        "train_median": 164.0,
+        "train_q75": 185.0,
+        "train_iqr": 51.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "5742a2a1c1fedd504c665476db38354552e6ddd86583572fc02dd900fcb179f2"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "population": "fold_05",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_q25": 134.0,
+        "train_median": 164.0,
+        "train_q75": 186.0,
+        "train_iqr": 52.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "df32410a30069d52e6f0acbfdc026405a28d89c986ee195aa6c61d7107d385c5"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "population": "outer",
+      "samples": 13965,
+      "pixels": 13406400,
+      "parameters": {
+        "train_p_low_value": 64.0,
+        "train_p_high_value": 227.0,
+        "train_p_span": 163.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "90eda3b2f274b04bf6feda61a045447b0cf544c9877c9027c68bbb2ca0934195"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "population": "fold_01",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_p_low_value": 63.0,
+        "train_p_high_value": 226.0,
+        "train_p_span": 163.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "e4f574d8c9b660e672b301cf7d91239e13701deb69c1c9dbb70276fe150c78be"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "population": "fold_02",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_p_low_value": 65.0,
+        "train_p_high_value": 227.0,
+        "train_p_span": 162.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "3b9a0df675b75e2c9d5195aed0fe95cbfe69a43b9287d2414d44a8bf3889decb"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "population": "fold_03",
+      "samples": 11173,
+      "pixels": 10726080,
+      "parameters": {
+        "train_p_low_value": 65.0,
+        "train_p_high_value": 227.0,
+        "train_p_span": 162.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "b12deffc2d06b50f879d881a2809a62491ab659acbee99f3e8567d41075c2eca"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "population": "fold_04",
+      "samples": 11171,
+      "pixels": 10724160,
+      "parameters": {
+        "train_p_low_value": 65.0,
+        "train_p_high_value": 227.0,
+        "train_p_span": 162.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "75ea6b2c1bc4b50c0a2338447153e54deed813bc81de119e838f4469dbc1f9a1"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "population": "fold_05",
+      "samples": 11172,
+      "pixels": 10725120,
+      "parameters": {
+        "train_p_low_value": 64.0,
+        "train_p_high_value": 227.0,
+        "train_p_span": 163.0
+      },
+      "leakage_check": "PASS",
+      "fingerprint": "3eaa981afd7812d0e5f5725702c0449290c99d1afc81cec60c4a40fda3f28fff"
+    }
+  ],
+  "production_transformations_in_this_audit": 0,
+  "independent_verification_transformations": 118790,
+  "test_images_decoded": 0,
+  "source_images_changed": 0,
+  "upstream_artifacts_unchanged": 234,
+  "runtime_seconds": 611.4820412000408,
+  "peak_tracemalloc_mb": 267.986572265625,
+  "float64_parameter_absolute_tolerance": 1e-10,
+  "float32_output_hash_tolerance": "exact little-endian C-order bytes"
+}

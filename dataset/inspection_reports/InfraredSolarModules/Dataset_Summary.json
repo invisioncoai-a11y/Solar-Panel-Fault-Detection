@@ -1,0 +1,442 @@
+{
+  "archive": {
+    "filename": "2020-02-14_InfraredSolarModules.zip",
+    "size_bytes": 15495990,
+    "sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+    "testzip_bad_member": null,
+    "total_zip_entries": 20005,
+    "extracted_dirs": 4,
+    "extracted_files": 20003,
+    "extracted_total_bytes": 12633778,
+    "non_dataset_artifacts": [
+      {
+        "path": "InfraredSolarModules/.DS_Store",
+        "size_bytes": 8196
+      },
+      {
+        "path": "__MACOSX/InfraredSolarModules/._.DS_Store",
+        "size_bytes": 120
+      }
+    ]
+  },
+  "annotations": {
+    "total_records": 20000,
+    "disk_image_files": 20000,
+    "images_without_labels": 0,
+    "labels_without_images": 0,
+    "duplicate_annotation_filepaths": 0,
+    "conflicting_annotation_records": 0,
+    "invalid_class_names": 0,
+    "missing_metadata_fields": 0,
+    "filepath_id_mismatches": 0,
+    "numeric_class_ids_present_in_json": false,
+    "label_type": "Single-label, image-level",
+    "id_ranges_per_class": {
+      "Cell": {
+        "min_id": 4845,
+        "max_id": 6721,
+        "count": 1877,
+        "contiguous_blocks": [
+          [
+            4845,
+            6721
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Cell-Multi": {
+        "min_id": 3557,
+        "max_id": 4844,
+        "count": 1288,
+        "contiguous_blocks": [
+          [
+            3557,
+            4844
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Cracking": {
+        "min_id": 6971,
+        "max_id": 7910,
+        "count": 940,
+        "contiguous_blocks": [
+          [
+            6971,
+            7910
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Diode": {
+        "min_id": 1002,
+        "max_id": 2500,
+        "count": 1499,
+        "contiguous_blocks": [
+          [
+            1002,
+            2500
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Diode-Multi": {
+        "min_id": 827,
+        "max_id": 1001,
+        "count": 175,
+        "contiguous_blocks": [
+          [
+            827,
+            1001
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Hot-Spot": {
+        "min_id": 6722,
+        "max_id": 6970,
+        "count": 249,
+        "contiguous_blocks": [
+          [
+            6722,
+            6970
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Hot-Spot-Multi": {
+        "min_id": 7911,
+        "max_id": 8156,
+        "count": 246,
+        "contiguous_blocks": [
+          [
+            7911,
+            8156
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "No-Anomaly": {
+        "min_id": 10000,
+        "max_id": 19999,
+        "count": 10000,
+        "contiguous_blocks": [
+          [
+            10000,
+            19999
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Offline-Module": {
+        "min_id": 0,
+        "max_id": 826,
+        "count": 827,
+        "contiguous_blocks": [
+          [
+            0,
+            826
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Shadowing": {
+        "min_id": 2501,
+        "max_id": 3556,
+        "count": 1056,
+        "contiguous_blocks": [
+          [
+            2501,
+            3556
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Soiling": {
+        "min_id": 8157,
+        "max_id": 8360,
+        "count": 204,
+        "contiguous_blocks": [
+          [
+            8157,
+            8360
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      },
+      "Vegetation": {
+        "min_id": 8361,
+        "max_id": 9999,
+        "count": 1639,
+        "contiguous_blocks": [
+          [
+            8361,
+            9999
+          ]
+        ],
+        "num_contiguous_blocks": 1
+      }
+    }
+  },
+  "class_distribution": {
+    "total_images": 20000,
+    "num_classes": 12,
+    "normal_images": 10000,
+    "anomaly_images": 10000,
+    "normal_percentage": 50.0,
+    "anomaly_percentage": 50.0,
+    "majority_class": {
+      "name": "No-Anomaly",
+      "count": 10000
+    },
+    "minority_class": {
+      "name": "Diode-Multi",
+      "count": 175
+    },
+    "overall_imbalance_ratio": 57.1429,
+    "majority_anomaly_class": {
+      "name": "Cell",
+      "count": 1877
+    },
+    "minority_anomaly_class": {
+      "name": "Diode-Multi",
+      "count": 175
+    },
+    "anomaly_imbalance_ratio": 10.7257,
+    "per_class": [
+      {
+        "assigned_class_id": 0,
+        "original_class_name": "Cell",
+        "number_of_images": 1877,
+        "documented_readme_count": 1877,
+        "matches_readme": true,
+        "percentage": 9.385,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 156.7228,
+        "std_of_image_means": 29.9135,
+        "mean_image_std": 19.1826,
+        "mean_intensity_range": 125.2019,
+        "mean_michelson_contrast": 0.434025
+      },
+      {
+        "assigned_class_id": 1,
+        "original_class_name": "Cell-Multi",
+        "number_of_images": 1288,
+        "documented_readme_count": 1288,
+        "matches_readme": true,
+        "percentage": 6.44,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 167.7648,
+        "std_of_image_means": 25.9819,
+        "mean_image_std": 21.9414,
+        "mean_intensity_range": 134.347,
+        "mean_michelson_contrast": 0.431983
+      },
+      {
+        "assigned_class_id": 2,
+        "original_class_name": "Cracking",
+        "number_of_images": 940,
+        "documented_readme_count": 941,
+        "matches_readme": false,
+        "percentage": 4.7,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 166.9056,
+        "std_of_image_means": 31.5777,
+        "mean_image_std": 27.9449,
+        "mean_intensity_range": 157.3596,
+        "mean_michelson_contrast": 0.492253
+      },
+      {
+        "assigned_class_id": 3,
+        "original_class_name": "Hot-Spot",
+        "number_of_images": 249,
+        "documented_readme_count": 251,
+        "matches_readme": false,
+        "percentage": 1.245,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 164.6495,
+        "std_of_image_means": 24.881,
+        "mean_image_std": 17.6644,
+        "mean_intensity_range": 95.4217,
+        "mean_michelson_contrast": 0.337588
+      },
+      {
+        "assigned_class_id": 4,
+        "original_class_name": "Hot-Spot-Multi",
+        "number_of_images": 246,
+        "documented_readme_count": 247,
+        "matches_readme": false,
+        "percentage": 1.23,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 183.6459,
+        "std_of_image_means": 24.6852,
+        "mean_image_std": 24.2056,
+        "mean_intensity_range": 119.0041,
+        "mean_michelson_contrast": 0.379689
+      },
+      {
+        "assigned_class_id": 5,
+        "original_class_name": "Shadowing",
+        "number_of_images": 1056,
+        "documented_readme_count": 1056,
+        "matches_readme": true,
+        "percentage": 5.28,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 148.7548,
+        "std_of_image_means": 40.808,
+        "mean_image_std": 16.6654,
+        "mean_intensity_range": 84.4991,
+        "mean_michelson_contrast": 0.312797
+      },
+      {
+        "assigned_class_id": 6,
+        "original_class_name": "Diode",
+        "number_of_images": 1499,
+        "documented_readme_count": 1499,
+        "matches_readme": true,
+        "percentage": 7.495,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 168.5081,
+        "std_of_image_means": 26.065,
+        "mean_image_std": 21.394,
+        "mean_intensity_range": 112.2989,
+        "mean_michelson_contrast": 0.38582
+      },
+      {
+        "assigned_class_id": 7,
+        "original_class_name": "Diode-Multi",
+        "number_of_images": 175,
+        "documented_readme_count": 175,
+        "matches_readme": true,
+        "percentage": 0.875,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 177.2987,
+        "std_of_image_means": 25.8943,
+        "mean_image_std": 23.8647,
+        "mean_intensity_range": 120.9029,
+        "mean_michelson_contrast": 0.398757
+      },
+      {
+        "assigned_class_id": 8,
+        "original_class_name": "Vegetation",
+        "number_of_images": 1639,
+        "documented_readme_count": 1639,
+        "matches_readme": true,
+        "percentage": 8.195,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 168.8603,
+        "std_of_image_means": 22.5278,
+        "mean_image_std": 22.2874,
+        "mean_intensity_range": 141.1714,
+        "mean_michelson_contrast": 0.465535
+      },
+      {
+        "assigned_class_id": 9,
+        "original_class_name": "Soiling",
+        "number_of_images": 204,
+        "documented_readme_count": 205,
+        "matches_readme": false,
+        "percentage": 1.02,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 170.2741,
+        "std_of_image_means": 26.6006,
+        "mean_image_std": 21.9942,
+        "mean_intensity_range": 136.9167,
+        "mean_michelson_contrast": 0.407234
+      },
+      {
+        "assigned_class_id": 10,
+        "original_class_name": "Offline-Module",
+        "number_of_images": 827,
+        "documented_readme_count": 828,
+        "matches_readme": false,
+        "percentage": 4.135,
+        "normal_or_anomaly": "Anomaly",
+        "mean_intensity": 173.1993,
+        "std_of_image_means": 30.3947,
+        "mean_image_std": 23.3801,
+        "mean_intensity_range": 118.0133,
+        "mean_michelson_contrast": 0.425681
+      },
+      {
+        "assigned_class_id": 11,
+        "original_class_name": "No-Anomaly",
+        "number_of_images": 10000,
+        "documented_readme_count": 10000,
+        "matches_readme": true,
+        "percentage": 50.0,
+        "normal_or_anomaly": "Normal",
+        "mean_intensity": 150.9049,
+        "std_of_image_means": 35.6324,
+        "mean_image_std": 16.4279,
+        "mean_intensity_range": 84.7965,
+        "mean_michelson_contrast": 0.336599
+      }
+    ]
+  },
+  "image_characteristics": {
+    "formats": {
+      "JPEG": 20000
+    },
+    "color_modes": {
+      "L": 20000
+    },
+    "dimensions_wh": {
+      "24x40": 20000
+    },
+    "channels": {
+      "1": 20000
+    },
+    "dtypes": {
+      "uint8": 20000
+    },
+    "info_keys": {
+      "jfif": 20000,
+      "jfif_version": 20000,
+      "jfif_unit": 20000,
+      "jfif_density": 20000
+    },
+    "exif_present_count": 0,
+    "corrupted_images_count": 0,
+    "empty_images_count": 0,
+    "constant_intensity_images_count": 0,
+    "constant_intensity_ids": [],
+    "completely_black_images_count": 0,
+    "completely_white_images_count": 0,
+    "global_pixel_min": 0,
+    "global_pixel_max": 255,
+    "global_pixel_mean": 157.8903,
+    "global_pixel_std": 39.5137,
+    "image_mean_min": 10.7479,
+    "image_mean_max": 250.8542,
+    "image_mean_avg": 157.8902,
+    "image_mean_std": 33.715,
+    "image_std_min": 1.5561,
+    "image_std_max": 74.4701,
+    "image_std_avg": 18.9681,
+    "image_range_avg": 104.6297,
+    "image_michelson_avg": 0.37769
+  },
+  "duplicates": {
+    "duplicate_filenames": 0,
+    "exact_binary_sha256_groups": 22,
+    "exact_binary_sha256_images": 44,
+    "exact_pixel_sha256_groups": 22,
+    "exact_pixel_sha256_images": 44,
+    "exact_pixel_excess_copies": 22,
+    "exact_pixel_same_class_groups": 16,
+    "exact_pixel_cross_class_groups": 6,
+    "exact_transformed_matches_hflip_vflip_rot180": 0,
+    "transformed_match_examples": [],
+    "near_duplicate_rmse_le_5_pairs": 7364,
+    "near_duplicate_rmse_le_5_components": 552,
+    "near_duplicate_rmse_le_5_involved_images": 3413,
+    "near_duplicate_cross_class_pairs": 519,
+    "dhash_zero_collision_groups": 920
+  },
+  "data_quality_issues_summary": {
+    "Archive Metadata Artifact": 2,
+    "Cross-Class Exact Duplicate": 6,
+    "Within-Class Exact Duplicate": 16
+  }
+}

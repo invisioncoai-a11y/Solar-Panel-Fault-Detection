@@ -1,0 +1,26 @@
+test_all_coverage_synthetic_isolation_and_figures (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_all_coverage_synthetic_isolation_and_figures) ... ok
+test_corruption_and_incompatible_config_before_decode (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_corruption_and_incompatible_config_before_decode) ... ok
+test_every_fixture_production_hash_and_reference (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_every_fixture_production_hash_and_reference) ... ok
+test_forbidden_config_and_chaining (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_forbidden_config_and_chaining) ... ok
+test_missing_completion_marker_repaired_with_stable_fingerprint (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_missing_completion_marker_repaired_with_stable_fingerprint) ... ok
+test_persistence_direct_incompatible_overwrite_rejected (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_persistence_direct_incompatible_overwrite_rejected) ... ok
+test_previous_processed_artifacts_unchanged (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_previous_processed_artifacts_unchanged) ... ok
+test_test_access_and_changed_source_labels_blocked (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_test_access_and_changed_source_labels_blocked) ... ok
+test_verified_reuse_and_standalone_cli (Tests.test_phase5_4_noise_reduction.TestNoiseIntegration.test_verified_reuse_and_standalone_cli) ... [Phase 5.4] Verifying original sources, P0, seven normalization bundles, eighteen states and nine contrast bundles...
+[Phase 5.4] Loading authorized native uint8 images; test decoding remains blocked...
+[Phase 5.4] D4A_bilateral_d3_color10_space1: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] Rendering sixteen figures, separating training examples from synthetic references...
+ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 372.329s
+
+OK
+PHASE 5.4 INDEPENDENT NOISE REDUCTION
+Status: COMPLETED_AND_VERIFIED
+Configurations: 1; new real transformations: 0; coverage: 312; reused: 1
+New isolated synthetic outputs: 0; test accesses: 0; dataset fits: 0
+D4A_bilateral_d3_color10_space1: train=252, validation=60, range=[14.0, 240.0], invalid=0, reused=True
+Fingerprint: 5935b32b2532aa61ee5b3af1506981a15b83518f05219154f982cb08da8bf7ca
+Runtime: 27.617s; peak traced: 16.712 MiB
+Artifacts: C:\Users\seyas\AppData\Local\Temp\tmps9w06o4n\dataset\processed\preprocessing\clean_19972\noise_reduction_comparison\selected\D4A_bilateral_d3_color10_space1

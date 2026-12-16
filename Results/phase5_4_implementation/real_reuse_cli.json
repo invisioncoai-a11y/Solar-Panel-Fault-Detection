@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "RUN.py",
+    "--mode",
+    "preprocess-denoising",
+    "--config",
+    "Configuration/base_config.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 297.17360959993675
+}

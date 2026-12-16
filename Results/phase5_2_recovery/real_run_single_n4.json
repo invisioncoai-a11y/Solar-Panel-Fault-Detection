@@ -1,0 +1,137 @@
+{
+  "dataset_version": "clean_19972",
+  "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+  "executed_pipelines": [
+    "N4_global_zscore"
+  ],
+  "total_image_transformations": 0,
+  "total_stateful_artifacts": 6,
+  "test_images_accessed": 0,
+  "pipeline_results": [
+    {
+      "pipeline_id": "N4_global_zscore",
+      "operation_id": "OP-04",
+      "requires_fitting": true,
+      "dataset_version": "clean_19972",
+      "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+      "authorized_partitions": [
+        "train",
+        "validation"
+      ],
+      "train_processed_count": 13965,
+      "validation_processed_count": 3005,
+      "total_authorized_processed": 16970,
+      "test_images_accessed": 0,
+      "input_shape_distribution": {
+        "40x24": 16970
+      },
+      "output_shape_distribution": {
+        "40x24": 16970
+      },
+      "output_channel_distribution": {
+        "1": 16970
+      },
+      "output_dtype": "float32",
+      "expected_output_range": "(-inf, +inf)",
+      "train_stats": {
+        "pixel_count": 13406400,
+        "min": -3.986147,
+        "max": 2.454854,
+        "mean": 0.0,
+        "std": 1.0,
+        "p2": -2.369582,
+        "q25": -0.601464,
+        "median": 0.156301,
+        "q75": 0.686736,
+        "p98": 1.747607,
+        "iqr": 1.2882
+      },
+      "validation_stats": {
+        "pixel_count": 2884800,
+        "min": -3.986147,
+        "max": 2.454854,
+        "mean": 0.003749,
+        "std": 0.995732,
+        "p2": -2.344323,
+        "q25": -0.601464,
+        "median": 0.156301,
+        "q75": 0.686736,
+        "p98": 1.747607,
+        "iqr": 1.2882
+      },
+      "clipped_pixels_total": 0,
+      "clipped_pixel_ratio_total": 0.0,
+      "constant_fallback_count": 0,
+      "invalid_outputs_count": 0,
+      "invertible": true,
+      "max_inverse_reconstruction_error": 7.63e-06,
+      "fitted_state_files": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\fitted_states\\outer_train.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\fitted_states\\fold_01.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\fitted_states\\fold_02.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\fitted_states\\fold_03.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\fitted_states\\fold_04.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\fitted_states\\fold_05.json"
+      ],
+      "fitted_states_count": 6,
+      "pipeline_fingerprint": "a169ea366eb2c491ca07c1cf155e9888e2ed08b295dd2708d69e164b3169f430",
+      "preprocessing_fingerprint": "10fdeab40c1df9a4e0e6d7763579286ae183517a359ca392355b0e5daa6f6648",
+      "generated_artifacts": [
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\preprocessing_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\train_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\validation_manifest.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\numerical_validation.csv",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\preprocessing_metadata.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\normalization_summary.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\pipeline_config_snapshot.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\source_artifact_fingerprints.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\fit_scope_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\test_access_validation.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\preprocessing_fingerprint.sha256",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\comparison_payload.json",
+        "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore\\artifact_checksums.json"
+      ],
+      "output_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\N4_global_zscore",
+      "runtime_seconds": 18.7582,
+      "peak_memory_mb": 751.6889,
+      "status": "COMPLETED_AND_VERIFIED",
+      "errors": [],
+      "warnings": [],
+      "reused_verified_artifacts": true
+    }
+  ],
+  "comparison_artifacts": [
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\normalization_algorithm_comparison.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\normalization_partition_statistics.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\per_class_normalization_statistics.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\fitted_parameter_comparison.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\cv_parameter_stability.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\normalization_information_preservation.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\normalization_clipping_analysis.csv",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\Normalization_Comparison_Report.md"
+  ],
+  "generated_visualizations": [
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\01_p0_vs_all_seven_normalizations.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\02_representative_12_classes_normalized_grid.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\03_original_vs_normalized_intensity_histograms.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\04_low_contrast_sample_comparison.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\05_high_intensity_sample_comparison.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\06_normal_vs_anomaly_intensity_distribution.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\07_local_bright_region_preservation.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\08_local_dark_region_preservation.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\09_horizontal_and_vertical_intensity_profiles.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\10_clipping_information_loss_comparison.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\11_fitted_global_parameter_comparison.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore\\visualizations\\12_cv_fold_fitted_parameter_stability.png"
+  ],
+  "comparison_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\normalization_comparison\\selected\\N4_global_zscore",
+  "comparison_fingerprint": "63d2cd970247ea3c7b1286160f846b0e3c2bc2ee88597fb32a55148df15a9979",
+  "runtime_seconds": 102.6878,
+  "peak_memory_mb": 414.8821,
+  "memory_measurement_method": "python_tracemalloc_peak",
+  "status": "COMPLETED_AND_VERIFIED",
+  "errors": [],
+  "warnings": [],
+  "total_transformation_coverage": 16970,
+  "reused_pipeline_count": 1
+}

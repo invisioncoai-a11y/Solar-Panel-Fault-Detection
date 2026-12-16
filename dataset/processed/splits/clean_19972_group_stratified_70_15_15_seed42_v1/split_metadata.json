@@ -1,0 +1,18 @@
+{
+  "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+  "source_dataset_version": "clean_19972",
+  "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+  "approved_grouping_policy_name": "conservative_multisignal_v1",
+  "source_grouping_fingerprint": "559e78ca3faa86dd7f50772a3f4541e93a0aa5f701c1997e1af6afa882bf3836",
+  "split_algorithm": "constrained_greedy_stratified_group_balancer_v1",
+  "random_seed": 42,
+  "requested_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "cv_method": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)",
+  "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+  "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+  "physical_image_copying": false
+}

@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "source_integrity": {
+    "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+    "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+    "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+    "foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+    "original_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+    "original_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+    "source_images_verified_administratively": 20000,
+    "source_images_modified": 0,
+    "original_labels_modified": 0,
+    "test_pixels_decoded": 0,
+    "p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+    "p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+    "passed": true,
+    "normalization_pipelines_verified": 7,
+    "normalization_fitted_states_verified": 18,
+    "contrast_pipelines_verified": 9,
+    "original_manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+    "denoising_pipelines_verified": 8
+  },
+  "pipelines": [
+    {
+      "pipeline_id": "B1A_gaussian_k9_sigma2_v1",
+      "status": "PASS",
+      "production_hashes_reproduced": 16970,
+      "independent_outputs_compared": 16970,
+      "independent_exact_hashes": 16941,
+      "tolerance_only_outputs": 29,
+      "maximum_absolute_error_dn": 2.384185791015625e-07,
+      "maximum_error_location": {
+        "partition": "validation",
+        "sample_id": "ISM_7686"
+      },
+      "maximum_reconstruction_error_dn": 3.8144311247378937e-06,
+      "reference_atol_dn": 3.1e-05,
+      "preprocessing_fingerprint": "cf38eaa39cbabd9b6e25ff621284b8448287dd25fbf71ecf9542a5975f1d2c88"
+    },
+    {
+      "pipeline_id": "B1B_gaussian_k15_sigma3_v1",
+      "status": "PASS",
+      "production_hashes_reproduced": 16970,
+      "independent_outputs_compared": 16970,
+      "independent_exact_hashes": 16912,
+      "tolerance_only_outputs": 58,
+      "maximum_absolute_error_dn": 1.9073486328125e-06,
+      "maximum_error_location": {
+        "partition": "train",
+        "sample_id": "ISM_2480"
+      },
+      "maximum_reconstruction_error_dn": 7.616315116365513e-06,
+      "reference_atol_dn": 3.1e-05,
+      "preprocessing_fingerprint": "85481c110458beca60b36c4a3738e853ae9bded8627bd850c08d04a18376d3b1"
+    },
+    {
+      "pipeline_id": "B2_median_k9_v1",
+      "status": "PASS",
+      "production_hashes_reproduced": 16970,
+      "independent_outputs_compared": 16970,
+      "independent_exact_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "maximum_error_location": null,
+      "maximum_reconstruction_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "preprocessing_fingerprint": "db350a765bdae1a40aa60713b0ab6339060d7a767dcac31505f9fcb55582e52c"
+    },
+    {
+      "pipeline_id": "B3_white_tophat_square7_v1",
+      "status": "PASS",
+      "production_hashes_reproduced": 16970,
+      "independent_outputs_compared": 16970,
+      "independent_exact_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "maximum_error_location": null,
+      "maximum_reconstruction_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "preprocessing_fingerprint": "28e267bafebf433d9d3fa039d51a05bcaf7e9195ef7a431772410c98be960f0b"
+    },
+    {
+      "pipeline_id": "B4_black_tophat_square7_v1",
+      "status": "PASS",
+      "production_hashes_reproduced": 16970,
+      "independent_outputs_compared": 16970,
+      "independent_exact_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "maximum_error_location": null,
+      "maximum_reconstruction_error_dn": 0.0,
+      "reference_atol_dn": 3.1e-05,
+      "preprocessing_fingerprint": "0e6bad3a104e34c931ac616aca8cc4db2dceaf31887fe075ba51c134e92f37f9"
+    },
+    {
+      "pipeline_id": "B5_plane_first_order_v1",
+      "status": "PASS",
+      "production_hashes_reproduced": 16970,
+      "independent_outputs_compared": 16970,
+      "independent_exact_hashes": 16957,
+      "tolerance_only_outputs": 13,
+      "maximum_absolute_error_dn": 2.384185791015625e-07,
+      "maximum_error_location": {
+        "partition": "train",
+        "sample_id": "ISM_2414"
+      },
+      "maximum_reconstruction_error_dn": 7.6288983166250546e-06,
+      "reference_atol_dn": 3.1e-05,
+      "preprocessing_fingerprint": "9d0d4b13824f0c2b5ce25ce52f6373299cffa99273d355a36583d4eb48d8708d"
+    }
+  ],
+  "production_hashes_reproduced": 101820,
+  "independent_outputs_compared": 101820,
+  "independent_exact_hashes": 101720,
+  "tolerance_only_outputs": 100,
+  "maximum_absolute_error_dn": 1.9073486328125e-06,
+  "maximum_reconstruction_error_dn": 7.6288983166250546e-06,
+  "reference_atol_dn": 3.1e-05,
+  "reference_rtol": 0,
+  "experimental_test_decodes": 0,
+  "method": "Stored hashes reproduced separately from independent NumPy explicit neighborhoods and analytic plane projection.",
+  "reference_source_sha256": "d5327af445268d9cd2127bf45b3a34a7e1279f43c1e955c36971cc8015e395e6",
+  "runtime_seconds": 577.8740118999267,
+  "peak_traced_mib": 245.93712902069092
+}

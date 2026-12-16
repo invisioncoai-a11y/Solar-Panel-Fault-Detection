@@ -1,0 +1,54 @@
+{
+  "python_version": "3.12.10",
+  "python_implementation": "CPython",
+  "python_executable": "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "os": "Windows",
+  "os_release": "11",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 11, GenuineIntel",
+  "cpu_count": 8,
+  "gpu_cuda_available": false,
+  "execution_device": "cpu",
+  "packages": {
+    "numpy": {
+      "installed": true,
+      "version": "2.1.3"
+    },
+    "scipy": {
+      "installed": true,
+      "version": "1.13.1"
+    },
+    "scikit-learn": {
+      "installed": true,
+      "version": "1.5.2"
+    },
+    "opencv-python": {
+      "installed": true,
+      "version": "4.13.0.92"
+    },
+    "Pillow": {
+      "installed": true,
+      "version": "12.2.0"
+    },
+    "PyYAML": {
+      "installed": true,
+      "version": "6.0.3"
+    },
+    "matplotlib": {
+      "installed": true,
+      "version": "3.9.4"
+    },
+    "networkx": {
+      "installed": true,
+      "version": "3.7"
+    },
+    "scikit-image": {
+      "installed": false,
+      "version": null
+    },
+    "torch": {
+      "installed": false,
+      "version": null
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[Phase 5.4] Verifying original sources, P0, seven normalization bundles, eighteen states and nine contrast bundles...
+[Phase 5.4] Loading authorized native uint8 images; test decoding remains blocked...
+[Phase 5.4] D1_mean_3x3: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] D2A_gaussian_3x3_sigma0_5: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] D2B_gaussian_3x3_sigma0_8: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] D3_median_3x3: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] D4A_bilateral_d3_color10_space1: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] D4B_bilateral_d3_color20_space1: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] D5_wiener_3x3: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] D6_nlm_patch3_search7_h3: verified bundle reuse; zero new real or denoising synthetic transformations.
+[Phase 5.4] Rendering sixteen figures, separating training examples from synthetic references...
+PHASE 5.4 INDEPENDENT NOISE REDUCTION
+Status: COMPLETED_AND_VERIFIED
+Configurations: 8; new real transformations: 0; coverage: 135,760; reused: 8
+New isolated synthetic outputs: 0; test accesses: 0; dataset fits: 0
+D1_mean_3x3: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+D2A_gaussian_3x3_sigma0_5: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+D2B_gaussian_3x3_sigma0_8: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+D3_median_3x3: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+D4A_bilateral_d3_color10_space1: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+D4B_bilateral_d3_color20_space1: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+D5_wiener_3x3: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+D6_nlm_patch3_search7_h3: train=13965, validation=3005, range=[0.0, 255.0], invalid=0, reused=True
+Fingerprint: 52b07df67c0a8fd2be3351f937e85336be97d0b5ceaee198a38105bfd8b49831
+Runtime: 293.512s; peak traced: 245.923 MiB
+Artifacts: A:\first semester 2027\pattern recognition\project\dataset\processed\preprocessing\clean_19972\noise_reduction_comparison

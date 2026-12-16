@@ -1,0 +1,28 @@
+dataset_version: "clean_19972"
+raw_image_count: 20000
+exact_within_class_pairs: 16
+exact_cross_class_conflict_pairs: 6
+cross_class_policy: "exclude_both"
+within_class_policy: "keep_canonical_first"
+near_dup_grouping:
+  metric: "rmse"
+  primary_threshold: 2.0
+  sensitivity_thresholds: [1.0, 3.0]
+split_protocol:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  strategy: "constrained_stratified_group"
+  stratification_tolerance: 0.015
+  cv_inside_train_only:
+    method: "StratifiedGroupKFold"
+    n_splits: 5
+    seed: 42
+tasks:
+  task_a:
+    name: "binary"
+    positive_class: "Anomaly"
+    negative_class: "No-Anomaly"
+  task_b:
+    name: "multiclass_12"
+    num_classes: 12

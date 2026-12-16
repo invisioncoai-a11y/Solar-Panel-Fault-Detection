@@ -1,0 +1,26 @@
+{
+  "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+  "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+  "train_count": 13965,
+  "validation_count": 3005,
+  "test_count": 3002,
+  "actual_ratios": {
+    "train": 0.699229,
+    "validation": 0.150461,
+    "test": 0.15031
+  },
+  "max_class_proportion_deviation": 0.002436,
+  "stratification_tolerance": 0.015,
+  "checks": {
+    "split_validation_passed": true,
+    "partition_sum_equals_clean": true,
+    "sample_ids_disjoint": true,
+    "similarity_groups_disjoint": true,
+    "exact_overlap_zero": true,
+    "group_overlap_zero": true,
+    "excluded_zero_in_splits": true,
+    "stratification_within_tolerance": true,
+    "split_fingerprint_consistent": true
+  },
+  "passed": true
+}

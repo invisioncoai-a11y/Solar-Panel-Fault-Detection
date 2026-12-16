@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "artifacts_checked": 109,
+  "changed_contents_or_timestamps": [],
+  "scope": [
+    "N1_fixed_scale",
+    "N2_image_minmax",
+    "N3_image_zscore",
+    "N4_global_zscore",
+    "N5_global_robust",
+    "N6_global_percentile",
+    "N7_image_percentile"
+  ],
+  "excluded_regenerated_comparison_files": 22,
+  "audit_correction": "The initial Windows N* glob also matched normalization_comparison; comparison tables/figures are intentionally regenerated. The original scope-error result is retained separately."
+}

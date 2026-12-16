@@ -1,0 +1,17 @@
+{
+  "cv_n_splits": 5,
+  "cv_random_seed": 42,
+  "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+  "total_train_samples": 13965,
+  "fold_leaks": [],
+  "checks": {
+    "cv_validation_passed": true,
+    "fold_manifests_exist": true,
+    "zero_fold_leakage": true,
+    "fold_val_union_equals_outer_train": true,
+    "zero_outer_val_in_cv": true,
+    "zero_outer_test_in_cv": true,
+    "cv_fingerprint_consistent": true
+  },
+  "passed": true
+}

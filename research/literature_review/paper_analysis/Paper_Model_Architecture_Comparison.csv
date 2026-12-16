@@ -1,0 +1,30 @@
+id,group,year,classical_models,dl_models,input_shape,pretrain,loss,opt,lr,bs,epochs,params,flops,inf_ms
+Millendorf2020,A,2020,None,None (benchmarking listed as Milestone 1),24x40x1,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable
+Duranay2023,A,2023,"Quadratic SVM (OvO, C=1); ANN, KNN, NB, Tree compared",Exemplar EfficientNet-B0 (19 CNNs screened),224x224x3,ImageNet (MATLAB),Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported
+SuarezGomez2024,A,2024,None,Edge Impulse TinyML 2D CNN (Model 1a/1b/2a/2b; float32 & int8),Not Reported,No (scratch),Not Reported,Not Reported,Not Reported,Not Reported,20-30,Not Reported,Not Reported,190 ms (12-cl int8) / 132 ms (bin int8) on Arduino
+Nichida2024,A,2024,None,LeNet-5-based TensorFlow CNN,Not Reported,No (scratch),Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported
+Ayunts2025,A,2025,None,"SlantNet + 8 scratch baselines (EfficientNet, MobileNetV3, Swin, ViT, ResNet50, etc.)",1x40x40,No (all from scratch),Cross-Entropy,Adam,0.001 (StepLR x0.5/10ep),32,50,3.36M,3.55 MMac,"0.018 ms (55,431 img/s)"
+Qader2025,A,2025,None,"SolarAttnNet + 6 scratch baselines (CBAM-ResNet50, DenseNet121, EfficientNetB0, ResNet50)",224x224,No (scratch),Weighted Cross-Entropy,Adam,0.001 (x0.1/7ep),32,25,12.3M,4.2 GFLOPs,18.5 ms (T4)
+Azimidokht2026,A,2026,None,"JEFFNet + 10 baselines (GEPFNet, MobileNetV4, EfficientNetV2, SwinV2, ResNet50, ViT-S)",224x224x3,ImageNet-1k (StoP-JEPA),Class-Weighted CE,Not Reported,3e-4 / 1e-5,128,100 (10 frozen + 90),108.6M,Not Reported,Not Reported
+Rahman2026,A,2026,None,MobileNetV3-Large (ImageNet) + AC-GAN / WGAN-GP / cGAN,1x24x40 (GAN),ImageNet-1k (classifier),CE w/ label smoothing 0.1,Adam,3e-4 -> 1e-4 -> 5e-5,64 (GAN),20 (cls) / 200 (GAN),2.0M (AC-GAN),Not Reported,7.07 ms (T4)
+Herve2026,A,2026,None,Unspecified TF CNN / LSTM in MATLAB DND,24x40,TensorFlow pretrained,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported,Not Reported
+Acikgoz2022,B,2022,None,"AlexNet, MobileNet-v2, ShuffleNet, GoogLeNet, SqueezeNet, ResNet-50",227x227x3 / 224x224x3,ImageNet (MATLAB),Not Reported,SGDM,1e-3,32,40,1.24M - 61M,Not Reported,Not Reported
+Bharathi2022,B,2022,None,Custom 12-layer CNN,62x62,No (scratch),Not Reported,Not Reported,Not Reported,32,500,Not Reported,Not Reported,Not Reported
+Dhamale2023,B,2023,None,VGG16,224x224x3,ImageNet,Categorical CE,Adam,5e-5,32,30,Not Reported,Not Reported,Not Reported
+Lee2023,B,2023,None,"LIRNet (0.9M) vs VGG16, VGG19, GoogLeNet, ResNet18, EfficientNet",Not Reported,No (scratch),Not Reported,Adam,0.0002,Not Reported,Not Reported,0.9M,0.01G MACs,1.3 ms (RTX 3080)
+Pamungkas2023,B,2023,None,Coupled UDenseNet (13.9M params),24x40x1,No (scratch),Binary/Categorical CE,AdamW,0.001,32,200 (ES 20),13.9M,Not Reported,Not Reported
+Bharathi2023,B,2023,None,Swin Transformer,32x32x3,No (scratch),Categorical CE (label smooth 0.1),AdamW,1e-3,128,40,Not Reported,Not Reported,Not Reported
+Zhang2023,B,2023,None,"Siamese CNN-AF (0.9M) vs ResNet18/34, MobileNetV2, EfficientNetV2_s",3x24x40,No (scratch),Contrastive + BCE,Adam,0.01,8,75,0.9M,Not Reported,Not Reported
+Ayunts2024,B,2024,None,"MobileNetV3-Small, SwinV2-T, ShuffleNetV2, ResNet50, AlexNet, SqueezeNet",224x224 / 227x227,Not Reported,Cross-Entropy,SGD,0.001,32,30,1.2M - 61M,Not Reported,Not Reported
+Eristi2024,B,2024,None,"ResNet-18, MobileNetV2, InceptionV3",Not Reported,ImageNet (MATLAB),Not Reported,SGDM,1e3 (typo in Table 2),32,60,Not Reported,Not Reported,Not Reported
+Aksoy2025,B,2025,None,"Swin-Tiny, ViT-Tiny, ResNet-18, EfficientNet-B0",128x128x3 / 224x224x3,ImageNet,Cross-Entropy,Adam,1e-4,64 / 32,10 / 15,Not Reported,Not Reported,Not Reported
+Dekhandji2025,B,2025,None (SMOTE tested & dropped),Custom 5-conv CNN,24x40x1,No (scratch),Weighted CE,Not Reported,0.0001 / 0.0005,64,Not Reported (ES 10),Not Reported,Not Reported,Not Reported
+Kim2025,B,2025,None,AlexNet (conv4-fc8 fine-tuned),227x227,ImageNet,Not Reported,Not Reported,0.001,8,300,Not Reported,Not Reported,Not Reported
+Silveira2025,B,2025,None,Custom CNN + WGAN + DDPM,40x24x1,No (scratch),Cross-Entropy,Adam,0.001,32,100,Not Reported,Not Reported,Not Reported
+Abdulkhaleq2026,B,2026,"AE+SVM (65.8%), AE+KNN (64.4%)","CNN-LSTM (523k) / Simple CNN (252k); InceptionV3, VGG16, ResNet50",24x40x3,No (scratch),Weighted CE,Adam,0.001,Not Reported,175,252k / 523k,Not Reported,0.703 - 2.16 ms
+Agbonifo2026,B,2026,None,"Inception-BiLSTM-MHA vs InceptionV3, DenseNet121, MobileNetV2, ResNet50",128x213,Not Reported,Binary CE,Adam,0.0001,32,50 (ES 5),Not Reported,Not Reported,Not Reported
+Ayunts2026,B,2026,None,"Swin-T, EfficientNet-V2, MobileNet-V3, SlantNet, ShuffleNetV2, ResNet50, AlexNet, SqueezeNet, ViT-B/16",80x80x1 / 224x224x3,Not Reported,Cross-Entropy (+WCE/LS ablation),AdamW,1e-3 / 5e-4,32,50,55.17M (Swin) / 26.36M (SlantNet),4680M (Swin) / 21M (SlantNet),57.08 ms (Swin) / 0.76 ms (SlantNet)
+Disken2026,B,2026,None,Lightweight DiffConv CNN + TOC-Softmax / OC-Softmax / ArcFace / AM-Softmax,1x40x24,No (scratch),TOC-Softmax,AdamW,1e-3 (x0.5/10ep),32,50 (ES 10),1.4M,Not Reported,Not Reported
+Khaleeq2026,B,2026,None,"ResNet18, VGG16, DenseNet121, EfficientNetV2B0, AlexNet, Baseline CNN",224x224x3,ImageNet,Cross-Entropy,Adam,0.001,Not Reported,20 (ES 5),Not Reported,Not Reported,Not Reported
+Wang2026,B,2026,RBF screening gate,"NAS-FSPM vs ViT-ANN, RepAlexSolarNet, LCNN, E2E-DL",Not Reported,Not Reported,MSE (RBF); classifier loss unreported,Not Reported,Not Reported,1 (profiling),Not Reported,Not Reported,Not Reported,22.9 ms (in-house)
+Yu2026,B,2026,None,"Improved EfficientNetV2 vs EfficientNetV2, SwinV2, MobileNet, ResNet",Not Reported,Not Reported,Class-Balanced Focal Loss,AdamW,0.0001,32,280,Not Reported,Not Reported,Not Reported

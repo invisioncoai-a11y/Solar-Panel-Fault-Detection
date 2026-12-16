@@ -1,0 +1,7 @@
+experiment_id: "E1"
+experiment_name: "Raw-Pixel Classical Baselines"
+target_phase: 6
+focus: "F1_raw_960"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

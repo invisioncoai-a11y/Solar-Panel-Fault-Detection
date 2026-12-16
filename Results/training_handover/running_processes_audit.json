@@ -1,0 +1,10 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "interrupted_task_stopped": "task-2023 (RUN.py --mode experiment --experiment E1)",
+  "active_training_processes": 0,
+  "production_training_executed_after_handover_directive": false,
+  "preserved_partial_outputs": [
+    "Results/experiments/E0_leakage_audit/e0_leakage_audit_summary.json",
+    "Results/experiments/E1_F1_raw_960/ (6 completed binary+CM-01_mc checkpoints & summaries)"
+  ]
+}

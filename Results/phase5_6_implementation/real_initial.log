@@ -1,0 +1,30 @@
+[Phase 5.6] Verifying original sources and all 31 earlier independent bundles before candidate extraction...
+[Phase 5.6] R1_bright_p95_v1: native boolean masks, independent mask references and both component connectivities.
+[Phase 5.6] R2_dark_p5_v1: native boolean masks, independent mask references and both component connectivities.
+[Phase 5.6] R3_positive_local_median9_v1: native boolean masks, independent mask references and both component connectivities.
+[Phase 5.6] R4_negative_local_median9_v1: native boolean masks, independent mask references and both component connectivities.
+[Phase 5.6] R5_otsu_high_partition_v1: native boolean masks, independent mask references and both component connectivities.
+[Phase 5.6] R6B_white_tophat_candidates_v1: native boolean masks, independent mask references and both component connectivities.
+[Phase 5.6] R6D_black_tophat_candidates_v1: native boolean masks, independent mask references and both component connectivities.
+{
+  "phase": "5.6",
+  "total_image_transformations": 118790,
+  "total_transformation_coverage": 118790,
+  "reused_pipeline_count": 0,
+  "synthetic_transformations": 133,
+  "runtime_seconds": 1023.8745192999486,
+  "peak_memory_mb": 245.96854400634766,
+  "comparison_dir": "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison",
+  "comparison_fingerprint": "9054321397a237c75c050c491e666c155d0fdaa96467f625ff7709d683faf5ae",
+  "generated_visualizations": [
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\01_training_all_classes_candidates.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\04_synthetic_candidate_controls.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\02_training_candidate_summary.png",
+    "A:\\first semester 2027\\pattern recognition\\project\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\visualizations\\03_training_class_coverage.png"
+  ],
+  "test_images_accessed": 0,
+  "fitted_states_count": 0,
+  "status": "COMPLETED_AND_VERIFIED",
+  "errors": [],
+  "warnings": []
+}

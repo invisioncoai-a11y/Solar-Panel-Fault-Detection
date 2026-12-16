@@ -1,0 +1,174 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "classical_mandatory": {
+    "CM-01_logreg": {
+      "estimator": "LogisticRegression",
+      "grid": {
+        "C": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ],
+        "max_iter": [
+          2000
+        ]
+      }
+    },
+    "CM-02_linear_svm": {
+      "estimator": "LinearSVC_Calibrated",
+      "grid": {
+        "C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      }
+    },
+    "CM-02_rbf_svm": {
+      "estimator": "SVC_RBF",
+      "grid": {
+        "C": [
+          1.0,
+          10.0,
+          50.0
+        ],
+        "gamma": [
+          "scale",
+          0.01,
+          0.001
+        ]
+      }
+    },
+    "CM-03_random_forest": {
+      "estimator": "RandomForestClassifier",
+      "grid": {
+        "n_estimators": [
+          200,
+          500
+        ],
+        "max_depth": [
+          null,
+          16,
+          24
+        ],
+        "min_samples_leaf": [
+          1,
+          3,
+          5
+        ]
+      }
+    },
+    "CM-04_knn": {
+      "estimator": "KNeighborsClassifier",
+      "grid": {
+        "n_neighbors": [
+          3,
+          5,
+          11,
+          21
+        ],
+        "metric": [
+          "euclidean",
+          "manhattan",
+          "cosine"
+        ],
+        "weights": [
+          "uniform",
+          "distance"
+        ]
+      }
+    }
+  },
+  "classical_optional": {
+    "CM-05_decision_tree": {
+      "estimator": "DecisionTreeClassifier"
+    },
+    "CM-06_gaussian_nb": {
+      "estimator": "GaussianNB"
+    },
+    "CM-07_lda_classifier": {
+      "estimator": "LinearDiscriminantAnalysis"
+    },
+    "CM-08_hist_gbdt": {
+      "estimator": "HistGradientBoostingClassifier"
+    },
+    "CM-09_xgb_lgbm": {
+      "estimator": "OptionalGradientBoosting"
+    },
+    "CM-10_soft_vote": {
+      "estimator": "VotingClassifier_Soft"
+    }
+  },
+  "deep_learning_mandatory": {
+    "DL-A_pv_native_cnn": {
+      "input_shape": [
+        1,
+        40,
+        24
+      ],
+      "pretrained": false,
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "max_epochs": 60,
+      "patience": 12
+    },
+    "DL-B1_resnet18_warp": {
+      "backbone": "resnet18",
+      "input_shape": [
+        3,
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": false,
+      "pretrained": true,
+      "optimizer": "adamw",
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "batch_size": 32,
+      "max_epochs": 40,
+      "patience": 10
+    },
+    "DL-B2_resnet18_aspect_pad": {
+      "backbone": "resnet18",
+      "input_shape": [
+        3,
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": true,
+      "pretrained": true,
+      "optimizer": "adamw",
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "batch_size": 32,
+      "max_epochs": 40,
+      "patience": 10
+    }
+  },
+  "deep_learning_optional": {
+    "DL-C_mobilenetv3": {
+      "backbone": "mobilenet_v3_small",
+      "pretrained": true
+    },
+    "DL-D_solar_attn_approx": {
+      "note": "Paper-inspired approximate comparator only; not exact SolarAttnNet replication",
+      "input_shape": [
+        3,
+        224,
+        224
+      ],
+      "pretrained": false
+    },
+    "DL-E_pv_native_cbam": {
+      "input_shape": [
+        1,
+        40,
+        24
+      ],
+      "pretrained": false
+    }
+  }
+}

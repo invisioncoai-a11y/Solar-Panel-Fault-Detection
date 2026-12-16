@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "unchanged_previously_verified_processed_files": 387,
+  "source_fingerprints": {
+    "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+    "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+    "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+    "foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+    "original_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+    "original_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+    "source_images_verified_administratively": 20000,
+    "source_images_modified": 0,
+    "original_labels_modified": 0,
+    "test_pixels_decoded": 0,
+    "p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+    "p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+    "passed": true
+  },
+  "normalization_pipelines": [
+    {
+      "pipeline_id": "N1_fixed_scale",
+      "pipeline_fingerprint": "92e3ddbcf686fdbb7ca787942ba10f5d9ce75b3d1aef750d6c11d4cae6da0faf",
+      "preprocessing_fingerprint": "5a7f0af554e6b88afdc3b97572a81616efd597614f69a6c59f56b3f7aad02bc8"
+    },
+    {
+      "pipeline_id": "N2_image_minmax",
+      "pipeline_fingerprint": "8fa4aca50ede4fcca49faf5faea227210d2297511a8951b445c981eef435951d",
+      "preprocessing_fingerprint": "8af9da10fbe07958d72b4b45870b3c54b6c7461063ee39c76a44bbf2d8983a71"
+    },
+    {
+      "pipeline_id": "N3_image_zscore",
+      "pipeline_fingerprint": "4dfe43ec48fed9a465aa307c0d6bedb374e4ef8cb8b2fd54e53a71b209106bbb",
+      "preprocessing_fingerprint": "661b26322e2addb43e4f202a35d4ea5c1017106a4d52db80725373d78921792c"
+    },
+    {
+      "pipeline_id": "N4_global_zscore",
+      "pipeline_fingerprint": "a169ea366eb2c491ca07c1cf155e9888e2ed08b295dd2708d69e164b3169f430",
+      "preprocessing_fingerprint": "10fdeab40c1df9a4e0e6d7763579286ae183517a359ca392355b0e5daa6f6648"
+    },
+    {
+      "pipeline_id": "N5_global_robust",
+      "pipeline_fingerprint": "e5ae05b9e7797b2f82c0080487f4768ffabc7b139955c17f5b539888e94f6c86",
+      "preprocessing_fingerprint": "3fd36178f3bb1eeda03b114c07dfd4a4005cae1c8c3da525a00a70bd08a4fdd2"
+    },
+    {
+      "pipeline_id": "N6_global_percentile",
+      "pipeline_fingerprint": "290eccf3be0ebfabfacf1888647eea25088ccd722eed55c81f93536ed7d98ca0",
+      "preprocessing_fingerprint": "7d8972ab2d1aecf6b5a7da7d926202d43c230d439453d8bbd9344358bb1349c5"
+    },
+    {
+      "pipeline_id": "N7_image_percentile",
+      "pipeline_fingerprint": "9eb18ab504fbad38bf04e4422bccd475792a11fed6a1cb827799e8e1aab55c67",
+      "preprocessing_fingerprint": "236c8549a136bd901278cec0622855e8dcba9ac5f61e8722b56b0058456949c6"
+    }
+  ],
+  "normalization_fitted_states": [
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N4_global_zscore/fitted_states/fold_01.json",
+      "fingerprint": "26c3278e34a3642d7f71a8aa38499cf8185c1eca0d3a0a1506cc75dd82acec62"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N4_global_zscore/fitted_states/fold_02.json",
+      "fingerprint": "644326ffdaa8cf7a2b6970c9ca1addbffc38e24b26657f9a5e0a3c019308352a"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N4_global_zscore/fitted_states/fold_03.json",
+      "fingerprint": "7f95384d70c5ca418a125e2eab90f822cdc6e09b6bf4bed671a22ee71a4d342d"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N4_global_zscore/fitted_states/fold_04.json",
+      "fingerprint": "50cd344d34f825106e834b7baa73d146a801712b9be27b70919c8c4e97d67e2a"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N4_global_zscore/fitted_states/fold_05.json",
+      "fingerprint": "7df35a11f0fff314441dafc4dccf8f31540fa64bfeb68cb73539a03e23b17974"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N4_global_zscore/fitted_states/outer_train.json",
+      "fingerprint": "2419b286f7492ca5d1f77ae111d5a24da6c6107738cbd9e97e1e9fc65b8f1170"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N5_global_robust/fitted_states/fold_01.json",
+      "fingerprint": "4f41c7b08776efa1cfaad80952700477fd924d7c1ca6c33d21c4bde8806b5da2"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N5_global_robust/fitted_states/fold_02.json",
+      "fingerprint": "0e3028e0067cc08b4e4eac2a441ac0fadc6e51ec75eeb06cf62d001b988011a3"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N5_global_robust/fitted_states/fold_03.json",
+      "fingerprint": "f4696b4951df1aeac3196fa33f896501eace3d969041157db79a4cf8d0f95234"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N5_global_robust/fitted_states/fold_04.json",
+      "fingerprint": "5742a2a1c1fedd504c665476db38354552e6ddd86583572fc02dd900fcb179f2"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N5_global_robust/fitted_states/fold_05.json",
+      "fingerprint": "df32410a30069d52e6f0acbfdc026405a28d89c986ee195aa6c61d7107d385c5"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N5_global_robust/fitted_states/outer_train.json",
+      "fingerprint": "fca7b98928b6b2963eb28e7e330deeef31a49b4360a46363c7eac4bb94ae5dd2"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N6_global_percentile/fitted_states/fold_01.json",
+      "fingerprint": "e4f574d8c9b660e672b301cf7d91239e13701deb69c1c9dbb70276fe150c78be"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N6_global_percentile/fitted_states/fold_02.json",
+      "fingerprint": "3b9a0df675b75e2c9d5195aed0fe95cbfe69a43b9287d2414d44a8bf3889decb"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N6_global_percentile/fitted_states/fold_03.json",
+      "fingerprint": "b12deffc2d06b50f879d881a2809a62491ab659acbee99f3e8567d41075c2eca"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N6_global_percentile/fitted_states/fold_04.json",
+      "fingerprint": "75ea6b2c1bc4b50c0a2338447153e54deed813bc81de119e838f4469dbc1f9a1"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N6_global_percentile/fitted_states/fold_05.json",
+      "fingerprint": "3eaa981afd7812d0e5f5725702c0449290c99d1afc81cec60c4a40fda3f28fff"
+    },
+    {
+      "path": "dataset/processed/preprocessing/clean_19972/N6_global_percentile/fitted_states/outer_train.json",
+      "fingerprint": "90eda3b2f274b04bf6feda61a045447b0cf544c9877c9027c68bbb2ca0934195"
+    }
+  ],
+  "method": "Rehashed persisted artifacts against Phase 5.2 independent audit, archive and annotation bytes; recomputed registry and state canonical fingerprints. Full independent numerical audit also running."
+}

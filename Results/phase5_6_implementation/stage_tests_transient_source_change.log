@@ -1,0 +1,94 @@
+test_cli_standalone_reuse (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_cli_standalone_reuse) ... [Phase 5.6] Verifying original sources and all 31 earlier independent bundles before candidate extraction...
+[Phase 5.6] R5_otsu_high_partition_v1: verified reuse; zero new transformations.
+ok
+test_configuration_and_ordering_rejected (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_configuration_and_ordering_rejected) ... ok
+test_corruption_rejected_before_decode (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_corruption_rejected_before_decode) ... ok
+test_coverage_representations_and_every_reference (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_coverage_representations_and_every_reference) ... ok
+test_missing_completion_marker_repair (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_missing_completion_marker_repair) ... ERROR
+test_prior_bundles_labels_and_test_access_protected (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_prior_bundles_labels_and_test_access_protected) ... ok
+test_reuse_without_decode_and_immutable_bundles (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_reuse_without_decode_and_immutable_bundles) ... ERROR
+test_all_independent_masks_random_and_synthetic (Tests.test_phase5_6_candidates.TestCandidateMath.test_all_independent_masks_random_and_synthetic) ... ok
+test_all_tiny_components_retained (Tests.test_phase5_6_candidates.TestCandidateMath.test_all_tiny_components_retained) ... ok
+test_component_administrative_extent_and_mask (Tests.test_phase5_6_candidates.TestCandidateMath.test_component_administrative_extent_and_mask) ... ok
+test_component_references_random_dense_sparse (Tests.test_phase5_6_candidates.TestCandidateMath.test_component_references_random_dense_sparse) ... ok
+test_connectivity_diagonal_and_raster_ids (Tests.test_phase5_6_candidates.TestCandidateMath.test_connectivity_diagonal_and_raster_ids) ... ok
+test_constants_empty (Tests.test_phase5_6_candidates.TestCandidateMath.test_constants_empty) ... ok
+test_immutable_repeatable_and_no_dataset_fit (Tests.test_phase5_6_candidates.TestCandidateMath.test_immutable_repeatable_and_no_dataset_fit) ... ok
+test_later_phase_locks_and_import_order (Tests.test_phase5_6_candidates.TestCandidateMath.test_later_phase_locks_and_import_order) ... ok
+test_local_floor_handles_zero_background (Tests.test_phase5_6_candidates.TestCandidateMath.test_local_floor_handles_zero_background) ... ok
+test_local_relative_deviation_strict_boundary (Tests.test_phase5_6_candidates.TestCandidateMath.test_local_relative_deviation_strict_boundary) ... ok
+test_lossless_packed_masks (Tests.test_phase5_6_candidates.TestCandidateMath.test_lossless_packed_masks) ... ok
+test_morphology_strict_boundary_and_polarity (Tests.test_phase5_6_candidates.TestCandidateMath.test_morphology_strict_boundary_and_polarity) ... ok
+test_native_geometry_and_polarity_complements_not_assumed (Tests.test_phase5_6_candidates.TestCandidateMath.test_native_geometry_and_polarity_complements_not_assumed) ... ok
+test_otsu_exact_tie_smallest (Tests.test_phase5_6_candidates.TestCandidateMath.test_otsu_exact_tie_smallest) ... ok
+test_parameters_fingerprints_and_registered_metadata (Tests.test_phase5_6_candidates.TestCandidateMath.test_parameters_fingerprints_and_registered_metadata) ... ok
+test_percentile_linear_independent (Tests.test_phase5_6_candidates.TestCandidateMath.test_percentile_linear_independent) ... ok
+test_percentile_strict_ties_not_forced (Tests.test_phase5_6_candidates.TestCandidateMath.test_percentile_strict_ties_not_forced) ... ok
+test_reject_masks_as_intensity_and_bad_shapes (Tests.test_phase5_6_candidates.TestCandidateMath.test_reject_masks_as_intensity_and_bad_shapes) ... ok
+test_seven_masks_six_requested_methods (Tests.test_phase5_6_candidates.TestCandidateMath.test_seven_masks_six_requested_methods) ... ok
+test_synthetic_outputs_isolated_and_no_real_metrics (Tests.test_phase5_6_candidates.TestCandidateMath.test_synthetic_outputs_isolated_and_no_real_metrics) ... ok
+
+======================================================================
+ERROR: test_missing_completion_marker_repair (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_missing_completion_marker_repair)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "A:\first semester 2027\pattern recognition\project\Tests\test_phase5_6_candidates.py", line 160, in test_missing_completion_marker_repair
+    result=self.dal.run_anomaly_regions(self.path,target_pipelines=[r.pipeline_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "A:\first semester 2027\pattern recognition\project\DAL\dal_core.py", line 380, in run_anomaly_regions
+    return PreprocessingCore().execute_candidates(acquisition,config,target_pipelines,progress_callback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "A:\first semester 2027\pattern recognition\project\DAL\Data_Preprocessing\preprocessing_core.py", line 39, in execute_candidates
+    return CandidateService().execute(acq_config,config,target_pipelines,progress_callback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "A:\first semester 2027\pattern recognition\project\DAL\Data_Preprocessing\Anomaly_Region_Extraction\candidate_service.py", line 36, in execute
+    cached={pid:repo.load_bundle(base/pid,identities[pid],bundle.train_refs,bundle.validation_refs) for pid in selected}
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "A:\first semester 2027\pattern recognition\project\DAL\Data_Preprocessing\Pipeline_Management\representation_artifact_repository.py", line 59, in load_bundle
+    metadata=read_json(meta);require(metadata['identity']==identity,'Incompatible representation identity; refusing overwrite')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "A:\first semester 2027\pattern recognition\project\DAL\Data_Preprocessing\Normalization\normalization_integrity.py", line 30, in require
+    raise RuntimeError(f"Normalization integrity: {message}")
+RuntimeError: Normalization integrity: Incompatible representation identity; refusing overwrite
+
+======================================================================
+ERROR: test_reuse_without_decode_and_immutable_bundles (Tests.test_phase5_6_candidates.TestCandidateIntegration.test_reuse_without_decode_and_immutable_bundles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "A:\first semester 2027\pattern recognition\project\Tests\test_phase5_6_candidates.py", line 145, in test_reuse_without_decode_and_immutable_bundles
+    paths=[Path(p) for r in self.result.pipeline_results for p in r.generated_artifacts];before={p:(compute_file_sha256(p),p.stat().st_mtime_ns) for p in paths}
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "A:\first semester 2027\pattern recognition\project\Utilities\hashing.py", line 15, in compute_file_sha256
+    with path.open("rb") as handle:
+         ^^^^^^^^^^^^^^^
+  File "C:\Users\seyas\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\seyas\\AppData\\Local\\Temp\\tmprm7otihk\\dataset\\processed\\preprocessing\\clean_19972\\R1_bright_p95_v1\\artifact_checksums.json'
+
+----------------------------------------------------------------------
+Ran 27 tests in 283.625s
+
+FAILED (errors=2)
+{
+  "phase": "5.6",
+  "total_image_transformations": 0,
+  "total_transformation_coverage": 312,
+  "reused_pipeline_count": 1,
+  "synthetic_transformations": 0,
+  "runtime_seconds": 24.684646800043993,
+  "peak_memory_mb": 27.185813903808594,
+  "comparison_dir": "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmprm7otihk\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\selected\\R5_otsu_high_partition_v1",
+  "comparison_fingerprint": "ea1c9219d0a32150568225b4c7f2a758097bb56f36e4864fa39110925e5be3f9",
+  "generated_visualizations": [
+    "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmprm7otihk\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\selected\\R5_otsu_high_partition_v1\\visualizations\\01_training_all_classes_candidates.png",
+    "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmprm7otihk\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\selected\\R5_otsu_high_partition_v1\\visualizations\\04_synthetic_candidate_controls.png",
+    "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmprm7otihk\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\selected\\R5_otsu_high_partition_v1\\visualizations\\02_training_candidate_summary.png",
+    "C:\\Users\\seyas\\AppData\\Local\\Temp\\tmprm7otihk\\dataset\\processed\\preprocessing\\clean_19972\\candidate_region_comparison\\selected\\R5_otsu_high_partition_v1\\visualizations\\03_training_class_coverage.png"
+  ],
+  "test_images_accessed": 0,
+  "fitted_states_count": 0,
+  "status": "COMPLETED_AND_VERIFIED",
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "pipelines": {
+    "S1_nearest_80x48_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 15,
+      "exact_reference_hashes": 15,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "dataset_images_added": 0
+    },
+    "S2_bilinear_80x48_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 15,
+      "exact_reference_hashes": 15,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "dataset_images_added": 0
+    },
+    "S3_bicubic_80x48_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 15,
+      "exact_reference_hashes": 15,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "dataset_images_added": 0
+    },
+    "S4_bilinear_224square_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 15,
+      "exact_reference_hashes": 3,
+      "tolerance_only_outputs": 12,
+      "maximum_absolute_error_dn": 3.0517578125e-05,
+      "dataset_images_added": 0
+    },
+    "S5_bilinear_224pad_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 15,
+      "exact_reference_hashes": 3,
+      "tolerance_only_outputs": 12,
+      "maximum_absolute_error_dn": 3.0517578125e-05,
+      "dataset_images_added": 0
+    }
+  }
+}

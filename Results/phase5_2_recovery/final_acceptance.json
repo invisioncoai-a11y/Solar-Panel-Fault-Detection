@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "normalization_algorithms": 7,
+  "pipeline_and_state_files": 109,
+  "fitted_states": 18,
+  "partition_counts": {
+    "N1_fixed_scale": {
+      "train": 13965,
+      "validation": 3005
+    },
+    "N2_image_minmax": {
+      "train": 13965,
+      "validation": 3005
+    },
+    "N3_image_zscore": {
+      "train": 13965,
+      "validation": 3005
+    },
+    "N4_global_zscore": {
+      "train": 13965,
+      "validation": 3005
+    },
+    "N5_global_robust": {
+      "train": 13965,
+      "validation": 3005
+    },
+    "N6_global_percentile": {
+      "train": 13965,
+      "validation": 3005
+    },
+    "N7_image_percentile": {
+      "train": 13965,
+      "validation": 3005
+    }
+  },
+  "new_reuse_transformations": 0,
+  "unchanged_bundle_contents_and_mtimes": 109,
+  "upstream_artifacts_unchanged": 234,
+  "protected_source_files_unchanged": 71,
+  "prior_phase_plotting_source_unchanged": true,
+  "later_phases_locked": [
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+  ],
+  "main_comparison_pngs_valid": 12,
+  "full_suite_passed": 65,
+  "post_visual_fix_integration_passed": 1,
+  "independent_output_hashes_verified": 118790,
+  "experimental_test_pixels_decoded": 0,
+  "visual_qa": "All twelve figures reviewed; class-grid title spacing repaired and re-inspected."
+}

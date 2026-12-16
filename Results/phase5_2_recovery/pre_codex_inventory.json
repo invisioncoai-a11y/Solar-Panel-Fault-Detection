@@ -1,0 +1,1644 @@
+{
+  "git_available": false,
+  "git_reason": "No .git repository in workspace or parents",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 412,
+      "sha256": "3e814a8e92851596bef0069f52ca95f13324fff318c2bc9f40ddc89a3d829f80",
+      "mtime_ns": 1796244029126713300
+    },
+    {
+      "path": "README.md",
+      "size": 1956,
+      "sha256": "7440ba0836723ce35d97a0484773a4ef3a6b5a35b96566a5b854892fa9dbd133",
+      "mtime_ns": 1796244029125698700
+    },
+    {
+      "path": "requirements.txt",
+      "size": 605,
+      "sha256": "d8bce9281fac865fbb51d2cf40ebc94a8fef3052f02a0964a9bec31f9d5026ab",
+      "mtime_ns": 1796244029125698700
+    },
+    {
+      "path": "RUN.py",
+      "size": 12021,
+      "sha256": "7b2b9f2486600e735e59f248b604379e8f702040e1076282ca1c7e2131b5bc1c",
+      "mtime_ns": 1796316791312865100
+    },
+    {
+      "path": "Configuration/base_config.yaml",
+      "size": 20540,
+      "sha256": "53ae9fd245f5a9b373fa495cb9746b96d787f9ce5e34a63fc874ca2871dd7fb3",
+      "mtime_ns": 1796316399692884900
+    },
+    {
+      "path": "Configuration/classical_models.yaml",
+      "size": 1081,
+      "sha256": "fc73492bb6a1192ee36062f1c815faf1531b68800cce8fcd1a3ff46fdbc657ca",
+      "mtime_ns": 1796244029118607600
+    },
+    {
+      "path": "Configuration/dataset_clean_19972.yaml",
+      "size": 689,
+      "sha256": "60ebf92bb284733623f7d2762f3048aebf040bcc846dfe184cb659b9013f96c7",
+      "mtime_ns": 1796244029117588000
+    },
+    {
+      "path": "Configuration/dl_models.yaml",
+      "size": 1053,
+      "sha256": "5237b8ca2e6e442158da7431f5ab38ec0082eeffaca7280a508c85404639a3b9",
+      "mtime_ns": 1796244029119620100
+    },
+    {
+      "path": "Configuration/feature_sets.yaml",
+      "size": 1327,
+      "sha256": "7843cbf23bfbc99eefc4a65e7ef80d50f9559f8ba9ea699b7e77736e9a622e1a",
+      "mtime_ns": 1796244029118607600
+    },
+    {
+      "path": "Configuration/preprocessing_pipelines.yaml",
+      "size": 7354,
+      "sha256": "caa595da71e781131054581a67a1ad0efd157297ba17b615e38a43182f08c466",
+      "mtime_ns": 1796316397442264700
+    },
+    {
+      "path": "Configuration/schema_validator.py",
+      "size": 109236,
+      "sha256": "a3fde4296efc7ab73d5317ff422310a63eb4c197dfae12890aba99a7c811a108",
+      "mtime_ns": 1796316869776378000
+    },
+    {
+      "path": "Configuration/__init__.py",
+      "size": 82,
+      "sha256": "8dbc52d72662a89acbf2c90103d0f705ca13bc5e0db23eaa13f113842106e8c1",
+      "mtime_ns": 1796244029081225400
+    },
+    {
+      "path": "Contracts/dataset_contracts.py",
+      "size": 40936,
+      "sha256": "888e8bbec96fa7de7d8c114b3fd1339b7c5b48fea11642763902264b5b7d06ec",
+      "mtime_ns": 1796266091411400600
+    },
+    {
+      "path": "Contracts/evaluation_contracts.py",
+      "size": 1768,
+      "sha256": "99ab6c0fa643fb862d08d312317dbbc2fbd77aae16d2ec221c8b72405cc8cf7b",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Contracts/experiment_contracts.py",
+      "size": 1173,
+      "sha256": "faba78946d967ed0525459c286f93f14afba7be875db0427e39dee46f0523f04",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Contracts/feature_contracts.py",
+      "size": 10332,
+      "sha256": "f56ed0dcb39c2875eb94a2c096d2935ad30e3b78519f44b3779c88a6ce999aa3",
+      "mtime_ns": 1796316396015719100
+    },
+    {
+      "path": "Contracts/model_contracts.py",
+      "size": 1569,
+      "sha256": "1427ecdb87f02acba0db26b7b7c98685c72d947399c4f934c8b229338d8a13fc",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Contracts/__init__.py",
+      "size": 75,
+      "sha256": "9afc0142e2e877a2361ddbe9dcd391ec9f6c0b863190c3fb9fa5ddab4267e929",
+      "mtime_ns": 1796244029084559000
+    },
+    {
+      "path": "DAL/dal_core.py",
+      "size": 17929,
+      "sha256": "2a4cdc7c7296a44aa65a943ce5429a83b403a0f7e797c61b00f7d8bbe5c26b7b",
+      "mtime_ns": 1796316790714470200
+    },
+    {
+      "path": "DAL/dataset_providers.py",
+      "size": 93,
+      "sha256": "bc0f088f8c9eaa57a7bf58bf9a66e8abd451d88271ba9c48c5df8f1cae5276f8",
+      "mtime_ns": 1796244029101827000
+    },
+    {
+      "path": "DAL/duplicate_resolver.py",
+      "size": 84,
+      "sha256": "8d7a7b4885c5954ad5644c23f58b24b5a850e6d2f4408f424bb2627bf1c6a80b",
+      "mtime_ns": 1796244029099793800
+    },
+    {
+      "path": "DAL/leakage_aware_splitter.py",
+      "size": 113,
+      "sha256": "69639919ecd3157f84108519b408f86063863ecffec49da1e92b4c7ead44fdf8",
+      "mtime_ns": 1796244029100803300
+    },
+    {
+      "path": "DAL/metadata_loader.py",
+      "size": 92,
+      "sha256": "5a13997da450988d8be97dfc583508cd738957532de2496fcbff73293812e5a7",
+      "mtime_ns": 1796244029099793800
+    },
+    {
+      "path": "DAL/preprocessing_ops.py",
+      "size": 96,
+      "sha256": "cf6c697df4477e1baeea6c0b7edf9a916fa572079898471a7e6af26737ca4910",
+      "mtime_ns": 1796244029100803300
+    },
+    {
+      "path": "DAL/preprocessing_pipeline.py",
+      "size": 105,
+      "sha256": "1dbb0a075bd08991cc2d63b2e3f657ac54fe15e8d3b31d127ba79f09031c405b",
+      "mtime_ns": 1796244029101827000
+    },
+    {
+      "path": "DAL/__init__.py",
+      "size": 81,
+      "sha256": "f4e8db967ea9fd044f2f81660de2e3f42c3613fce4ecd6fe8945b685c3a392bb",
+      "mtime_ns": 1796244029085751500
+    },
+    {
+      "path": "Documentation/Phase_3_Comprehensive_Technical_Report.md",
+      "size": 3903,
+      "sha256": "b6393d695621fa0b7c194e590864a8384389b9332dbb3b2fa640d601ca7e1382",
+      "mtime_ns": 1796243969217808200
+    },
+    {
+      "path": "Evaluation/calibration_and_errors.py",
+      "size": 91,
+      "sha256": "5acbdd354a4a2c10b6d21a7cc271ca509584c22b465607ea83a225e51a023832",
+      "mtime_ns": 1796244029109963900
+    },
+    {
+      "path": "Evaluation/classification_metrics.py",
+      "size": 109,
+      "sha256": "d62987efe7dbf9e2087953c71cb7e95aae254bc0c9c185c157763646d37a8dc9",
+      "mtime_ns": 1796244029109963900
+    },
+    {
+      "path": "Evaluation/efficiency_profiler.py",
+      "size": 98,
+      "sha256": "d17d52ac9962922dc2dff7b6642b52b84654143b65073db41517ee105dcea4d4",
+      "mtime_ns": 1796244029110980900
+    },
+    {
+      "path": "Evaluation/evaluation_core.py",
+      "size": 583,
+      "sha256": "a68d10923789e0e920916d3fb0ce5f70f7f95d81990db5ac9365317daca31a31",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Evaluation/statistical_tests.py",
+      "size": 102,
+      "sha256": "54baac13a02463aa97804a59a614391c38cecbca87dd987421a01ec9e9ed4a87",
+      "mtime_ns": 1796244029110980900
+    },
+    {
+      "path": "Evaluation/__init__.py",
+      "size": 81,
+      "sha256": "9dfbd85e25ae108b1ef01bc9e69f7fe4f8b8b69643b6599b5f98a0ea61db2377",
+      "mtime_ns": 1796244029087789200
+    },
+    {
+      "path": "Experiments/base_experiment.py",
+      "size": 103,
+      "sha256": "f8350dd9a2a63e6331d988fad3383677791d71f64d916fa66462d9f6236a565a",
+      "mtime_ns": 1796244029111998900
+    },
+    {
+      "path": "Experiments/experiments_core.py",
+      "size": 575,
+      "sha256": "5fc871e388a27c27bb598263daf266b8260bfaa0e7becfc50f6e706e8f4d572a",
+      "mtime_ns": 1796244029097919300
+    },
+    {
+      "path": "Experiments/runner_ablations.py",
+      "size": 78,
+      "sha256": "4d5323434c6739fe1be4dd81575f89d9c39dd6cf7860d7f29b425a03b22be706",
+      "mtime_ns": 1796244029113020800
+    },
+    {
+      "path": "Experiments/runner_baselines.py",
+      "size": 76,
+      "sha256": "8e7efe14b2475fb08888dfb78253a644de324304b4d3941c75cc89eb7c550d4d",
+      "mtime_ns": 1796244029111998900
+    },
+    {
+      "path": "Experiments/runner_comparison.py",
+      "size": 83,
+      "sha256": "b235c784b0aa9c475d11cc1ee8bee1bcf7a4d11c027c43e5c8db9d9b43d05ba0",
+      "mtime_ns": 1796244029114037300
+    },
+    {
+      "path": "Experiments/runner_deep_learning.py",
+      "size": 74,
+      "sha256": "a7a08732f1f81d6112992df0287cba8c8997c55da0adad22de3c5717d7c15f0c",
+      "mtime_ns": 1796244029113020800
+    },
+    {
+      "path": "Experiments/runner_leakage_audit.py",
+      "size": 69,
+      "sha256": "9c4e8b7f9bc650d2edf6acd1d51b53d6fc597a3db4b6cad43556a3cfede88da6",
+      "mtime_ns": 1796244029111998900
+    },
+    {
+      "path": "Experiments/__init__.py",
+      "size": 54,
+      "sha256": "e39b6d98d94f9fd67bb02d9fbd07a9713f0fee0a036afc8c870a39feb0abf1dd",
+      "mtime_ns": 1796244029088803900
+    },
+    {
+      "path": "Feature_Engineering/base_extractor.py",
+      "size": 86,
+      "sha256": "4f30150da8a8caa6e783803decc7c4265ef683fd3957981d7b5245bf2d9f7be3",
+      "mtime_ns": 1796244029102846300
+    },
+    {
+      "path": "Feature_Engineering/dimensionality_reduction.py",
+      "size": 99,
+      "sha256": "2592f36b7b46904e71db2122c22d9b75e3f04c054031c45ecaa2b1fd908c4dc5",
+      "mtime_ns": 1796244029105895000
+    },
+    {
+      "path": "Feature_Engineering/feature_engineering_core.py",
+      "size": 603,
+      "sha256": "8e1afc85baf97bc6995f7e3911fee285f2ce063472907876832c0e77bc6daa86",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Feature_Engineering/feature_registry.py",
+      "size": 95,
+      "sha256": "03bf9cfe9d08e40a13bfdef635a7a40113e374daad9eceaaf818ba8a9f8aa1c0",
+      "mtime_ns": 1796244029105895000
+    },
+    {
+      "path": "Feature_Engineering/frequency_features.py",
+      "size": 81,
+      "sha256": "59859104788a39d2fee37ed69f2444e6b6640e13bc3cd80d8028a3386e47fb52",
+      "mtime_ns": 1796244029104878800
+    },
+    {
+      "path": "Feature_Engineering/global_hist_features.py",
+      "size": 96,
+      "sha256": "dc15814dd9fc16f3adb6f67b0e9cbf4ddff8d94cc7d27849a673ed458dd386f7",
+      "mtime_ns": 1796244029102846300
+    },
+    {
+      "path": "Feature_Engineering/gradient_hog_features.py",
+      "size": 95,
+      "sha256": "c81a89d7ea7f91b2daca2f108397b493688b81308a3a62c281254f5475d08355",
+      "mtime_ns": 1796244029103863900
+    },
+    {
+      "path": "Feature_Engineering/spatial_zoning_features.py",
+      "size": 97,
+      "sha256": "ac01ca39af4c6f8d9c8ba3ad0100b9f1e3424eae15f8681efd4dccf906596497",
+      "mtime_ns": 1796244029102846300
+    },
+    {
+      "path": "Feature_Engineering/texture_features.py",
+      "size": 79,
+      "sha256": "5c4364864d6a596f747e28ead6dcba826eefdd2dc92c5df182c31b80caa32531",
+      "mtime_ns": 1796244029103863900
+    },
+    {
+      "path": "Feature_Engineering/thermal_blob_features.py",
+      "size": 103,
+      "sha256": "ebf3fad770b6453afa7511473328793eba11ae1f3cae48c40a3115a29d974580",
+      "mtime_ns": 1796244029104878800
+    },
+    {
+      "path": "Feature_Engineering/__init__.py",
+      "size": 69,
+      "sha256": "ac0d1a0d5f01f5b95aceee6248bf9b4285b2aeb848b162f7828b4adde6db26b0",
+      "mtime_ns": 1796244029085751500
+    },
+    {
+      "path": "Models/base_model.py",
+      "size": 102,
+      "sha256": "cd7304dbc9cfdc42626d06bf240ade4ee9f73d543533791e9fadff03bdb905e6",
+      "mtime_ns": 1796244029105895000
+    },
+    {
+      "path": "Models/models_core.py",
+      "size": 549,
+      "sha256": "4754ef79fa8cdcef983e73964903c2e56ad2d2cbed3460f3dcbcdd2ed3d12484",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Models/__init__.py",
+      "size": 71,
+      "sha256": "7d461737c1c26a2fc7220f2b73f0a7e6790c440c27395313c2999d2115997b1f",
+      "mtime_ns": 1796244029086771400
+    },
+    {
+      "path": "Tests/test_architecture_contracts.py",
+      "size": 3439,
+      "sha256": "f5eb93c579f8c1e6b4473e2f18b8486fb5a860dd597b02de8ff2b90bd807bfab",
+      "mtime_ns": 1796244029122659300
+    },
+    {
+      "path": "Tests/test_dal_leakage_invariants.py",
+      "size": 5105,
+      "sha256": "c6e69d47707c40a1ae0590fe9016e29b0928b8fe2ed280e9f7a61666af77dfb5",
+      "mtime_ns": 1796266891183880200
+    },
+    {
+      "path": "Tests/test_evaluation_metrics.py",
+      "size": 107,
+      "sha256": "c3af69018172b08a6f066974ef4ed68cf5ac81a067a085ecc4f4c4f224144d09",
+      "mtime_ns": 1796244029124682700
+    },
+    {
+      "path": "Tests/test_models_and_training.py",
+      "size": 106,
+      "sha256": "a12e8491d590c1147e05d88a004795d37d4d4e7f37fd1337fcc0a3d421d9c6de",
+      "mtime_ns": 1796244029124682700
+    },
+    {
+      "path": "Tests/test_phase4_1_acquisition.py",
+      "size": 10642,
+      "sha256": "a34058fc84e98bc2045c8f91828d9b7cef186b7cd7ff6a4f9cce6599d92f1f9b",
+      "mtime_ns": 1796266569845225200
+    },
+    {
+      "path": "Tests/test_phase4_2_dataset_loading.py",
+      "size": 15960,
+      "sha256": "3266142acbe0c68ed705748f7cccb3d86a4488c4f8208eec213c9b8073b983a6",
+      "mtime_ns": 1796266574439147700
+    },
+    {
+      "path": "Tests/test_phase4_3_inspection.py",
+      "size": 14294,
+      "sha256": "ffbadc8c3759390db6a4c616d3619f2237aa61555b0f52f88b25031b3fefe2d5",
+      "mtime_ns": 1796266578755302900
+    },
+    {
+      "path": "Tests/test_phase4_4_exact_duplicates.py",
+      "size": 19231,
+      "sha256": "23d0e10b01d77efce65bc2e5876dcef5c4cf0c139e88acf2156bfb51cd0f717d",
+      "mtime_ns": 1796266583568353000
+    },
+    {
+      "path": "Tests/test_phase4_5_resolution.py",
+      "size": 24816,
+      "sha256": "248292721072475c183fce91563d239edb92d36efadd1bd42c1549ceae2bb0ca",
+      "mtime_ns": 1796266588003739500
+    },
+    {
+      "path": "Tests/test_phase4_6_near_duplicates.py",
+      "size": 29007,
+      "sha256": "3e7d510b130661cdddc19804783581f99bb51c99da18da6816423b09b1a9e6d4",
+      "mtime_ns": 1796266592706582200
+    },
+    {
+      "path": "Tests/test_phase4_7_versioning.py",
+      "size": 20221,
+      "sha256": "63859b312566d10aed8dba829b2fe5a8e112dbf1071ca4ff80cd337b8b269f8b",
+      "mtime_ns": 1796266938019273600
+    },
+    {
+      "path": "Tests/test_phase4_8_splitting.py",
+      "size": 21975,
+      "sha256": "fad68a1aadd7b111f8b7a1ed9cfac69414229da4a1c91b7fb2270e328bad8aa6",
+      "mtime_ns": 1796267137859186500
+    },
+    {
+      "path": "Tests/test_phase4_9_foundation.py",
+      "size": 20614,
+      "sha256": "9197f837cdbae85ac15a0ff8f192d46e1a1684c3a4806f1d3d9c1d45e07e7749",
+      "mtime_ns": 1796267138975746900
+    },
+    {
+      "path": "Tests/test_phase5_1_preprocessing.py",
+      "size": 28639,
+      "sha256": "02cca5979816c59183864920010deff66b9bb7d37baa021f98a0828d11250efc",
+      "mtime_ns": 1796316847456624900
+    },
+    {
+      "path": "Tests/test_phase5_2_normalization.py",
+      "size": 33278,
+      "sha256": "f3876bc69b333cdb9c802c204f33b7d922dffac530b8867f68a3d7d8285cf33d",
+      "mtime_ns": 1796316848069571200
+    },
+    {
+      "path": "Tests/test_preprocessing_and_features.py",
+      "size": 5192,
+      "sha256": "eb158d67f3583c2913bdc85e4ab033b7320058e8d8e2997d38f70b40918096b1",
+      "mtime_ns": 1796316846860967900
+    },
+    {
+      "path": "Tests/__init__.py",
+      "size": 46,
+      "sha256": "e648c3336eebef302bc95335627df579b45f6d3be4b25ed69c186aa0dd222506",
+      "mtime_ns": 1796244029089833100
+    },
+    {
+      "path": "Training/augmentations.py",
+      "size": 94,
+      "sha256": "5c187e1e520e2f0820b8ec3d7615fa89b43f8c732e3ca2649d9e3c2015e08f6f",
+      "mtime_ns": 1796244029109963900
+    },
+    {
+      "path": "Training/classical_trainer.py",
+      "size": 95,
+      "sha256": "153b3daec54e9479aa55b2033e529606beb230fa55e1cb2d70f3e160c797a033",
+      "mtime_ns": 1796244029107930200
+    },
+    {
+      "path": "Training/losses.py",
+      "size": 98,
+      "sha256": "f572c760948be773a0b30d5ae29a02b9dabd737db861b7382559264958b3ed85",
+      "mtime_ns": 1796244029108946900
+    },
+    {
+      "path": "Training/pytorch_trainer.py",
+      "size": 109,
+      "sha256": "8b044b8d0fabc62ba420de56feee0f7e26c602d367542f29bc3a4e14680442e5",
+      "mtime_ns": 1796244029108946900
+    },
+    {
+      "path": "Training/training_core.py",
+      "size": 562,
+      "sha256": "4ee99226d1b4f7c0ac11a50bba2c3fe95ddae7b2e13ece419ea81105be66ed18",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Training/__init__.py",
+      "size": 73,
+      "sha256": "7653495eb711e73ffca12b8c02ffbca82f41b12c78f42498f59085a88903703e",
+      "mtime_ns": 1796244029087789200
+    },
+    {
+      "path": "UI/dashboard_app.py",
+      "size": 93,
+      "sha256": "bb5f4016f872ec1baf601df4b336793a01990157cf52cbecf328a4d7fa63691f",
+      "mtime_ns": 1796244029116567000
+    },
+    {
+      "path": "UI/ui_core.py",
+      "size": 543,
+      "sha256": "ca51648199599ae99d76adf41ad629a7fe7a3b6111d60bdc8c1779bf2dfece34",
+      "mtime_ns": 1796244029098492600
+    },
+    {
+      "path": "UI/__init__.py",
+      "size": 80,
+      "sha256": "f5f391b6f2e5bed53672f70232261bc600adf322a17ae4dcc12e36f94998304c",
+      "mtime_ns": 1796244029089833100
+    },
+    {
+      "path": "Utilities/hashing.py",
+      "size": 1130,
+      "sha256": "96466b14e82992adbfd20fe0fb729174806ed1ef9a6474acce8178affa0d7f3f",
+      "mtime_ns": 1796245022544580100
+    },
+    {
+      "path": "Utilities/io_utils.py",
+      "size": 1772,
+      "sha256": "094ad7a0bf7c356cec0dbe8c300c230e55f460d496207b2907c00de263f83646",
+      "mtime_ns": 1796245023533328400
+    },
+    {
+      "path": "Utilities/logging_utils.py",
+      "size": 1039,
+      "sha256": "8649044bf095593c7c7334a52f7374d7672f2346141e4eec33f236874c325803",
+      "mtime_ns": 1796244479740474500
+    },
+    {
+      "path": "Utilities/phase_guard.py",
+      "size": 1665,
+      "sha256": "c100d1fa3a4c7b92de173030f2abad2b4fe58203670c7123518637e347363b5c",
+      "mtime_ns": 1796316394446458100
+    },
+    {
+      "path": "Utilities/reproducibility.py",
+      "size": 103,
+      "sha256": "83623b6e65c03d550ee6e78f9b4ff16cdbf0c7675ef634116ccbf9d0fda31037",
+      "mtime_ns": 1796244029090847700
+    },
+    {
+      "path": "Utilities/__init__.py",
+      "size": 65,
+      "sha256": "4d7a6bf6acf1efdf10e367489a9e06f8b0078683fc7c8c9f6d43e020afad6f4f",
+      "mtime_ns": 1796244029084559000
+    },
+    {
+      "path": "Visualization/comparison_plots.py",
+      "size": 103,
+      "sha256": "2b61fc0211c852656476cbfb9a02e6249b5698bcf1dbdcd8f2efd4e7b69c950c",
+      "mtime_ns": 1796244029115529100
+    },
+    {
+      "path": "Visualization/data_and_feature_plots.py",
+      "size": 87866,
+      "sha256": "613fb7765ca304dd112ddd8768b86f051da53e864cfbfc431aa15c55c843ea08",
+      "mtime_ns": 1796316791982194900
+    },
+    {
+      "path": "Visualization/evaluation_plots.py",
+      "size": 99,
+      "sha256": "c75db7f9343abe5c6cd7ba999262891f0a7f34c28432d59809739b1e3f863410",
+      "mtime_ns": 1796244029115529100
+    },
+    {
+      "path": "Visualization/visualization_core.py",
+      "size": 7856,
+      "sha256": "16c575b038c14cf5913ea97f11c2d109ab0c233317f83c900c7dac37f9d697f0",
+      "mtime_ns": 1796316792555609100
+    },
+    {
+      "path": "Visualization/__init__.py",
+      "size": 56,
+      "sha256": "e41aa3e0ad6d786e69302aa0ffe6bc26fb612666dd36ee8e254ffc175759fa30",
+      "mtime_ns": 1796244029088803900
+    },
+    {
+      "path": "Configuration/experiments/e0_leakage_audit.yaml",
+      "size": 208,
+      "sha256": "0ea0adf190df4f9f8d32bd8734bc5df83716b76a31a098ee890df7145b9dfd99",
+      "mtime_ns": 1796244029119620100
+    },
+    {
+      "path": "Configuration/experiments/e1_raw_baselines.yaml",
+      "size": 200,
+      "sha256": "f2df60c64708bc61b3ceb07ceaa64c7558501c02a8497f0ea1f7cfcaf6e9d043",
+      "mtime_ns": 1796244029119620100
+    },
+    {
+      "path": "Configuration/experiments/e2_domain_baselines.yaml",
+      "size": 204,
+      "sha256": "0d7434717fb41fc3f4ca7179fe6cc71c1fbb8e882fe75d16547fbdb0b494ee78",
+      "mtime_ns": 1796244029120633100
+    },
+    {
+      "path": "Configuration/experiments/e3_preprocessing_ablation.yaml",
+      "size": 195,
+      "sha256": "eeae11c0156e95d2a009318c1ef86a9e9b7ba2801908dd4f059ef480411f7bcb",
+      "mtime_ns": 1796244029120633100
+    },
+    {
+      "path": "Configuration/experiments/e4_feature_ablation.yaml",
+      "size": 211,
+      "sha256": "a30f5ee53891617e25c7bf542f23dfdc46ef04e6d2ce7714a9955d2ee1baed43",
+      "mtime_ns": 1796244029120633100
+    },
+    {
+      "path": "Configuration/experiments/e5_imbalance_study.yaml",
+      "size": 238,
+      "sha256": "22576a0879a7d56cff62f26e783877864a02a1e1e847b9d616388fe00d9cfda0",
+      "mtime_ns": 1796244029121646200
+    },
+    {
+      "path": "Configuration/experiments/e6_native_dl.yaml",
+      "size": 217,
+      "sha256": "82f4355cf5a592686745ecebbe2811b6169b55de2191b761c44f908797765912",
+      "mtime_ns": 1796244029121646200
+    },
+    {
+      "path": "Configuration/experiments/e7_resolution_transfer.yaml",
+      "size": 233,
+      "sha256": "6418dca1c206d352635410e2a84b6edbd9d0e89e28d6805d3a7a3ea76e1ddf70",
+      "mtime_ns": 1796244029121646200
+    },
+    {
+      "path": "Configuration/experiments/e8_unified_comparison.yaml",
+      "size": 231,
+      "sha256": "7c86f8cacd04f544aadb1fcb6a00544d1297bd3b634a8d933bfd9119848239e2",
+      "mtime_ns": 1796244029122659300
+    },
+    {
+      "path": "Configuration/experiments/e9_optional_ensemble.yaml",
+      "size": 217,
+      "sha256": "a4357e1424678beae3e4927c1eff54d9ca58f1858c4a6af7abdd3108539850c1",
+      "mtime_ns": 1796244029122659300
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/annotation_quality_inspector.py",
+      "size": 2446,
+      "sha256": "48a0240d1ba95a3b42664fa69f67f44ff70f68ac2119614ecfd17269c6759eab",
+      "mtime_ns": 1796245830329335300
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/class_distribution_analyzer.py",
+      "size": 1748,
+      "sha256": "4b13e0304528582584b40f0909fe4e2211f5ea20fea5fd0819352a61915805d2",
+      "mtime_ns": 1796245880054828800
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/class_imbalance_analyzer.py",
+      "size": 2812,
+      "sha256": "8b89b93935d9d2c3fc74fc69ba497f112afb849ed3df5f9f45d6232a1d52d2fd",
+      "mtime_ns": 1796245881074012700
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/dataset_ordering_inspector.py",
+      "size": 3138,
+      "sha256": "16076e8beb8834f3f2cf524f8ba309cbf1196423c5fd54203879a40675f69944",
+      "mtime_ns": 1796245882950658800
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/dataset_quality_reporter.py",
+      "size": 10942,
+      "sha256": "402d29624832d01060ae82e26bd19882c8d13f46b20c2469de5d2b1e85d45e8a",
+      "mtime_ns": 1796245885290153500
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/dataset_structure_inspector.py",
+      "size": 2661,
+      "sha256": "5bc739d8cd618ef61b287c8af292affa7e8e40785f22edf52e7435e75785ea83",
+      "mtime_ns": 1796245829249335400
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/image_quality_inspector.py",
+      "size": 4852,
+      "sha256": "98005cf028130d4a2354ee2b182662a26338a73838d782f360f2122aa947c2ac",
+      "mtime_ns": 1796245832853985100
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/inspection_service.py",
+      "size": 16257,
+      "sha256": "f823f82f122e2b858625e79b3c3bdec0989c1b28098c14252b41e2f16e565592",
+      "mtime_ns": 1796245930562862500
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/manifest_validator.py",
+      "size": 11320,
+      "sha256": "44b02da9421c13c1985bc44e56ba8c68cd9bfa90c062b79467ee51bf38bc309c",
+      "mtime_ns": 1796245993764552100
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/pixel_statistics_inspector.py",
+      "size": 9668,
+      "sha256": "f6fdcdc196e71f4917be6640793ce8acab378d4df2ac5da84f2da47e1e2153ed",
+      "mtime_ns": 1796245831719578100
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/quality_issue_registry.py",
+      "size": 7224,
+      "sha256": "b3ad78a03e9b70a2d7a3a279469867b85c7a6d343ee5820a8959d790d1021982",
+      "mtime_ns": 1796245884162633200
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/spatial_intensity_analyzer.py",
+      "size": 5673,
+      "sha256": "1d18faa7a38f6654d2f4c7bd833ac7215db52d5090f7020b1ec0240110163c96",
+      "mtime_ns": 1796245882156135900
+    },
+    {
+      "path": "DAL/Dataset_Inspection_and_Validation/__init__.py",
+      "size": 326,
+      "sha256": "bcc64358733f07120c60dc40c4d03da86f95c54067cbc3068a8a93b9da5026b2",
+      "mtime_ns": 1796245827178035800
+    },
+    {
+      "path": "DAL/Dataset_Loading/annotation_mapper.py",
+      "size": 3981,
+      "sha256": "d507719f44cf2691b0dcb1e521fbcae6416704295c3a8089e6cfa3a3af52acbf",
+      "mtime_ns": 1796245118865829200
+    },
+    {
+      "path": "DAL/Dataset_Loading/annotation_parser.py",
+      "size": 4815,
+      "sha256": "42aae0bb90d6035ab92abdecb9026a61cc4ab443eeff4575ddcf68ec81d08590",
+      "mtime_ns": 1796245084791733500
+    },
+    {
+      "path": "DAL/Dataset_Loading/image_loader.py",
+      "size": 2135,
+      "sha256": "e2f1a61885cf49ea72f0494aaf75965271ed0e2600d06e466e329e124e449c09",
+      "mtime_ns": 1796245088735777700
+    },
+    {
+      "path": "DAL/Dataset_Loading/image_path_resolver.py",
+      "size": 2538,
+      "sha256": "8c1aa197c688651a6a6d47ec9e7d0af5dafb1a0bad10a91d0896a00c9197e696",
+      "mtime_ns": 1796245086106147700
+    },
+    {
+      "path": "DAL/Dataset_Loading/image_property_inspector.py",
+      "size": 4092,
+      "sha256": "f2f5817688dc4d691b8ad2ee79845922ba9e5567b200a7e1703ceba3c0dd5700",
+      "mtime_ns": 1796245089949417800
+    },
+    {
+      "path": "DAL/Dataset_Loading/label_encoder.py",
+      "size": 1909,
+      "sha256": "0ed453df4725251d4af8f932675d8fa614614351fdbff1eadda065972ea01c30",
+      "mtime_ns": 1796245119839392300
+    },
+    {
+      "path": "DAL/Dataset_Loading/loading_status_reporter.py",
+      "size": 10576,
+      "sha256": "1db89b2406cbf612240550378078a3241ffcfca52d7293e63eb4c5e66b1aedd4",
+      "mtime_ns": 1796245157866100400
+    },
+    {
+      "path": "DAL/Dataset_Loading/manifest_builder.py",
+      "size": 6396,
+      "sha256": "b39627eda6dd3316ef81af005e7e4d0a59c980c75d87d1510153bff3870b2f38",
+      "mtime_ns": 1796245215785590200
+    },
+    {
+      "path": "DAL/Dataset_Loading/manifest_repository.py",
+      "size": 9862,
+      "sha256": "b22c8c176ce93303878c076595d0f4c04d709a8bb891ee865944a0ee7b3f3b79",
+      "mtime_ns": 1796245156874846600
+    },
+    {
+      "path": "DAL/Dataset_Loading/metadata_loader.py",
+      "size": 9424,
+      "sha256": "67082cc1e53974729b6d75bacf34c726a20963c6904b170f6c20939ce0e8bb46",
+      "mtime_ns": 1796245083809695600
+    },
+    {
+      "path": "DAL/Dataset_Loading/sample_builder.py",
+      "size": 4215,
+      "sha256": "6d147466390cbcbda4699e8fce698dc84c88a721d2f9326cea3b154e9fb5e611",
+      "mtime_ns": 1796245120872643100
+    },
+    {
+      "path": "DAL/Dataset_Loading/__init__.py",
+      "size": 304,
+      "sha256": "0c9c0af92458bf99fb788c68e09a6763169159428037ac091d6825f7b4c7f701",
+      "mtime_ns": 1796245082681552300
+    },
+    {
+      "path": "DAL/Dataset_Versioning/clean_manifest_builder.py",
+      "size": 4327,
+      "sha256": "8a4e770e4732e2d9b7020911f1c48d553f0c9403557458b001554c3bf06c3f9e",
+      "mtime_ns": 1796266190543009500
+    },
+    {
+      "path": "DAL/Dataset_Versioning/dataset_version_registry.py",
+      "size": 2816,
+      "sha256": "054eec6781198753626b35ff4e4fe07d9e0164dc8d6e7bf48e88cddfcd2a3003",
+      "mtime_ns": 1796266240639028300
+    },
+    {
+      "path": "DAL/Dataset_Versioning/dataset_version_repository.py",
+      "size": 10283,
+      "sha256": "83335f1b977e8d5928036f566cef48819e397187b6043451b1dfd82e875798b2",
+      "mtime_ns": 1796266239671228000
+    },
+    {
+      "path": "DAL/Dataset_Versioning/dataset_version_validator.py",
+      "size": 6163,
+      "sha256": "2b1fd8df77c2183fa9fd0b1015ad0b0db92b2891706b6f20e32e9160370ff96c",
+      "mtime_ns": 1796266238689338900
+    },
+    {
+      "path": "DAL/Dataset_Versioning/eligibility_resolver.py",
+      "size": 3254,
+      "sha256": "96b0b3322a9c03bfeb79cc9d83ca75c052b5d51c800717f34594582db22c5e2a",
+      "mtime_ns": 1796266188781214200
+    },
+    {
+      "path": "DAL/Dataset_Versioning/exclusion_lineage_builder.py",
+      "size": 1674,
+      "sha256": "d070320697d7eabec5bab71b06f50a4f1339bfc3fafb91287cabd60adb8dacc2",
+      "mtime_ns": 1796266191464189500
+    },
+    {
+      "path": "DAL/Dataset_Versioning/similarity_group_integrator.py",
+      "size": 2915,
+      "sha256": "af2b0184cd2b89982ee2496e6b8ebc50c60d144816a1daf71543bc220464597f",
+      "mtime_ns": 1796266189638158000
+    },
+    {
+      "path": "DAL/Dataset_Versioning/source_artifact_validator.py",
+      "size": 11198,
+      "sha256": "2cc2188f78325b3ed947572e61ee78480a2623ffc6aae513b78d0a98a5d91c9b",
+      "mtime_ns": 1796266187533684400
+    },
+    {
+      "path": "DAL/Dataset_Versioning/versioning_service.py",
+      "size": 15653,
+      "sha256": "928e29cb04bc4d49d7918bff1f56af876d8079c1fa8c9544aa005a4308fe792f",
+      "mtime_ns": 1796266241567434200
+    },
+    {
+      "path": "DAL/Dataset_Versioning/version_fingerprint.py",
+      "size": 2340,
+      "sha256": "52ec18c5f70a8fef2ca8aed93a1056cae421e3b3ff4a9f5333a275355010c5bf",
+      "mtime_ns": 1796266237819319500
+    },
+    {
+      "path": "DAL/Dataset_Versioning/__init__.py",
+      "size": 1414,
+      "sha256": "ff90ce756858d62cef03cc20eeba3f6033347777fe9e7e1df3e93a60e0fabf50",
+      "mtime_ns": 1796266192353112200
+    },
+    {
+      "path": "DAL/Data_Acquisition/acquisition_status_reporter.py",
+      "size": 4894,
+      "sha256": "1fdf82b1e22d26c3e7cc9a3135ad2ac8be6478d5839f4683da32bb079b775f37",
+      "mtime_ns": 1796244546037470200
+    },
+    {
+      "path": "DAL/Data_Acquisition/archive_discovery.py",
+      "size": 1644,
+      "sha256": "286ac3eb69b5888c9c63bbf79bf04aa324c0c290ce6e40776ee9d3cfdfb99cf3",
+      "mtime_ns": 1796244524712091000
+    },
+    {
+      "path": "DAL/Data_Acquisition/checksum_verifier.py",
+      "size": 2945,
+      "sha256": "4311f39de62118b56fde1583b6e7931d038d0eec922db8e518f604375bdb7233",
+      "mtime_ns": 1796244545005143200
+    },
+    {
+      "path": "DAL/Data_Acquisition/extracted_dataset_discovery.py",
+      "size": 2077,
+      "sha256": "43a50ff83f72f7aa70ddfba5c95cacf92e7d9dc82252e4d870fcc76c61f55dc0",
+      "mtime_ns": 1796244525536115500
+    },
+    {
+      "path": "DAL/Data_Acquisition/local_dataset_discovery.py",
+      "size": 1302,
+      "sha256": "16e1b269e1c5ab92e039b6d88d7042b1343ddb664574226a093033bb6ed195d4",
+      "mtime_ns": 1796244524029556600
+    },
+    {
+      "path": "DAL/Data_Acquisition/path_resolver.py",
+      "size": 1238,
+      "sha256": "e60cbf3524eead753baf6d72d33399b3f2a3e8cd947d88e686ecaee3613ac73b",
+      "mtime_ns": 1796244522970326100
+    },
+    {
+      "path": "DAL/Data_Acquisition/structure_verifier.py",
+      "size": 3834,
+      "sha256": "aa5a410181b70d44659a0e23f57e88cdd435018a1b2404fe5fd437903ac896e7",
+      "mtime_ns": 1796244544096446800
+    },
+    {
+      "path": "DAL/Data_Acquisition/__init__.py",
+      "size": 282,
+      "sha256": "ae78e80b427b335ece59f8d39808d98ebb9f97ebae2d0af447bd4d8396388e83",
+      "mtime_ns": 1796244522310513000
+    },
+    {
+      "path": "DAL/Data_Cleaning/__init__.py",
+      "size": 93,
+      "sha256": "18b4da462cd9edd5768f4f93ec5a86c91e5e07dd2564aadf37859249fac975be",
+      "mtime_ns": 1796246713056362400
+    },
+    {
+      "path": "DAL/Data_Preprocessing/preprocessing_core.py",
+      "size": 12476,
+      "sha256": "c4f5113a7ec0b614f17d12a3981a136c34766b05c3276a6375d05cc1e54ad2df",
+      "mtime_ns": 1796316790188038600
+    },
+    {
+      "path": "DAL/Data_Preprocessing/__init__.py",
+      "size": 291,
+      "sha256": "6301ff7dbc570a25e675d6ff83a3c32a2d2e7d1785f3b3d78398c39c60a75366",
+      "mtime_ns": 1796274803009013700
+    },
+    {
+      "path": "DAL/Data_Splitting/class_target_calculator.py",
+      "size": 1576,
+      "sha256": "c4f871b81b34d3ad25aaa3a937a90dc3ddc6b3ce8e43bb8335e9962213d1d886",
+      "mtime_ns": 1796266300644808800
+    },
+    {
+      "path": "DAL/Data_Splitting/cross_validation_splitter.py",
+      "size": 7644,
+      "sha256": "b4d274e8eac38c3611994c2c90c44b798e7d0fdf835222aba1f7bf8ec073a1e4",
+      "mtime_ns": 1796266366680443400
+    },
+    {
+      "path": "DAL/Data_Splitting/dataset_split_config.py",
+      "size": 2064,
+      "sha256": "91f63569503a372da8700dae08390d601df2973aecd07474bf4879c2f0344fc5",
+      "mtime_ns": 1796266298778293300
+    },
+    {
+      "path": "DAL/Data_Splitting/group_assignment_loader.py",
+      "size": 4701,
+      "sha256": "43afb405c8eed0a473a31629964b1d8bf81b348b726c53037567af041f408fa6",
+      "mtime_ns": 1796266299597023200
+    },
+    {
+      "path": "DAL/Data_Splitting/splitting_service.py",
+      "size": 15586,
+      "sha256": "b2c1d613e21233daa7c23d214b01ee9197460124c82d8c2ad9efb02a169afe74",
+      "mtime_ns": 1796266371403720900
+    },
+    {
+      "path": "DAL/Data_Splitting/split_assignment_builder.py",
+      "size": 1180,
+      "sha256": "b2bb71c9556c1c46cc37cd4e45ca997dc279f42f6a79285651d798d39b33c390",
+      "mtime_ns": 1796266303061277400
+    },
+    {
+      "path": "DAL/Data_Splitting/split_distribution_analyzer.py",
+      "size": 5187,
+      "sha256": "fb7a690ede825492ab5b5a6502a3ef28fa7c387c38ac30e3638273ea39e4ea26",
+      "mtime_ns": 1796266303901387900
+    },
+    {
+      "path": "DAL/Data_Splitting/split_fingerprint.py",
+      "size": 2175,
+      "sha256": "4a197bb44c3d5bcb26767f026fe45e7cfdbc5337eb7fd44f00d0d05bb1bc8bdd",
+      "mtime_ns": 1796266369528527400
+    },
+    {
+      "path": "DAL/Data_Splitting/split_leakage_validator.py",
+      "size": 10803,
+      "sha256": "1380e7c5b07e4900d8bb2f672cd6a3b62c1ec9eb60c47ece0ad8592b4bcc3dcb",
+      "mtime_ns": 1796266367708402200
+    },
+    {
+      "path": "DAL/Data_Splitting/split_repository.py",
+      "size": 10456,
+      "sha256": "df70588b74ad92ab51f98112ec3e2ce063586053989d802c803607e28cc6ed02",
+      "mtime_ns": 1796266370461425500
+    },
+    {
+      "path": "DAL/Data_Splitting/stratified_group_splitter.py",
+      "size": 6473,
+      "sha256": "3e31260da401fd69ad615d39fe4687e1bca479e7455ee2462025767e65cf07ae",
+      "mtime_ns": 1796268076823098800
+    },
+    {
+      "path": "DAL/Data_Splitting/test_set_guard.py",
+      "size": 3283,
+      "sha256": "30b24c68166e3e0c0d2a5e03554cd1b72b2d63e0329803b3d0925b0a4e4f697a",
+      "mtime_ns": 1796266368639067800
+    },
+    {
+      "path": "DAL/Data_Splitting/__init__.py",
+      "size": 1810,
+      "sha256": "ff0baf3b2d2052a53a2c7b570b6584d6a37110f9f96506ab42deab7eb9a5d3f8",
+      "mtime_ns": 1796266372566123400
+    },
+    {
+      "path": "DAL/Foundation_Verification/environment_inspector.py",
+      "size": 1872,
+      "sha256": "a7775d1ea9ab231d494ee4d40325df0610335e589ef64cf5004eced2b20c4e68",
+      "mtime_ns": 1796266520207215300
+    },
+    {
+      "path": "DAL/Foundation_Verification/foundation_audit_service.py",
+      "size": 33391,
+      "sha256": "4618db8a4fc4241ea5e1aa081925ff3ffdb1c2511c1468285e9862e32317ccf2",
+      "mtime_ns": 1796267222072723400
+    },
+    {
+      "path": "DAL/Foundation_Verification/__init__.py",
+      "size": 412,
+      "sha256": "603e269df1b59d7798bd229b8ded8e6f36ff5c65a214cff95921fa1ba090a961",
+      "mtime_ns": 1796266519334638300
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/binary_duplicate_detector.py",
+      "size": 2818,
+      "sha256": "a3d32d6993a325f3bf53ee058f3ac559c59bb432163b43d865b0a1b3e1dbc4a8",
+      "mtime_ns": 1796246714649882300
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_group_builder.py",
+      "size": 6692,
+      "sha256": "5ff80ac182207c791a7b5976fa6e4cc8c75f1915fc02e6bea704786805cd6fa3",
+      "mtime_ns": 1796246718530532100
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_label_analyzer.py",
+      "size": 5982,
+      "sha256": "e6231e5a8edac6fd17ad6f705191aae7da69321bc0a67836b4d92b1d53bc39cd",
+      "mtime_ns": 1796246774738964900
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_policy_preview.py",
+      "size": 6125,
+      "sha256": "28eebdb73f7b3aab7c9a1c8dcaf6c428302d01d9975fcb36e62e90b4a407d278",
+      "mtime_ns": 1796246776695423800
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_reporter.py",
+      "size": 13990,
+      "sha256": "be1b452156d6ff1b49d25d765551aae06fc98f3af398527891d17537cc945914",
+      "mtime_ns": 1796246778007631800
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/duplicate_risk_analyzer.py",
+      "size": 3338,
+      "sha256": "d59c9d393219c33cecfd0127340d8d1eb55fe31ec6f1ceecb7409b1d44a803d2",
+      "mtime_ns": 1796246775860275100
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/exact_duplicate_service.py",
+      "size": 18225,
+      "sha256": "b837e2a28fd2011179149224f40cf1473d96b5169314ea0476f6407a4d0d122e",
+      "mtime_ns": 1796246779380520600
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/exact_match_verifier.py",
+      "size": 6020,
+      "sha256": "dc849154509803d5fe3e48cdc286cc081dc12ea04ea63b4ded65bef5687c655d",
+      "mtime_ns": 1796246717405500700
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/pixel_duplicate_detector.py",
+      "size": 2661,
+      "sha256": "9a14b539dcc4edc5dc06c97bd1648a755ea4739886df0ad5ecd2a222ac1ba047",
+      "mtime_ns": 1796246715987119200
+    },
+    {
+      "path": "DAL/Data_Cleaning/Exact_Duplicate_Detection/__init__.py",
+      "size": 302,
+      "sha256": "29f2fa2e3b4c214ca90a5d26c4c71f17d50adf33bd5f0fc318f4d0a8da2ed8d7",
+      "mtime_ns": 1796246713861102800
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/ambiguity_registry.py",
+      "size": 3798,
+      "sha256": "25938772f2b75b56580c79d5e3651b703fc9311a6978f1d0bc9bc3bba869d1ab",
+      "mtime_ns": 1796255854728632300
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/class_distribution_reconciler.py",
+      "size": 6174,
+      "sha256": "5a5e961f0447f59383766a0c020471ae2c7688e0ea48e298c81152f6485dda90",
+      "mtime_ns": 1796255927761460100
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/cleaning_policy_validator.py",
+      "size": 11731,
+      "sha256": "9da0bd20c1089b62398c366d2dc774467c9223d3f08bc4461c163ce6ece5d6b0",
+      "mtime_ns": 1796255928930181500
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/cross_binary_conflict_handler.py",
+      "size": 4781,
+      "sha256": "aa27c67657ff662ae32b11d4e7e831a332d48ca1539d39e39968afb7eb01ee30",
+      "mtime_ns": 1796258243644216400
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/cross_class_conflict_handler.py",
+      "size": 4904,
+      "sha256": "d1a395512f27926bc3789ac2ba79eada4cdbb6424b7f01c8fe1b836bdf0933cb",
+      "mtime_ns": 1796258242847409500
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/duplicate_audit_validator.py",
+      "size": 16541,
+      "sha256": "db227989c3897eb188b67815e4e32babc873932b9a040f2751d93d331535b52e",
+      "mtime_ns": 1796258033755367300
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/exclusion_manifest_builder.py",
+      "size": 7391,
+      "sha256": "a14a2c1d85f2a990dd1a750fbbfaf941a957ed3d41225486d7dbf5d1dd802847",
+      "mtime_ns": 1796255926499507900
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/representative_selector.py",
+      "size": 3416,
+      "sha256": "3f9c18156a50e6bfee48d571cff6ec3d42fe2d2fc99e57e9dbf80b98dfaedee3",
+      "mtime_ns": 1796255849521861400
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/resolution_reporter.py",
+      "size": 14299,
+      "sha256": "19587ee1378b88efdc3e1f1bcf72c15f1428a3a6e6efeb76ddf8c630ea92a7bd",
+      "mtime_ns": 1796255930091465800
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/resolution_service.py",
+      "size": 19081,
+      "sha256": "3bf82b13a5f16026f530aeeca26c60988b49c7edff9f76dee338f8308a2dee2f",
+      "mtime_ns": 1796255931780098700
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/retention_decision_builder.py",
+      "size": 3655,
+      "sha256": "64acbe9a41a0dcbe28205b524b2de961af8aab9aa7f65f9d99fc2002511b401b",
+      "mtime_ns": 1796255925392182900
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/same_class_duplicate_resolver.py",
+      "size": 6241,
+      "sha256": "0f214c832f2205464dd0079a6b9d6f420bbc081df65b351812e1c12e48d5f41a",
+      "mtime_ns": 1796255850703309300
+    },
+    {
+      "path": "DAL/Data_Cleaning/Label_Conflict_Handling/__init__.py",
+      "size": 2235,
+      "sha256": "71c04bb1c61ceb17a3c965fc7b1180bc4e09939a7d5e16fdfcee7970696a0e93",
+      "mtime_ns": 1796255847233735900
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/candidate_pair_discovery.py",
+      "size": 7394,
+      "sha256": "e46d639b670d42af0779bb082de437146348d7ba73c8cbe7964a0ec571ac3994",
+      "mtime_ns": 1796259506434453800
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/connected_component_grouper.py",
+      "size": 16125,
+      "sha256": "dc83e82081e994fe4a2aea2ffa7b4127397a4c361a895c77be57517bb6ba5d9b",
+      "mtime_ns": 1796259562186771300
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/group_consistency_validator.py",
+      "size": 6451,
+      "sha256": "512032c023bb29cf993a600916e9ec0570502fd2e3837b06750b21db2b9701c4",
+      "mtime_ns": 1796259565064099500
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/native_image_cache.py",
+      "size": 2501,
+      "sha256": "f7300f68f0f6fdab221883d44d90792602f962b223a3c58a56195f937898b892",
+      "mtime_ns": 1796259452190828300
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/near_duplicate_reporter.py",
+      "size": 21663,
+      "sha256": "d81065ebd8297c38664795c2ca0b04cf2f44c8ca19df059ae177d4f2542cd8d5",
+      "mtime_ns": 1796259632732852500
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/near_duplicate_service.py",
+      "size": 35857,
+      "sha256": "7e6059c055ba620a92e74783681f654d2ecd7645d2a5224dac09003c941a17f5",
+      "mtime_ns": 1796259634363265700
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/perceptual_hash_metrics.py",
+      "size": 5526,
+      "sha256": "a43cadd7258c9b03ef8ff4d54630c80dd2245fe4b4fecf1dcf8d9c5e81b5e5de",
+      "mtime_ns": 1796259456325004400
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/pixel_distance_metrics.py",
+      "size": 2749,
+      "sha256": "557bc331d0e362c8117f9dc659fd8fdbb349a7f5dff3b5e225bae69d05a25967",
+      "mtime_ns": 1796259453395763900
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/resolution_manifest_validator.py",
+      "size": 13680,
+      "sha256": "1d42c6eb999b4822d1056c3504fa72304b926dd18483f99c3b40a93e1e9e9bdb",
+      "mtime_ns": 1796259449736402500
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_config_validator.py",
+      "size": 2074,
+      "sha256": "a5b60b6830a12154bf31a5d301ae9aab7506fe5a136eebabe73f73f89d854ed6",
+      "mtime_ns": 1796259450971623100
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_conflict_analyzer.py",
+      "size": 6027,
+      "sha256": "310bd414f30a028462e981296e045b6b91e39206c7b306b47efe2a4ae94310b3",
+      "mtime_ns": 1796259510509480600
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_graph_builder.py",
+      "size": 4194,
+      "sha256": "06865e7a7e69d9bdaee2f83272a3ec5bb552b01d97f5abea9f49a2efbb5ab958",
+      "mtime_ns": 1796259560946338600
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/similarity_pair_verifier.py",
+      "size": 3717,
+      "sha256": "47b39e0535d13cda434c333da29c6b5a605e8f699997445e0e177953c5665733",
+      "mtime_ns": 1796259509339818200
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/structural_similarity_metrics.py",
+      "size": 4837,
+      "sha256": "92b7d49229182ccbc11f2dac19b6d3542432b26c85a04f5c6d324d5ba96d6c88",
+      "mtime_ns": 1796259454792996100
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/threshold_sensitivity_analyzer.py",
+      "size": 10803,
+      "sha256": "682071ea630e292c17cdcf1b03f439029f9eba35a496cfa07d1bfd740199031b",
+      "mtime_ns": 1796259563664549200
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/transformation_similarity_analyzer.py",
+      "size": 12628,
+      "sha256": "e3b322b205497397ef505a80a27867af2ba8143c329574ba8a003eb3867ef1da",
+      "mtime_ns": 1796259507657308200
+    },
+    {
+      "path": "DAL/Data_Cleaning/Near_Duplicate_Detection/__init__.py",
+      "size": 3379,
+      "sha256": "b13c7817aa75c4df1a892e7d40147e99e213977626c3405b2403dcfafb64df7e",
+      "mtime_ns": 1796259635922048800
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Anomaly_Region_Extraction/__init__.py",
+      "size": 397,
+      "sha256": "4ca8bc728a7b840595a8875492ca62d528d7a0c80e7b3752894ec5ea3b191cd8",
+      "mtime_ns": 1796274670923355300
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Background_Correction/__init__.py",
+      "size": 385,
+      "sha256": "204da2b86cd2faaf84c6cbee3c41fa2ec8c6c0438baa77f6002a4435dcbe9016",
+      "mtime_ns": 1796274670027235400
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Contrast_Enhancement/__init__.py",
+      "size": 382,
+      "sha256": "76e302382fa8c9ae4084f32c24ed6fe4581980483e0790d91d6f24d97844447e",
+      "mtime_ns": 1796274668237186500
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Noise_Reduction/__init__.py",
+      "size": 361,
+      "sha256": "014fb485cac05c5ecb77cf1ed5d12f44eacd99bf98058a1840baa2ac7e283475",
+      "mtime_ns": 1796274669224469700
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/fixed_range_scaling.py",
+      "size": 2302,
+      "sha256": "0705762ec7cd01d0e86b55f14addb6bd094091e5f442e99f3272f997468908c8",
+      "mtime_ns": 1796316492002753300
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/global_percentile_normalization.py",
+      "size": 4848,
+      "sha256": "08d9809b547e6545c4aa19b65e32177ecb868160cf6da1afb675159179a4de12",
+      "mtime_ns": 1796316531369682900
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/global_robust_scaling.py",
+      "size": 4576,
+      "sha256": "670d42ddb9573a42b98a5362cd8dc7e489b20e445e23c44d1f8a9c7fc88143b7",
+      "mtime_ns": 1796316529513586200
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/global_zscore.py",
+      "size": 4328,
+      "sha256": "e246825095f936a734392d8ec563eb276ac649f0c1f29ca8e2080a3e072f77db",
+      "mtime_ns": 1796316526762936400
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/normalization_reporter.py",
+      "size": 9729,
+      "sha256": "8e16b28a294965835e23f5b04dc4eed39c121f7d514efd53865e5fc1be23b34e",
+      "mtime_ns": 1796316708239609400
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/normalization_service.py",
+      "size": 41694,
+      "sha256": "551b5d215f0759ae04cca6a0e0b982f78bd9dc464089691dcdff3fb2fa9e869e",
+      "mtime_ns": 1796316710009781300
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/normalization_state.py",
+      "size": 2640,
+      "sha256": "7dc686279fce00aad0aa6c9c40fdee944d5551427f0183ebe9d45a44a009a5d0",
+      "mtime_ns": 1796316489922688100
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/normalization_state_repository.py",
+      "size": 1544,
+      "sha256": "bb481516168dd5980b4f408ca1d52aabd2b5d2434ccc14cb0bc3c4a4740baedb",
+      "mtime_ns": 1796316491163356000
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/normalization_statistics.py",
+      "size": 7253,
+      "sha256": "988250811c770fa2a37242914eebafa5df4bad16e364069019875c0b1e7a7f9e",
+      "mtime_ns": 1796316488751291400
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/normalization_validator.py",
+      "size": 4577,
+      "sha256": "5452c5b4017f715ce3ead8edcf589b089d16cee0bbdd9871c8c3b3ee376e309b",
+      "mtime_ns": 1796316535826036700
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/per_image_minmax.py",
+      "size": 2882,
+      "sha256": "302de7ee4841f7358093cbbed8205296eaf2c6a3f5531e0479869c97c784855a",
+      "mtime_ns": 1796316492840905000
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/per_image_percentile_normalization.py",
+      "size": 3495,
+      "sha256": "c9f72d4b2c420bfc9c0c9b4858dc1f80f561af4db466cee1306d4f83a85c78f0",
+      "mtime_ns": 1796316534179557000
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/per_image_zscore.py",
+      "size": 2774,
+      "sha256": "fbf809b89f19583fec485af5887f6fe81d4e3fcc91295039459f85b3c87dcea0",
+      "mtime_ns": 1796316493444005100
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Normalization/__init__.py",
+      "size": 1550,
+      "sha256": "83dffd68bf4842a92c21c57856961701b842b9847c97a11804333a55f3aa8726",
+      "mtime_ns": 1796316712180220600
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/base_preprocessing_operation.py",
+      "size": 6564,
+      "sha256": "9bcdf95c8931d529c804f1a309ed1e7e6935181ac932e81caec9079fe3c69c09",
+      "mtime_ns": 1796274740472816700
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/fit_scope_guard.py",
+      "size": 9534,
+      "sha256": "65e99e23b2622b243b7a5717c23a9cf368b68280a226ca0c4d19e44964ec7c09",
+      "mtime_ns": 1796274741572858800
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/operation_registry.py",
+      "size": 8093,
+      "sha256": "0fcad988fb4f919bbad9a807e733028ffabfd2b9cddb013b38f59ca6af146081",
+      "mtime_ns": 1796316714098860100
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/partition_aware_loader.py",
+      "size": 11269,
+      "sha256": "3d866e87d28529981acdcade37aca33c9a6c302ba11077a0f8960610f5f8891d",
+      "mtime_ns": 1796274913244099700
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/pipeline_builder.py",
+      "size": 1592,
+      "sha256": "e17adb13520555860281c4cc786a74db5412ce8b992c32f8a2af7d5be30676ff",
+      "mtime_ns": 1796274746883894700
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/pipeline_executor.py",
+      "size": 10296,
+      "sha256": "95da23090402d4345c75df3a193b8bbe1994237510584e9645e99e282f01e617",
+      "mtime_ns": 1796274799105823800
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/preprocessing_artifact_repository.py",
+      "size": 8780,
+      "sha256": "d305ba634a68324e2ba1ee8948a0133d24ebed2e12a7baafd248f8f96ea84ad4",
+      "mtime_ns": 1796274800033507400
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Pipeline_Management/__init__.py",
+      "size": 1027,
+      "sha256": "ef83ae652eeb0bebfe287afa84d7d561a6ff23a449a3d43edffcfeffaf28655a",
+      "mtime_ns": 1796274800952075100
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Preprocessing_Validation/input_validator.py",
+      "size": 2616,
+      "sha256": "f03dade4266c2cd0b50bfdc3f12a9f4b4fd1aa6f6af57b845847721473443af8",
+      "mtime_ns": 1796274696096548700
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Preprocessing_Validation/numerical_validator.py",
+      "size": 2490,
+      "sha256": "d8a66d21da9f480d9b401dcd35b677d00311a9d1019a29089e40557208e58d6b",
+      "mtime_ns": 1796274697827050800
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Preprocessing_Validation/output_validator.py",
+      "size": 2793,
+      "sha256": "8abf807f218b32c57ce967f6215470da53cf636117ba57e42654783c3fc60027",
+      "mtime_ns": 1796274696903906600
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Preprocessing_Validation/pixel_preservation_validator.py",
+      "size": 471,
+      "sha256": "eaa031e385d07bcf41b13fce2c7e524a62728ce046cf0dee5f8a0b6285c6bc6f",
+      "mtime_ns": 1796274698658867800
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Preprocessing_Validation/preprocessing_integrity_validator.py",
+      "size": 1272,
+      "sha256": "ca37d6ac9f0f4cc799bd3eb92212986dc7c68cd5ea9026c6d2b589c80b06c238",
+      "mtime_ns": 1796274699561730000
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Preprocessing_Validation/__init__.py",
+      "size": 1053,
+      "sha256": "5fadd94aa9d50edf1b09c118328a563a6f59b9f88acae972fa848c6c0f95684e",
+      "mtime_ns": 1796274695140992500
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Raw_Baseline/dtype_conversion.py",
+      "size": 2047,
+      "sha256": "53f30925acb5beb0718e464dfc602f6f38051629980c0cda5fbd0e00c7707c54",
+      "mtime_ns": 1796274743856098700
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Raw_Baseline/raw_baseline_pipeline.py",
+      "size": 1997,
+      "sha256": "36e5d8326e8e7e8d2721a3f6e5e1f13419e767d2ad306952adde8641bcff86ee",
+      "mtime_ns": 1796274744768503600
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Raw_Baseline/raw_identity.py",
+      "size": 1234,
+      "sha256": "d1ed4b8b53e7c364b72efba6c6a236a7205c4101e0f05c15842a5a9bfa5e207c",
+      "mtime_ns": 1796274742439458400
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Raw_Baseline/__init__.py",
+      "size": 442,
+      "sha256": "eb70a8e7ac6b714713e382aa5cbc9ddb2588e3cdbe7876fa2de3456e822844c6",
+      "mtime_ns": 1796274797182431600
+    },
+    {
+      "path": "DAL/Data_Preprocessing/Resolution_Transformation/__init__.py",
+      "size": 397,
+      "sha256": "e627d4d93723650b0a4db179076a2d44fb65881f83d15de2f449af51e16bde33",
+      "mtime_ns": 1796274671861456800
+    },
+    {
+      "path": "Documentation/Architecture/Architecture_Decision_Records.md",
+      "size": 3908,
+      "sha256": "1441e3af3981f0f48f6572bf50b8006442bb17e3cf524419f13b14cf32346b03",
+      "mtime_ns": 1796243968209822100
+    },
+    {
+      "path": "Documentation/Architecture/Architecture_Diagrams.md",
+      "size": 8126,
+      "sha256": "165e119e576a3a5d1f13cd968655888b53abe719b5c67093b7e0de7eb13d4c55",
+      "mtime_ns": 1796243903868167200
+    },
+    {
+      "path": "Documentation/Architecture/Configuration_Design.md",
+      "size": 1637,
+      "sha256": "404a68da87b2c43d38d671584790a66d42843b772482dea045cb38b6dc6a21c1",
+      "mtime_ns": 1796243936298034600
+    },
+    {
+      "path": "Documentation/Architecture/Core_Orchestrator_Design.md",
+      "size": 4401,
+      "sha256": "0a305793e3b43b4e60f7f522dc25f4777e512e6991af6d0a3553f56299aadd08",
+      "mtime_ns": 1796243934007605200
+    },
+    {
+      "path": "Documentation/Architecture/Data_Contracts.md",
+      "size": 8790,
+      "sha256": "c09dd3ecf4e56eb14f921a7f6af0205752a5de0b54ab16e2588898fc6af75e51",
+      "mtime_ns": 1796243935164748100
+    },
+    {
+      "path": "Documentation/Architecture/Dependency_Management_Plan.md",
+      "size": 1559,
+      "sha256": "28d7361034fec07544ea986b102e550c5335f93872e69216921d33f2fce3c7ae",
+      "mtime_ns": 1796243965576307400
+    },
+    {
+      "path": "Documentation/Architecture/Directory_Structure.md",
+      "size": 22410,
+      "sha256": "2a16660e72cb3125abb7d275bb6ffa084877cbaad2c8e107c9d9f9dc8c127b65",
+      "mtime_ns": 1796275507749001100
+    },
+    {
+      "path": "Documentation/Architecture/Implementation_Roadmap.md",
+      "size": 4997,
+      "sha256": "c71ac9a61583487fde7e6989fb390df84af06d423ee637cb0441e0fcc1c74baf",
+      "mtime_ns": 1796243966410756600
+    },
+    {
+      "path": "Documentation/Architecture/Layer_Responsibilities.md",
+      "size": 3358,
+      "sha256": "7a84aef1a06e18ddd165e4a02b7be40da93e97d17daea351fa780d9297081d76",
+      "mtime_ns": 1796243906043006200
+    },
+    {
+      "path": "Documentation/Architecture/Module_Acceptance_Criteria.csv",
+      "size": 2350,
+      "sha256": "33e5d30fd70862cb5cc218aa738d06f82739c2ef6e6b1a639e858879eb8f4dde",
+      "mtime_ns": 1796243967281838300
+    },
+    {
+      "path": "Documentation/Architecture/Module_Responsibilities.csv",
+      "size": 31502,
+      "sha256": "2909ebf8cf2595949e2986bb0b2bb994d48176816745b0fc2eb854fc93933733",
+      "mtime_ns": 1796275526075237500
+    },
+    {
+      "path": "Documentation/Architecture/RUN_Entry_Point_Design.md",
+      "size": 1574,
+      "sha256": "cab5bd14ceb1fe5bc6519aaf921f331df582cd09f9c4037e93f89fab3101def1",
+      "mtime_ns": 1796243937038066100
+    },
+    {
+      "path": "Documentation/Architecture/Software_Architecture.md",
+      "size": 3539,
+      "sha256": "636d7947a0ca28942f34c86a2ad8090cbb2ce6e4100c98cc8abed72c6c6cae76",
+      "mtime_ns": 1796243903059092600
+    },
+    {
+      "path": "Documentation/Architecture/Testing_Strategy.md",
+      "size": 2165,
+      "sha256": "64ed845aacc2815266d8483a50b258efc66c9df6a361d9cdef9c794686307b82",
+      "mtime_ns": 1796243937985075700
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_1_Dataset_Acquisition_Report.md",
+      "size": 10789,
+      "sha256": "1f3eb4d16fac19b202322ac17524635a7f04a79285bbc25c1cff0eae3c3b1003",
+      "mtime_ns": 1796244603850276100
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_2_Dataset_Loading_Report.md",
+      "size": 11146,
+      "sha256": "f7bf77318e82c8db210a326df04fe9738cbaacd7326153a656bcbfb19f16e1ee",
+      "mtime_ns": 1796245362661301900
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_3_Dataset_Inspection_Report.md",
+      "size": 9677,
+      "sha256": "60eb8b0ba5d30ed35734ae0cee2817c4426f84f76f7e118cf0a3ae771780f1dd",
+      "mtime_ns": 1796246222179036800
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_4_Exact_Duplicate_Detection_Report.md",
+      "size": 7811,
+      "sha256": "9ff76ca7ef7a3a114b231293143e19e49297aedd259de875b3fc5bf6426e37ee",
+      "mtime_ns": 1796247010378713300
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_5_Exact_Duplicate_Resolution_Report.md",
+      "size": 10192,
+      "sha256": "97811b0bee8e30b18fdfeddb6fe5f399eadc27ee10163e7b615005efc6c91254",
+      "mtime_ns": 1796258309951905500
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_6_Near_Duplicate_Detection_Report.md",
+      "size": 11736,
+      "sha256": "0195c479dab46937645aca2e8818100f5d3621870bc95e40f3fb36025dbdd7b8",
+      "mtime_ns": 1796260255985463900
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_7_Dataset_Versioning_Report.md",
+      "size": 5498,
+      "sha256": "e1cbbad4d32bb8e979619f59f2dccc5b42da4dab222b80c64ccba7e9488dff6b",
+      "mtime_ns": 1796267848787105400
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_8_Dataset_Splitting_Report.md",
+      "size": 5811,
+      "sha256": "cb44f6fa160e1d42717706052087f31f7f2f5ffabb530a3db85928aaf6f78d52",
+      "mtime_ns": 1796267849618316800
+    },
+    {
+      "path": "Documentation/Implementation/Phase_4_9_DAL_Foundation_Integration_Report.md",
+      "size": 5038,
+      "sha256": "d02c160d41d60b7fad72ec017ad4f3ae93fb0b892080ff0244416cfbbef03999",
+      "mtime_ns": 1796267850625712400
+    },
+    {
+      "path": "Documentation/Implementation/Phase_5_1_Preprocessing_Foundation_Report.md",
+      "size": 11205,
+      "sha256": "d8354e69a666b338418ca831e11d3a7a9c948cf5e37847ee59c8cbb658403dfb",
+      "mtime_ns": 1796275506515286300
+    },
+    {
+      "path": "Models/classical/classical_wrappers.py",
+      "size": 104,
+      "sha256": "2ca79a4fb4e815043daa4615554c5536e4035dd5563760abac8a082c5a8dccdb",
+      "mtime_ns": 1796244029106913700
+    },
+    {
+      "path": "Models/classical/ensemble_wrappers.py",
+      "size": 90,
+      "sha256": "31b0df2d550c7d05100ecf9763c83da0e7218f56fccbe299b361139fe6ac5664",
+      "mtime_ns": 1796244029106913700
+    },
+    {
+      "path": "Models/classical/__init__.py",
+      "size": 64,
+      "sha256": "30026669a7670ab298582294127435b8d22667343198dababd725ed332c19cf0",
+      "mtime_ns": 1796244029086771400
+    },
+    {
+      "path": "Models/deep_learning/literature_approx.py",
+      "size": 107,
+      "sha256": "1506f379706356053a14f21de4cb0fd0f038ffc4ae9520c20dd175e52192e81a",
+      "mtime_ns": 1796244029107930200
+    },
+    {
+      "path": "Models/deep_learning/native_pv_cnn.py",
+      "size": 96,
+      "sha256": "90b2731141fd3b92e22fe3b066d9fc61824652a7f6fe880278b780aefd43df4c",
+      "mtime_ns": 1796244029106913700
+    },
+    {
+      "path": "Models/deep_learning/transfer_backbones.py",
+      "size": 101,
+      "sha256": "981fd2dffb7ff998235ba8d100aa5f832526420005304fe73cc2b0211ac91a54",
+      "mtime_ns": 1796244029107930200
+    },
+    {
+      "path": "Models/deep_learning/__init__.py",
+      "size": 46,
+      "sha256": "62ae071d69f09c47c86bfe4b2db78822dd52e060a866505627415b189864d74f",
+      "mtime_ns": 1796244029087789200
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+paper_id,group,year,dup_handled,conflict_handled,dup_mentioned,leakage_mentioned,aug_timing,leakage_risk,test_set_preserved_raw,macro_f1_reported,multi_run_or_cv,radiometric_temp_misclaim
+Millendorf2020,A,2020,No,No,No,No,Not Applicable,Low (no ML run),Yes,No/Unclear,No,No
+Duranay2023,A,2023,No,No,No,No,None,High (CNN trained on 80:20 before 10-fold CV + supervised NCA),Yes,Yes,Yes,No
+SuarezGomez2024,A,2024,No,No,No,No,None,Moderate (duplicates unaddressed),Yes,No/Unclear,No,No
+Nichida2024,A,2024,No,No,No,No,Before CV in Scen 2-4,High in Scen 2-4 (aug before CV); Unclear in Scen 1,Yes,No/Unclear,Yes,No
+Ayunts2025,A,2025,No,No,No,Yes (val/test kept raw),Strictly AFTER split (train-only),Low-Moderate (train-only aug; duplicates unaddressed),Yes,Yes,No,No
+Qader2025,A,2025,No,No,No,Yes (on PV Systems-AD),Strictly AFTER split (train-only),"Low-Moderate (train-only norm/aug, 3 runs; duplicates unaddressed)",Yes,Yes,Yes,No
+Azimidokht2026,A,2026,No,No,No,No,Strictly AFTER split (train-only),"Low-Moderate (10 runs, train-only aug; duplicates unaddressed)",Yes,Yes,Yes,No
+Rahman2026,A,2026,No,No,No,Yes (explicitly protects test set),Strictly AFTER split (train-only),"Low-Moderate (strict holdout, 5 seeds; duplicates unaddressed)",Yes,Yes,Yes,No
+Herve2026,A,2026,No,No,No,No,Not Reported,Unable to Verify (protocol omitted),Yes,No/Unclear,No,No
+Acikgoz2022,B,2022,No,No,No,No,After split (train-only per Sec. 2),Moderate (tiny 148-img test set; 495 hotspot includes 249+246),Unable to Verify,No/Unclear,No,No
+Bharathi2022,B,2022,No,No,No,No,BEFORE split (high leakage),Critical (GAN balancing before split),No,No/Unclear,Yes,No
+Dhamale2023,B,2023,No,No,No,No,Unclear/contradictory,Moderate (unclear aug/split),Unable to Verify,No/Unclear,No,No
+Lee2023,B,2023,No,No,No,No,BEFORE split (Phase 1 before Phase 2),High (Phase 1 resampling before 8:2 split; no separate test),No,No/Unclear,No,No
+Pamungkas2023,B,2023,No,No,No,No,BEFORE split (for GT/GAN); Raw also reported,Critical for GT/GAN (aug before split); Moderate for Raw,No,No/Unclear,No,No
+Bharathi2023,B,2023,No,No,No,No,BEFORE split,Critical (DCGAN before split),No,No/Unclear,No,No
+Zhang2023,B,2023,No,No,No,No,None,Moderate (provenance ambiguous; pair sampling),Yes,No/Unclear,No,No
+Ayunts2024,B,2024,No,No,No,No,Multiplied val & test sets (Table 2),High in A1-A4 (augmented test set); Low in A0,No,No/Unclear,No,No
+Eristi2024,B,2024,No,No,No,No,Strictly train-only,Moderate (small 149-img test set),Unable to Verify,No/Unclear,No,No
+Aksoy2025,B,2025,No,No,No,No,None (omitted),Low-Moderate (clean protocol; duplicates unaddressed),Unable to Verify,Yes,No,No
+Dekhandji2025,B,2025,No,No,No (only oversampling duplication),No,Unclear (likely before split),High (random oversampling order unclear),Unable to Verify,No/Unclear,No,No
+Kim2025,B,2025,No,No,No,No,None reported,"Moderate (unexplained 10,682 subset)",Unable to Verify,No/Unclear,No,No
+Silveira2025,B,2025,No,No,No,No (critiqued by Diken 2026),BEFORE split (WGAN/DDPM/GT trained on entire 10k/20k dataset),Critical (WGAN/DDPM/GT trained on entire dataset before CV),No,No/Unclear,Yes,No
+Abdulkhaleq2026,B,2026,No (dataset doubled),No,No,No,Unexplained 2x doubling,"Critical (40,000 exact 2x duplication + contradictions)",Unable to Verify,No/Unclear,No,No
+Agbonifo2026,B,2026,No,Mentions borderline class overlap,No,No,Contradictory (Sec 3.2 vs 4.2),High (val/test contradiction in split),Unable to Verify,No/Unclear,No,No
+Ayunts2026,B,2026,No,Quantified 92% SSIM overlap,No,Yes (explicitly prevented + metadata gap noted),Strictly AFTER split (train-only),Low (strictly post-split; explicitly notes missing site/flight IDs),Yes,Yes,No,No
+Disken2026,B,2026,No,No,No,Yes (critiques [38] pre-split aug),Strictly AFTER split (online train-only),Low-Moderate (train-only aug; duplicates unaddressed),Yes,No/Unclear,Yes,No
+Khaleeq2026,B,2026,Yes (removed train-test duplicates),No,Yes (Sec. 2.1.4 p. 7),Yes (Sec. 2.1.4 + contiguous IDs Table 1),Unclear,Moderate (deduped train-test; internal text/table contradictions),Unable to Verify,No/Unclear,No,No
+Wang2026,B,2026,No,No,No,No,Not Reported,Unable to Verify (ISM split ratios omitted),Unable to Verify,No/Unclear,No,No
+Yu2026,B,2026,No,No,No,No,BEFORE split (Mixup & 10k/10k selection before 8:1:1),Critical (Mixup before 8:1:1 split),No,No/Unclear,No,No

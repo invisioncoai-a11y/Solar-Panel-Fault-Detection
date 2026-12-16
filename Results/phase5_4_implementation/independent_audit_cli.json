@@ -1,0 +1,11 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-u",
+    "-m",
+    "Utilities.verify_phase5_4_outputs"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 746.1387583999895
+}

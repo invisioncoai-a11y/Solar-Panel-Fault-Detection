@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "review_date_local": "2026-12-14",
+  "review_method": "Assistant inspected all three full-resolution persisted PNGs with view_image",
+  "reviewed_figure_sha256": {
+    "01_training_all_classes_resolution.png": "b3e9feaa39272fda9d69200f626a950172bd0afd50947962df74943da1a3bc94",
+    "02_synthetic_resolution_controls.png": "b7bb1fa1f621fc25d2743fe701bf778a1e3f279a621fa8ecd69814647cdaa37c",
+    "03_geometry_memory_and_profiles.png": "ee4f40cd786eb9c942c05d149afab624e92c9a259f782daaac68ade159de5168"
+  },
+  "observations": [
+    "All 12 training classes are legibly labeled and correctly aligned across six columns.",
+    "Nearest replication, smoothing, square distortion and centered padding are visibly consistent with the definitions.",
+    "Synthetic controls remain separate from real images; tiny bright/dark structures are retained.",
+    "Memory and validity diagrams are labeled; numerical bicubic overshoot is visible in the profile."
+  ]
+}

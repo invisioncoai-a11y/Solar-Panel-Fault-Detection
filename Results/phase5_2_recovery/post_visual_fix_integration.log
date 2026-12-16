@@ -1,0 +1,54 @@
+test_04_end_to_end_seven_pipelines_state_counts_determinism_and_cli (Tests.test_phase5_2_normalization.TestPhase52NormalizationAlgorithms.test_04_end_to_end_seven_pipelines_state_counts_determinism_and_cli) ... [Phase 5.2] Verifying Phase 4.7-4.9 & P0 baseline immutable fingerprints...
+[Phase 5.2] Loading authorized train (252) & validation (60) images once into uint8 cache (0 test images)...
+[Phase 5.2] Executing independent normalization pipeline 'N4_global_zscore'...
+[Phase 5.2] Generating 12 training-only Phase 5.2 normalization comparison visualizations...
+[Phase 5.2] Persisting Phase 5.2 comparison tables and report...
+============================================================================
+PHASE 5.2 - INDEPENDENT NORMALIZATION & STANDARDIZATION SUMMARY
+============================================================================
+Status                      : COMPLETED_AND_VERIFIED
+Dataset / Split Version     : clean_19972 / clean_19972_group_stratified_70_15_15_seed42_v1
+Executed Pipelines (1)      : ['N4_global_zscore']
+Total Transformations       : 0 (0 test images accessed)
+Verified Coverage / Reused  : 312 / 1 pipelines
+Stateful Fitted Artifacts   : 6
+Comparison Directory        : C:\Users\seyas\AppData\Local\Temp\tmp41iqessd\dataset\processed\preprocessing\clean_19972\normalization_comparison\selected\N4_global_zscore
+Comparison Fingerprint      : c4f3635a9fdd0dc9f02f5c20011d0d541f6b765d01dd7687106133b10c0c1735
+Visualizations Generated    : 12
+Total Runtime / Peak Memory : 14.0150s / 17.2776 MB (python_tracemalloc_peak)
+----------------------------------------------------------------------------
+  N4_global_zscore     | tr_mean=   0.0000 tr_std= 1.0000 | clip=      0 | fb=0 | COMPLETED_AND_VERIFIED
+============================================================================
+[Phase 5.1] Validating Phase 4.7-4.9 source fingerprints and authorized split manifests...
+[Phase 5.1] Verifying training-only fit scope & TestSetLock protection...
+[Phase 5.1] Processing authorized 'train' partition through P0 raw baseline...
+[Phase 5.1] Processing authorized 'validation' partition through P0 raw baseline...
+[Phase 5.1] Persisting Phase 5.1 preprocessing manifests and audit artifacts...
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 156.344s
+
+OK
+========================================================================
+PHASE 5.1 - P0 NATIVE RAW-PIXEL BASELINE SUMMARY
+========================================================================
+Status                       : COMPLETED_AND_VERIFIED
+Dataset / Split Version      : clean_19972 / clean_19972_group_stratified_70_15_15_seed42_v1
+Pipeline ID / Auth Partitions: P0 / ['train', 'validation']
+Processed (Train / Val / Tot): 252 / 60 / 312
+Test Images Accessed         : 0 (TestLockVerified=True)
+Fit Scope Verified           : True
+Shapes (In -> Out)           : {'40x24': 312} -> {'40x24': 312}
+Channels (In -> Out)         : {'1': 312} -> {'1': 312}
+Dtype (In -> Out)            : uint8 -> float32
+Max MAE / RMSE / AbsDiff     : 0.0 / 0.0 / 0.0
+Min Pixel Equality Ratio     : 1.0
+Invalid Samples              : 0
+Pipeline Fingerprint         : ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c
+Preprocessing Fingerprint    : a243bf6f60a852184610118fc41692afae676b4302922057f85340f68fb247fb
+Artifacts / Visualizations   : 11 files, 0 plots
+Output Directory             : C:\Users\seyas\AppData\Local\Temp\tmp41iqessd\dataset\processed\preprocessing\clean_19972\P0_raw_baseline
+Runtime / Peak Memory        : 1.4266s / 5.7465 MB (python_tracemalloc_peak)
+Warnings (0) / Errors (0)
+========================================================================

@@ -1,0 +1,7 @@
+diagnostic_policy,total_candidate_pairs,same_partition_pairs,cross_partition_pairs,train_vs_val_pairs,train_vs_test_pairs,val_vs_test_pairs,cross_binary_cross_partition,interpretation
+approved_canonical_policy,13,13,0,0,0,0,0,Zero canonical policy violation required & achieved.
+tier_2_probable_similarity,148,83,65,29,29,7,1,Broad diagnostic threshold (not canonical); smooth low-contrast PV panels may cross splits safely.
+balanced_ssim_rmse_v1,41,27,14,6,5,3,0,Broad diagnostic threshold (not canonical); smooth low-contrast PV panels may cross splits safely.
+rmse_le_2_0_only,69,46,23,9,10,4,0,Broad diagnostic threshold (not canonical); smooth low-contrast PV panels may cross splits safely.
+rmse_le_3_0_only,504,285,219,101,103,15,3,Broad diagnostic threshold (not canonical); smooth low-contrast PV panels may cross splits safely.
+tier_3_ambiguous_within_rmse5,7198,3835,3363,1515,1545,303,243,Broad diagnostic threshold (not canonical); smooth low-contrast PV panels may cross splits safely.

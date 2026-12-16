@@ -1,0 +1,308 @@
+{
+  "status": "PASS",
+  "scope": "Stored bundle byte checksums matched to fresh recovery inventory; mathematical identity verification is separate and running",
+  "pipelines": [
+    {
+      "pipeline_directory": "B1A_gaussian_k9_sigma2_v1",
+      "preprocessing_fingerprint": "cf38eaa39cbabd9b6e25ff621284b8448287dd25fbf71ecf9542a5975f1d2c88",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "B1B_gaussian_k15_sigma3_v1",
+      "preprocessing_fingerprint": "85481c110458beca60b36c4a3738e853ae9bded8627bd850c08d04a18376d3b1",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "B2_median_k9_v1",
+      "preprocessing_fingerprint": "db350a765bdae1a40aa60713b0ab6339060d7a767dcac31505f9fcb55582e52c",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "B3_white_tophat_square7_v1",
+      "preprocessing_fingerprint": "28e267bafebf433d9d3fa039d51a05bcaf7e9195ef7a431772410c98be960f0b",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "B4_black_tophat_square7_v1",
+      "preprocessing_fingerprint": "0e6bad3a104e34c931ac616aca8cc4db2dceaf31887fe075ba51c134e92f37f9",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "B5_plane_first_order_v1",
+      "preprocessing_fingerprint": "9d0d4b13824f0c2b5ce25ce52f6373299cffa99273d355a36583d4eb48d8708d",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C1_histogram_equalization",
+      "preprocessing_fingerprint": "76329b180ae3377c970311a8fd33150dc220c39fc1dae00d932db43af78ecb4a",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C2A_clahe_grid2x2_clip2",
+      "preprocessing_fingerprint": "0dfdcbafffd728f359c61b9410781f35af3a6b0397bdf8a2b06ae6b55f88a253",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C2B_clahe_grid3x5_clip2",
+      "preprocessing_fingerprint": "c1fe04aa82d1991d55c9937c138bdf55b113b0c3a7858fd61a3d1f52bb405fa5",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C2C_clahe_grid2x2_clip4",
+      "preprocessing_fingerprint": "f12b89161dee45c1a713fc86d30118f6e43a15c1801c4866902fe8bdd98c8b4a",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C3A_gamma_0_7",
+      "preprocessing_fingerprint": "102fdf6f7a7f87b8cf3aa2ca786ce019c2a404a326bdf1c236e5ed9f64f5fc6e",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C3B_gamma_1_3",
+      "preprocessing_fingerprint": "ca6fc39ad7ee5c4b75df89f7fbd82e3654bf9dc883b285a8e4c4d0ac86b66e4b",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C4A_local_contrast_3x3",
+      "preprocessing_fingerprint": "71cf1718719c3dfb9d7f8164734f2cb12c88ffcbe9b110570a9cb719767b7f42",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C4B_local_contrast_5x5",
+      "preprocessing_fingerprint": "27099eb98b2e8f27305eded34695bdc274361344851d04ba49119cf715b48a77",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "C4C_local_contrast_7x7",
+      "preprocessing_fingerprint": "4bcb2b4f1c9b96b5e887914d3f920c58bfe3f5a7c282924c40ab86e89c5af4bd",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D1_mean_3x3",
+      "preprocessing_fingerprint": "b77c6a0b22fe23402077bfe005fdb94acac6e9c7fd8f9386af6b52316c6057aa",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D2A_gaussian_3x3_sigma0_5",
+      "preprocessing_fingerprint": "58ba0b9a2229b8d4512f1ce254be748a778e8640330bc0c60e89933f5af92e39",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D2B_gaussian_3x3_sigma0_8",
+      "preprocessing_fingerprint": "f023b3778ae184aa2bd9415e98544e4ae8ca8ea8f2ac845cf516f984bfcf38bd",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D3_median_3x3",
+      "preprocessing_fingerprint": "3fccf39812862f67c4bdfb52062f5c5dfd1e9749ef9a07b3fa61f23cfe4a5a1f",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D4A_bilateral_d3_color10_space1",
+      "preprocessing_fingerprint": "25ecece3a895904458798a8596395e05ac63d895fbb2f279fe65d7df328246c3",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D4B_bilateral_d3_color20_space1",
+      "preprocessing_fingerprint": "ef0cb3e1b8b25fbb1884ac78581b1e1edcbcb641e8fc45c21d44dfc74a4abac1",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D5_wiener_3x3",
+      "preprocessing_fingerprint": "845f1eefd1c890690a7f4cc37b65af97addfeb635eea4b09ee2e9517b3cc3574",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "D6_nlm_patch3_search7_h3",
+      "preprocessing_fingerprint": "7f6d9205b491c73d0e7458f2475db06ff2d0f8ca08a4334e65f73663f977cc8d",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "N1_fixed_scale",
+      "preprocessing_fingerprint": "5a7f0af554e6b88afdc3b97572a81616efd597614f69a6c59f56b3f7aad02bc8  preprocessing_manifest.csv",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "N2_image_minmax",
+      "preprocessing_fingerprint": "8af9da10fbe07958d72b4b45870b3c54b6c7461063ee39c76a44bbf2d8983a71  preprocessing_manifest.csv",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "N3_image_zscore",
+      "preprocessing_fingerprint": "661b26322e2addb43e4f202a35d4ea5c1017106a4d52db80725373d78921792c  preprocessing_manifest.csv",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "N4_global_zscore",
+      "preprocessing_fingerprint": "10fdeab40c1df9a4e0e6d7763579286ae183517a359ca392355b0e5daa6f6648  preprocessing_manifest.csv",
+      "checksum_inventory_present": true,
+      "checksum_files": 18,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "N5_global_robust",
+      "preprocessing_fingerprint": "3fd36178f3bb1eeda03b114c07dfd4a4005cae1c8c3da525a00a70bd08a4fdd2  preprocessing_manifest.csv",
+      "checksum_inventory_present": true,
+      "checksum_files": 18,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "N6_global_percentile",
+      "preprocessing_fingerprint": "7d8972ab2d1aecf6b5a7da7d926202d43c230d439453d8bbd9344358bb1349c5  preprocessing_manifest.csv",
+      "checksum_inventory_present": true,
+      "checksum_files": 18,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "N7_image_percentile",
+      "preprocessing_fingerprint": "236c8549a136bd901278cec0622855e8dcba9ac5f61e8722b56b0058456949c6  preprocessing_manifest.csv",
+      "checksum_inventory_present": true,
+      "checksum_files": 12,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "P0_raw_baseline",
+      "preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba  preprocessing_manifest.csv",
+      "checksum_inventory_present": false
+    },
+    {
+      "pipeline_directory": "R1_bright_p95_v1",
+      "preprocessing_fingerprint": "7c00f2730aeaf204854156620dbf6549554f8d0af400bee020e4a11403211b32",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "R2_dark_p5_v1",
+      "preprocessing_fingerprint": "86d2b82b498d1af316a117c84ed6e53c217386b6bbf4f1d63e66b67e355378f8",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "R3_positive_local_median9_v1",
+      "preprocessing_fingerprint": "4ab7c8891d6d6dbf53339219f6bf04989bfae45fa1e247865dbe97ed5a99d7cc",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "R4_negative_local_median9_v1",
+      "preprocessing_fingerprint": "985e96283a1084f702aca25414746b318cfdf223cfe0bf1241fa69b2618822c6",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "R5_otsu_high_partition_v1",
+      "preprocessing_fingerprint": "bd3a0f7d8c2403b390f76ac3ea29566c6cc2d2cc7475a2c0b33a003042d19443",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "R6B_white_tophat_candidates_v1",
+      "preprocessing_fingerprint": "7f88be33880c98ebac5623815d2ac4e11966b7b83605e869cd9ca9a46a32bae3",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "R6D_black_tophat_candidates_v1",
+      "preprocessing_fingerprint": "988f2a9653194c016630086be8cf0692f5491a3045245b9bb1eba408c51f65fd",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "S1_nearest_80x48_v1",
+      "preprocessing_fingerprint": "a9d08f97c1ae82272697960a5a5dd0a6e53a1137d4ffd05ca4ad5d32e50fb3ba",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "S2_bilinear_80x48_v1",
+      "preprocessing_fingerprint": "dacd0a23cd08a171706d1c6e04e5ae13f5be9758ad0a290472b8596a5a322218",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "S3_bicubic_80x48_v1",
+      "preprocessing_fingerprint": "432410bb4c26578bebefe2018f6f48f975618b35d10fe63f310cfae449d39aea",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "S4_bilinear_224square_v1",
+      "preprocessing_fingerprint": "e763663e07f4cce3cddf548d7793553bc15341bec2c6a4356dc002c16afd4f82",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    },
+    {
+      "pipeline_directory": "S5_bilinear_224pad_v1",
+      "preprocessing_fingerprint": "b3379122ca4e81a50d826a72faaca079a3e3d7ababca52b849e81f748fa03c19",
+      "checksum_inventory_present": true,
+      "checksum_files": 11,
+      "mismatches": []
+    }
+  ],
+  "pipeline_count": 43,
+  "bundle_files_checked": 510,
+  "mismatches": []
+}

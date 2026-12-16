@@ -1,0 +1,42 @@
+{
+  "phase52_first": {
+    "command": "python -B -m unittest Tests.test_phase5_2_normalization -v",
+    "executed": 1,
+    "passed": 0,
+    "errors": 1,
+    "skipped": 0,
+    "exit_code": 1,
+    "runner_seconds": 0.0,
+    "diagnostic": "Circular import; loader error prevented four source tests from running"
+  },
+  "original_full_suite": {
+    "command": "python -B -m unittest discover -s Tests -v",
+    "executed": 52,
+    "passed": 50,
+    "errors": 2,
+    "skipped": 0,
+    "exit_code": 1,
+    "runner_seconds": 307.126,
+    "diagnostics": [
+      "Circular import prevented five acquisition tests loading (one loader-error placeholder)",
+      "Undefined Tuple annotation in normalization visualization"
+    ]
+  },
+  "phase52_after_import_fix": {
+    "executed": 4,
+    "passed": 3,
+    "errors": 1,
+    "skipped": 0,
+    "exit_code": 1,
+    "runner_seconds": 38.627,
+    "diagnostic": "Undefined Tuple in visualizations"
+  },
+  "phase52_repaired_intermediate": {
+    "executed": 4,
+    "passed": 4,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "runner_seconds": 134.625
+  }
+}

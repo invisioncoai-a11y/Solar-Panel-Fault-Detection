@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "versions": {
+    "original_20000": {
+      "dataset_version": "original_20000",
+      "sample_count": 20000,
+      "manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+      "manifest_dir": "dataset/processed/manifests/original_20000",
+      "status": "IMMUTABLE_SOURCE_VERIFIED"
+    },
+    "clean_19972": {
+      "dataset_version": "clean_19972",
+      "source_dataset_version": "original_20000",
+      "approved_grouping_policy_name": "conservative_multisignal_v1",
+      "grouping_policy_version": "ism_near_grouping_candidate_v1",
+      "sample_count": 19972,
+      "excluded_count": 28,
+      "similarity_groups_count": 19959,
+      "accepted_edges_count": 13,
+      "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+      "source_fingerprints": {
+        "manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+        "exact_audit_fingerprint": "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7",
+        "cleaning_policy_fingerprint": "b0ad4780f6ec07e23838f0e67c53edf7fbcf9f271a239440da687b21cbe38578",
+        "near_audit_fingerprint": "d33793a058ac56c7d641d7cc9a7e2384c28bf5476f50f4be5ce54ca4c6092fa6",
+        "candidate_grouping_fingerprint": "559e78ca3faa86dd7f50772a3f4541e93a0aa5f701c1997e1af6afa882bf3836"
+      },
+      "version_dir": "dataset/processed/clean_19972",
+      "materialization_mode": "logical_manifest_only_zero_image_copy",
+      "status": "REGISTERED_AND_VERIFIED"
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "settings": {
+    "enabled": true,
+    "native_identity_alias": "P0",
+    "partition_access": {
+      "train": true,
+      "validation": true,
+      "test": false
+    },
+    "preserve_labels": true,
+    "channels": 1,
+    "dataset_fitting": false,
+    "augmentation": false,
+    "feature_extraction": false,
+    "model_training": false,
+    "pretrained_weights": false,
+    "rgb_replication": false,
+    "crop": false,
+    "clip": false,
+    "allow_incompatible_overwrite": false,
+    "persist_full_arrays": false,
+    "output_batch_size": 1,
+    "synthetic_protocol": "resolution_native_v1",
+    "reference_absolute_tolerance_dn": 0.0005,
+    "active_pipelines": [
+      "S1_nearest_80x48_v1",
+      "S2_bilinear_80x48_v1",
+      "S3_bicubic_80x48_v1",
+      "S4_bilinear_224square_v1",
+      "S5_bilinear_224pad_v1"
+    ],
+    "generate_visualizations": true,
+    "figure_dpi": 100,
+    "reuse_verified_artifacts": true
+  },
+  "configurations": {
+    "S1_nearest_80x48_v1": {
+      "description": "Independent grayscale interpolation; no recovered acquisition detail",
+      "authorized_phase": "5.7",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        80,
+        48
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "representation_type": "resized_grayscale",
+      "steps": [
+        {
+          "op": "resize_nearest_2x",
+          "op_id": "OP-23N",
+          "op_version": "1.0.0",
+          "interpolation": "nearest",
+          "target_shape": [
+            80,
+            48
+          ],
+          "padding": false,
+          "coordinate_convention": "floor_destination_over_scale",
+          "boundary": "edge_replication",
+          "cubic_coefficient": null,
+          "clip": false,
+          "padding_value": 0.0,
+          "padding_alignment": "center",
+          "content_rounding": "nearest_integer_half_up"
+        }
+      ]
+    },
+    "S2_bilinear_80x48_v1": {
+      "description": "Independent grayscale interpolation; no recovered acquisition detail",
+      "authorized_phase": "5.7",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        80,
+        48
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "representation_type": "resized_grayscale",
+      "steps": [
+        {
+          "op": "resize_bilinear_2x",
+          "op_id": "OP-23L",
+          "op_version": "1.0.0",
+          "interpolation": "bilinear",
+          "target_shape": [
+            80,
+            48
+          ],
+          "padding": false,
+          "coordinate_convention": "half_pixel_centers",
+          "boundary": "edge_replication",
+          "cubic_coefficient": null,
+          "clip": false,
+          "padding_value": 0.0,
+          "padding_alignment": "center",
+          "content_rounding": "nearest_integer_half_up"
+        }
+      ]
+    },
+    "S3_bicubic_80x48_v1": {
+      "description": "Independent grayscale interpolation; no recovered acquisition detail",
+      "authorized_phase": "5.7",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        80,
+        48
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255_with_cubic_overshoot",
+      "representation_type": "resized_grayscale",
+      "steps": [
+        {
+          "op": "resize_bicubic_2x",
+          "op_id": "OP-23C",
+          "op_version": "1.0.0",
+          "interpolation": "bicubic",
+          "target_shape": [
+            80,
+            48
+          ],
+          "padding": false,
+          "coordinate_convention": "half_pixel_centers",
+          "boundary": "edge_replication",
+          "cubic_coefficient": -0.75,
+          "clip": false,
+          "padding_value": 0.0,
+          "padding_alignment": "center",
+          "content_rounding": "nearest_integer_half_up"
+        }
+      ]
+    },
+    "S4_bilinear_224square_v1": {
+      "description": "Independent grayscale interpolation; no recovered acquisition detail",
+      "authorized_phase": "5.7",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": false,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "representation_type": "resized_grayscale",
+      "steps": [
+        {
+          "op": "resize_bilinear_square224",
+          "op_id": "OP-24W",
+          "op_version": "1.0.0",
+          "interpolation": "bilinear",
+          "target_shape": [
+            224,
+            224
+          ],
+          "padding": false,
+          "coordinate_convention": "half_pixel_centers",
+          "boundary": "edge_replication",
+          "cubic_coefficient": null,
+          "clip": false,
+          "padding_value": 0.0,
+          "padding_alignment": "center",
+          "content_rounding": "nearest_integer_half_up"
+        }
+      ]
+    },
+    "S5_bilinear_224pad_v1": {
+      "description": "Independent grayscale interpolation; no recovered acquisition detail",
+      "authorized_phase": "5.7",
+      "enabled": true,
+      "fit_on_train_only": false,
+      "fit_scope": "stateless",
+      "target_size": [
+        224,
+        224
+      ],
+      "preserve_aspect_ratio": true,
+      "channel_mode": "gray_1ch",
+      "output_dtype": "float32",
+      "intensity_scale": "0_to_255",
+      "representation_type": "resized_grayscale",
+      "steps": [
+        {
+          "op": "resize_bilinear_aspectpad224",
+          "op_id": "OP-24P",
+          "op_version": "1.0.0",
+          "interpolation": "bilinear",
+          "target_shape": [
+            224,
+            224
+          ],
+          "padding": true,
+          "coordinate_convention": "half_pixel_centers",
+          "boundary": "edge_replication",
+          "cubic_coefficient": null,
+          "clip": false,
+          "padding_value": 0.0,
+          "padding_alignment": "center",
+          "content_rounding": "nearest_integer_half_up"
+        }
+      ]
+    }
+  },
+  "S0_alias": "P0",
+  "expected_new_outputs": 84850,
+  "expected_synthetic_outputs": 75,
+  "relative_reference_tolerance": 0.0,
+  "padding_content_shape": [
+    224,
+    134
+  ],
+  "padding_left_right": [
+    45,
+    45
+  ],
+  "rounding": "floor(24*224/40+0.5)=134",
+  "historical_P5_revision": "Existing 224x136 RGB bicubic plan retained. This version uses nearest-integer 224x134 content, one grayscale channel and bilinear interpolation.",
+  "reference_sources": [
+    "https://docs.opencv.org/4.13.0/da/d54/group__imgproc__transform.html",
+    "https://github.com/opencv/opencv/blob/4.13.0/modules/imgproc/src/resize.cpp"
+  ]
+}

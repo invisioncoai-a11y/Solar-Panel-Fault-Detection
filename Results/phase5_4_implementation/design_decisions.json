@@ -1,0 +1,22 @@
+{
+  "authorized_scope": "Phase 5.4 only; later phases remain locked",
+  "preserved_hash_bound_sources": ["DAL/Data_Preprocessing/Contrast_Enhancement/*.py", "DAL/Data_Preprocessing/Pipeline_Management/pipeline_builder.py", "DAL/Data_Preprocessing/Pipeline_Management/pipeline_executor.py"],
+  "integration": "Extend the existing registry and Core methods; add a denoising builder extension; reuse the existing stateless partition executor and checksum repository through adapters.",
+  "output": "Native 0-255 float32; float64 calculations; no intermediate rounding except median selecting an existing integer intensity",
+  "boundary": "Half-sample reflection including edge pixels: OpenCV BORDER_REFLECT, SciPy reflect, NumPy symmetric",
+  "bilateral": "Exact float64 spatial/range exponential weights on the radius-1 disk (centre plus four axial neighbors); avoid approximate LUT and uint8 backend rounding",
+  "nlm": "Floating-point pixelwise NLM: 3x3 uniform patch mean squared distance, 7x7 search, exp(-distance/h^2), h=3 DN, self weight 1; no noise-bias subtraction, spatial weighting or integer quantization",
+  "nlm_backend_note": "Installed OpenCV fastNlMeansDenoising documents 8-bit input and same-type output. Implement the explicitly documented floating variant instead; preserve all requested window/strength parameters and distinguish it from fast integer OpenCV NLM.",
+  "wiener": "3x3 local population variance; per-image noise variance is mean local variance; coefficient max(0,1-noise_variance/local_variance), zero when local variance is zero",
+  "independent_reference": "Pure NumPy explicit reflected sliding neighborhoods and patch distances, independent of production transform methods; record exact output hashes separately from maximum-error tolerance comparisons",
+  "synthetic": "Fixed seeded isolated uint8 fixtures; Gaussian sigma=3 DN and salt/pepper probability=0.01; clipping/rounding only during synthetic input construction; no actual dataset augmentation",
+  "ssim": "Single-scale 7x7 uniform window, population moments, reflected edges, data_range=255, K1=0.01, K2=0.03; no downsampling",
+  "real_diagnostics": "Training-only aggregate/class summaries; fixed 32-bin [0,256] entropy, native-DN gradients and peaks, relative ranks not lesion localization; no restoration PSNR claim for real data",
+  "references": [
+    "https://docs.opencv.org/4.13.0/d1/d79/group__photo__denoise.html",
+    "https://docs.opencv.org/4.13.0/d4/d86/group__imgproc__filter.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.median_filter.html",
+    "https://www.ipol.im/pub/art/2011/bcm_nlm/",
+    "https://www.cns.nyu.edu/~lcv/ssim/"
+  ]
+}

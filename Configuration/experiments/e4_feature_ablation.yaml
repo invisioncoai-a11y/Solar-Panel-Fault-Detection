@@ -1,0 +1,7 @@
+experiment_id: "E4"
+experiment_name: "Feature Group & Subspace Ablation"
+target_phase: 7
+focus: "LOGO + MI/PCA/LDA"
+dataset_config: "Configuration/dataset_clean_19972.yaml"
+seeds: [42]
+status: "planned_phase_3"

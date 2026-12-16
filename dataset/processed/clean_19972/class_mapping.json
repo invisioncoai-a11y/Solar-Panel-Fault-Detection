@@ -1,0 +1,37 @@
+{
+  "label_mapping_version": "ism_12class_v1",
+  "encoding_origin": "Project-defined deterministic encoding; not native numeric IDs in raw JSON.",
+  "multiclass_name_to_id": {
+    "Cell": 0,
+    "Cell-Multi": 1,
+    "Cracking": 2,
+    "Hot-Spot": 3,
+    "Hot-Spot-Multi": 4,
+    "Shadowing": 5,
+    "Diode": 6,
+    "Diode-Multi": 7,
+    "Vegetation": 8,
+    "Soiling": 9,
+    "Offline-Module": 10,
+    "No-Anomaly": 11
+  },
+  "multiclass_id_to_name": {
+    "0": "Cell",
+    "1": "Cell-Multi",
+    "2": "Cracking",
+    "3": "Hot-Spot",
+    "4": "Hot-Spot-Multi",
+    "5": "Shadowing",
+    "6": "Diode",
+    "7": "Diode-Multi",
+    "8": "Vegetation",
+    "9": "Soiling",
+    "10": "Offline-Module",
+    "11": "No-Anomaly"
+  },
+  "binary_mapping": {
+    "Normal": 0,
+    "Anomaly": 1,
+    "rule": "No-Anomaly -> 0 (Normal); all other 11 original classes -> 1 (Anomaly)"
+  }
+}

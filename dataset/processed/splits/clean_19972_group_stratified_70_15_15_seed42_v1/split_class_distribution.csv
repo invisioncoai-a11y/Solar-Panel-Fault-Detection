@@ -1,0 +1,13 @@
+class_id,original_class_name,total,train_actual,train_target,train_diff,validation_actual,validation_target,validation_diff,test_actual,test_target,test_diff,max_proportion_deviation
+0,Cell,1876,1309,1313,-4,284,282,2,283,281,2,0.002132
+1,Cell-Multi,1286,898,900,-2,194,193,1,194,193,1,0.001555
+2,Cracking,937,654,656,-2,142,141,1,141,140,1,0.002134
+3,Hot-Spot,248,174,174,0,37,37,0,37,37,0,0.0
+4,Hot-Spot-Multi,246,172,172,0,37,37,0,37,37,0,0.0
+5,Shadowing,1045,729,731,-2,158,157,1,158,157,1,0.001914
+6,Diode,1496,1045,1047,-2,226,225,1,225,224,1,0.001337
+7,Diode-Multi,175,123,123,0,26,26,0,26,26,0,0.0
+8,Vegetation,1638,1144,1146,-2,247,246,1,247,246,1,0.001221
+9,Soiling,204,143,143,0,31,31,0,30,30,0,0.0
+10,Offline-Module,821,573,575,-2,124,123,1,124,123,1,0.002436
+11,No-Anomaly,10000,7001,7000,1,1499,1500,-1,1500,1500,0,0.0001

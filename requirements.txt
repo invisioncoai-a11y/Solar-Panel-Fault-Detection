@@ -1,0 +1,21 @@
+# Leakage-Aware PV Infrared Fault Pattern Recognition — Complete Python Dependencies
+# Tested locally on Python 3.12.10
+#
+# Modular requirement files:
+#   - requirements_core.txt     : DAL, preprocessing, visualization, core scientific stack
+#   - requirements_training.txt : Core + scikit-learn + PyTorch/TorchVision for training machine
+#   - requirements_ui.txt       : Core + scikit-learn + Streamlit dashboard UI
+#   - requirements_dev.txt      : Full training + UI + pytest development/verification suite
+#
+# GPU / CUDA Installation (Designated NVIDIA Training Machine):
+#   1. Verify driver CUDA support: nvidia-smi
+#   2. Install CUDA-enabled PyTorch first (example for CUDA 12.1):
+#        pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   3. Install remaining packages:
+#        pip install -r requirements.txt
+#
+# CPU-Only Installation:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+-r requirements_dev.txt

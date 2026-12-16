@@ -1,0 +1,50 @@
+{
+  "pipeline_id": "INT_P4_dual_zscore_bg_v1",
+  "research_alias": "P4",
+  "requires_fitting": true,
+  "fit_scope": "train_only",
+  "output_shape": [
+    2,
+    40,
+    24
+  ],
+  "output_channels": 2,
+  "channel_mode": "dual_2ch",
+  "fit_scope_token": {
+    "fit_scope": "cv_fold_train_only",
+    "population_fingerprint": "01ad1be38a99f629b366a0f6bd252b787e21909145f921935f195df9af98f3a9",
+    "sample_count": 11172,
+    "cv_fold_id": 2
+  },
+  "branches": [
+    {
+      "branch_name": "global_intensity",
+      "fitted_params": {
+        "1": {
+          "mean": 0.6181465067426967,
+          "std": 0.1548781089996272,
+          "eps": 1e-08,
+          "ddof": 0,
+          "fallback_zero": false,
+          "pixel_count": 10725120,
+          "image_count": 11172
+        }
+      }
+    },
+    {
+      "branch_name": "local_background_residual",
+      "fitted_params": {
+        "1": {
+          "mean": -1.1466978329601578e-11,
+          "std": 6.506391840124309,
+          "eps": 1e-08,
+          "ddof": 0,
+          "fallback_zero": false,
+          "pixel_count": 10725120,
+          "image_count": 11172
+        }
+      }
+    }
+  ],
+  "state_fingerprint": "b1bb573dc2b5d9b2ad2293ed67f94758dba0fd79a874f868fc64d6f51d38f36e"
+}

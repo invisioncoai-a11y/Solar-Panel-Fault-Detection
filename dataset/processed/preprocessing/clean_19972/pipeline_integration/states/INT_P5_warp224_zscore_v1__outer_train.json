@@ -1,0 +1,35 @@
+{
+  "pipeline_id": "INT_P5_warp224_zscore_v1",
+  "research_alias": "P5_warp",
+  "requires_fitting": true,
+  "fit_scope": "train_only",
+  "output_shape": [
+    224,
+    224
+  ],
+  "output_channels": 1,
+  "channel_mode": "gray_1ch",
+  "fit_scope_token": {
+    "fit_scope": "outer_train_only",
+    "population_fingerprint": "9288d162e99ab01ca3cc11f2a2890534678dd34467af95b44fc320310ef26055",
+    "sample_count": 13965,
+    "cv_fold_id": null
+  },
+  "branches": [
+    {
+      "branch_name": "main",
+      "fitted_params": {
+        "1": {
+          "mean": 0.6188707397698104,
+          "std": 0.15525536117250677,
+          "eps": 1e-08,
+          "ddof": 0,
+          "fallback_zero": false,
+          "pixel_count": 13406400,
+          "image_count": 13965
+        }
+      }
+    }
+  ],
+  "state_fingerprint": "961e1258f37c04909b1e9b039598ad616701e12380fba7ceca768e754356d135"
+}

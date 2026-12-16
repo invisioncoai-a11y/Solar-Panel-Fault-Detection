@@ -1,0 +1,7 @@
+B1A_gaussian_k9_sigma2_v1: 16,970 independently checked; 16,941 exact hashes; max error 2.38418579e-07 DN
+B1B_gaussian_k15_sigma3_v1: 16,970 independently checked; 16,912 exact hashes; max error 1.90734863e-06 DN
+B2_median_k9_v1: 16,970 independently checked; 16,970 exact hashes; max error 0 DN
+B3_white_tophat_square7_v1: 16,970 independently checked; 16,970 exact hashes; max error 0 DN
+B4_black_tophat_square7_v1: 16,970 independently checked; 16,970 exact hashes; max error 0 DN
+B5_plane_first_order_v1: 16,970 independently checked; 16,957 exact hashes; max error 2.38418579e-07 DN
+PASS: 101,820 independent background output comparisons.

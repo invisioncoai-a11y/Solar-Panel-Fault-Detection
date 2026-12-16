@@ -1,0 +1,36 @@
+{
+  "expected_dataset_version": "original_20000",
+  "strict_integrity_verification": true,
+  "random_seed": 42,
+  "quality_thresholds": {
+    "constant_std_eps": 1e-06,
+    "black_max_pixel": 0.0,
+    "white_min_pixel": 255.0,
+    "low_contrast_rms_threshold": 5.0,
+    "low_contrast_michelson_threshold": 0.1,
+    "high_contrast_rms_threshold": 50.0,
+    "underexposure_mean_threshold": 50.0,
+    "overexposure_mean_threshold": 220.0,
+    "clipping_low_prop_threshold": 0.05,
+    "clipping_high_prop_threshold": 0.05,
+    "low_dynamic_range_threshold": 20.0,
+    "jpeg_blockiness_ratio_threshold": 2.0
+  },
+  "percentiles": [
+    1,
+    5,
+    25,
+    50,
+    75,
+    95,
+    99
+  ],
+  "histogram_bins": 256,
+  "visualization_settings": {
+    "variability_samples_per_class": 6,
+    "interclass_samples_per_class": 3,
+    "figure_dpi": 150,
+    "interpolation_for_thumbnails": "nearest"
+  },
+  "config_fingerprint": "2dafd588e79c12ffe1a960ea14ea3950957e0495398b49f29871bf8216533d2b"
+}

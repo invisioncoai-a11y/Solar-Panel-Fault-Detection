@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "files_checked": 120,
+  "changed_contents_or_timestamps": [],
+  "new_real_transformations_full": 0,
+  "new_real_transformations_single": 0,
+  "new_denoised_synthetic_outputs": 0,
+  "reused_bundles_full": 8,
+  "reused_bundles_single": 1
+}

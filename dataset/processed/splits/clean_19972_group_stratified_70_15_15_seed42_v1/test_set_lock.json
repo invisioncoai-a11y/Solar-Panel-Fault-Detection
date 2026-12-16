@@ -1,0 +1,27 @@
+{
+  "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+  "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+  "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+  "test_sample_count": 3002,
+  "test_sample_ids_sha256": "5c94dbdd521908a5e9bbce48df4eb948129483698f90759ed8d58ee2f7d1c820",
+  "locked": true,
+  "forbidden_operations": [
+    "preprocessing_parameter_fitting",
+    "feature_scaler_fitting",
+    "pca_fitting",
+    "lda_fitting",
+    "feature_selection",
+    "hyperparameter_optimization",
+    "model_selection",
+    "early_stopping",
+    "checkpoint_selection",
+    "threshold_tuning",
+    "class_weight_calculation",
+    "oversampling_or_smote",
+    "undersampling",
+    "data_augmentation",
+    "model_training"
+  ],
+  "authorized_evaluation_phase": "10",
+  "eda_limitation_note": "Pre-split Exploratory Data Analysis (Phases 1 and 4.3) inspected aggregate statistics over all 20,000 raw images prior to partitioning; no supervised model, preprocessing fit, or HPO ever accessed test samples."
+}

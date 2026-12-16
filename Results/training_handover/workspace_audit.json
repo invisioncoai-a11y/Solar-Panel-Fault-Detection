@@ -1,0 +1,163 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "project_name": "Fault Detection in Solar Panels from UAV Images",
+  "institution": "Yarmouk University",
+  "approved_phases": [
+    "1",
+    "2",
+    "3",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "11"
+  ],
+  "locked_phases": [
+    "10",
+    "12",
+    "13"
+  ],
+  "hardware_snapshot": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.10",
+    "cpu_model": "Intel64 Family 6 Model 142 Stepping 11, GenuineIntel",
+    "cpu_logical_count": 8,
+    "cpu_physical_count": 4,
+    "ram_total_gb": 19.88,
+    "workspace_disk_free_gb": 99.52,
+    "pytorch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_runtime_version": null,
+    "gpu_count": 0,
+    "gpu_model": null,
+    "gpu_vram_gb": null,
+    "amp_fp16_supported": false,
+    "amp_bf16_supported": false,
+    "recommended_training_profile": "training_cpu"
+  },
+  "directory_summary": {
+    ".gitignore": {
+      "files": 1,
+      "size_mb": 0.0013
+    },
+    "Configuration": {
+      "files": 23,
+      "size_mb": 0.127
+    },
+    "Contracts": {
+      "files": 6,
+      "size_mb": 0.058
+    },
+    "DAL": {
+      "files": 206,
+      "size_mb": 1.078
+    },
+    "dataset": {
+      "files": 21086,
+      "size_mb": 1114.089
+    },
+    "Documentation": {
+      "files": 36,
+      "size_mb": 0.343
+    },
+    "Evaluation": {
+      "files": 6,
+      "size_mb": 0.019
+    },
+    "Experiments": {
+      "files": 8,
+      "size_mb": 0.064
+    },
+    "Feature_Engineering": {
+      "files": 11,
+      "size_mb": 0.05
+    },
+    "Logs": {
+      "files": 1,
+      "size_mb": 0.0
+    },
+    "Models": {
+      "files": 10,
+      "size_mb": 0.024
+    },
+    "README.md": {
+      "files": 1,
+      "size_mb": 0.0019
+    },
+    "requirements.txt": {
+      "files": 1,
+      "size_mb": 0.001
+    },
+    "requirements_core.txt": {
+      "files": 1,
+      "size_mb": 0.0003
+    },
+    "requirements_dev.txt": {
+      "files": 1,
+      "size_mb": 0.0001
+    },
+    "requirements_training.txt": {
+      "files": 1,
+      "size_mb": 0.0005
+    },
+    "requirements_ui.txt": {
+      "files": 1,
+      "size_mb": 0.0001
+    },
+    "research": {
+      "files": 133,
+      "size_mb": 126.595
+    },
+    "Results": {
+      "files": 250,
+      "size_mb": 380.477
+    },
+    "RUN.py": {
+      "files": 1,
+      "size_mb": 0.025
+    },
+    "Scripts": {
+      "files": 13,
+      "size_mb": 0.012
+    },
+    "Tests": {
+      "files": 29,
+      "size_mb": 0.443
+    },
+    "Training": {
+      "files": 6,
+      "size_mb": 0.032
+    },
+    "UI": {
+      "files": 3,
+      "size_mb": 0.023
+    },
+    "Utilities": {
+      "files": 17,
+      "size_mb": 0.054
+    },
+    "Visualization": {
+      "files": 11,
+      "size_mb": 0.132
+    }
+  }
+}

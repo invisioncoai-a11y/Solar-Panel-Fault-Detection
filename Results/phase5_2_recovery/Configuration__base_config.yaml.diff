@@ -1,0 +1,367 @@
+--- before/Configuration/base_config.yaml
++++ after/Configuration/base_config.yaml
+@@ -214,6 +214,121 @@
+   visualization_settings:
+     figure_dpi: 150
+     figure_style: "seaborn-v0_8-whitegrid"
++dataset_versioning:
++  enabled: true
++  source_dataset_version: "original_20000"
++  target_dataset_version: "clean_19972"
++  source_manifest_dir: "dataset/processed/manifests/original_20000"
++  source_exact_audit_dir: "dataset/processed/duplicate_audit/original_20000/exact"
++  source_cleaning_decision_dir: "dataset/processed/cleaning_decisions/original_20000/exact"
++  source_near_audit_dir: "dataset/processed/duplicate_audit/original_20000/near"
++  output_version_dir: "dataset/processed/clean_19972"
++  registry_path: "dataset/processed/dataset_version_registry.json"
++  expected_manifest_fingerprint: "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263"
++  expected_exact_audit_fingerprint: "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7"
++  expected_cleaning_policy_fingerprint: "b0ad4780f6ec07e23838f0e67c53edf7fbcf9f271a239440da687b21cbe38578"
++  expected_near_audit_fingerprint: "d33793a058ac56c7d641d7cc9a7e2384c28bf5476f50f4be5ce54ca4c6092fa6"
++  expected_candidate_grouping_fingerprint: "559e78ca3faa86dd7f50772a3f4541e93a0aa5f701c1997e1af6afa882bf3836"
++  approved_grouping_policy_name: "conservative_multisignal_v1"
++  grouping_policy_version: "ism_near_grouping_candidate_v1"
++  expected_eligible_count: 19972
++  expected_excluded_count: 28
++  expected_accepted_edge_count: 13
++  strict_integrity_verification: true
++  allow_incompatible_overwrite: false
++  allow_physical_image_copying: false
++  allow_file_deletion: false
++  allow_label_modification: false
++  allow_additional_exclusions: false
++  allow_dataset_splitting: false
++dataset_splitting:
++  enabled: true
++  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
++  source_dataset_version: "clean_19972"
++  source_version_dir: "dataset/processed/clean_19972"
++  output_splits_root: "dataset/processed/splits"
++  output_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
++  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
++  approved_grouping_policy_name: "conservative_multisignal_v1"
++  train_ratio: 0.70
++  validation_ratio: 0.15
++  test_ratio: 0.15
++  stratification_tolerance: 0.015
++  random_seed: 42
++  cv_enabled: true
++  cv_n_splits: 5
++  cv_shuffle: true
++  cv_random_seed: 42
++  enforce_test_set_lock: true
++  generate_visualizations: true
++  strict_integrity_verification: true
++  allow_incompatible_overwrite: false
++  allow_physical_image_copying: false
++  allow_preprocessing: false
++  allow_training: false
++  visualization_settings:
++    figure_dpi: 150
++    figure_style: "seaborn-v0_8-whitegrid"
++dal_foundation:
++  enabled: true
++  reuse_verified_artifacts: true
++  verify_environment: true
++  output_verification_dir: "dataset/processed/foundation_verification"
++  strict_integrity_verification: true
++  allow_preprocessing: false
++  allow_feature_extraction: false
++  allow_model_training: false
++preprocessing:
++  enabled: true
++  active_pipeline: "P0"
++  dataset_version: "clean_19972"
++  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
++  source_version_dir: "dataset/processed/clean_19972"
++  source_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
++  source_cv_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation"
++  output_preprocessing_root: "dataset/processed/preprocessing"
++  output_pipeline_dir: "dataset/processed/preprocessing/clean_19972/P0_raw_baseline"
++  pipelines_config_path: "Configuration/preprocessing_pipelines.yaml"
++  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
++  expected_split_fingerprint: "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a"
++  expected_cv_fingerprint: "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6"
++  expected_foundation_fingerprint: "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b"
++  input:
++    width: 24
++    height: 40
++    channels: 1
++    dtype: "uint8"
++  raw_baseline:
++    enabled: true
++    output_dtype: "float32"
++    preserve_pixel_values: true
++    preserve_resolution: true
++    preserve_channels: true
++  normalization:
++    enabled: false
++  contrast_enhancement:
++    enabled: false
++  noise_reduction:
++    enabled: false
++  background_correction:
++    enabled: false
++  anomaly_region_extraction:
++    enabled: false
++  resizing:
++    enabled: false
++  augmentation:
++    enabled: false
++  partition_access:
++    train: true
++    validation: true
++    test: false
++  enforce_test_set_lock: true
++  generate_visualizations: true
++  strict_integrity_verification: true
++  allow_incompatible_overwrite: false
++  visualization_settings:
++    figure_dpi: 150
++    figure_style: "seaborn-v0_8-whitegrid"
+ normalization:
+   enabled: true
+   dataset_version: "clean_19972"
+@@ -276,242 +391,3 @@
+   visualization_settings:
+     figure_dpi: 150
+     figure_style: "seaborn-v0_8-whitegrid"
+-dataset_versioning:
+-  enabled: true
+-  source_dataset_version: "original_20000"
+-  target_dataset_version: "clean_19972"
+-  source_manifest_dir: "dataset/processed/manifests/original_20000"
+-  source_exact_audit_dir: "dataset/processed/duplicate_audit/original_20000/exact"
+-  source_cleaning_decision_dir: "dataset/processed/cleaning_decisions/original_20000/exact"
+-  source_near_audit_dir: "dataset/processed/duplicate_audit/original_20000/near"
+-  output_version_dir: "dataset/processed/clean_19972"
+-  registry_path: "dataset/processed/dataset_version_registry.json"
+-  expected_manifest_fingerprint: "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263"
+-  expected_exact_audit_fingerprint: "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7"
+-  expected_cleaning_policy_fingerprint: "b0ad4780f6ec07e23838f0e67c53edf7fbcf9f271a239440da687b21cbe38578"
+-  expected_near_audit_fingerprint: "d33793a058ac56c7d641d7cc9a7e2384c28bf5476f50f4be5ce54ca4c6092fa6"
+-  expected_candidate_grouping_fingerprint: "559e78ca3faa86dd7f50772a3f4541e93a0aa5f701c1997e1af6afa882bf3836"
+-  approved_grouping_policy_name: "conservative_multisignal_v1"
+-  grouping_policy_version: "ism_near_grouping_candidate_v1"
+-  expected_eligible_count: 19972
+-  expected_excluded_count: 28
+-  expected_accepted_edge_count: 13
+-  strict_integrity_verification: true
+-  allow_incompatible_overwrite: false
+-  allow_physical_image_copying: false
+-  allow_file_deletion: false
+-  allow_label_modification: false
+-  allow_additional_exclusions: false
+-  allow_dataset_splitting: false
+-dataset_splitting:
+-  enabled: true
+-  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
+-  source_dataset_version: "clean_19972"
+-  source_version_dir: "dataset/processed/clean_19972"
+-  output_splits_root: "dataset/processed/splits"
+-  output_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
+-  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+-  approved_grouping_policy_name: "conservative_multisignal_v1"
+-  train_ratio: 0.70
+-  validation_ratio: 0.15
+-  test_ratio: 0.15
+-  stratification_tolerance: 0.015
+-  random_seed: 42
+-  cv_enabled: true
+-  cv_n_splits: 5
+-  cv_shuffle: true
+-  cv_random_seed: 42
+-  enforce_test_set_lock: true
+-  generate_visualizations: true
+-  strict_integrity_verification: true
+-  allow_incompatible_overwrite: false
+-  allow_physical_image_copying: false
+-  allow_preprocessing: false
+-  allow_training: false
+-  visualization_settings:
+-    figure_dpi: 150
+-    figure_style: "seaborn-v0_8-whitegrid"
+-normalization:
+-  enabled: true
+-  dataset_version: "clean_19972"
+-  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
+-  source_version_dir: "dataset/processed/clean_19972"
+-  source_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
+-  source_cv_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation"
+-  source_baseline_dir: "dataset/processed/preprocessing/clean_19972/P0_raw_baseline"
+-  output_preprocessing_root: "dataset/processed/preprocessing"
+-  comparison_output_dir: "dataset/processed/preprocessing/clean_19972/normalization_comparison"
+-  pipelines_config_path: "Configuration/preprocessing_pipelines.yaml"
+-  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+-  expected_split_fingerprint: "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a"
+-  expected_cv_fingerprint: "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6"
+-  expected_foundation_fingerprint: "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b"
+-  expected_p0_pipeline_fingerprint: "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c"
+-  expected_p0_preprocessing_fingerprint: "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba"
+-  active_pipelines:
+-    - "N1_fixed_scale"
+-    - "N2_image_minmax"
+-    - "N3_image_zscore"
+-    - "N4_global_zscore"
+-    - "N5_global_robust"
+-    - "N6_global_percentile"
+-    - "N7_image_percentile"
+-  input:
+-    width: 24
+-    height: 40
+-    channels: 1
+-    dtype: "uint8"
+-  output_dtype: "float32"
+-  fixed_scale_divisor: 255.0
+-  epsilon: 1.0e-8
+-  std_ddof: 0
+-  percentile_low: 2.0
+-  percentile_high: 98.0
+-  quantile_interpolation: "linear"
+-  constant_image_policy: "zero"
+-  fit_cv_fold_states: true
+-  partition_access:
+-    train: true
+-    validation: true
+-    test: false
+-  contrast_enhancement:
+-    enabled: false
+-  noise_reduction:
+-    enabled: false
+-  background_correction:
+-    enabled: false
+-  anomaly_region_extraction:
+-    enabled: false
+-  resizing:
+-    enabled: false
+-  augmentation:
+-    enabled: false
+-  enforce_test_set_lock: true
+-  generate_visualizations: true
+-  strict_integrity_verification: true
+-  allow_incompatible_overwrite: false
+-  visualization_settings:
+-    figure_dpi: 150
+-    figure_style: "seaborn-v0_8-whitegrid"
+-dal_foundation:
+-  enabled: true
+-  reuse_verified_artifacts: true
+-  verify_environment: true
+-  output_verification_dir: "dataset/processed/foundation_verification"
+-  strict_integrity_verification: true
+-  allow_preprocessing: false
+-  allow_feature_extraction: false
+-  allow_model_training: false
+-preprocessing:
+-  enabled: true
+-  active_pipeline: "P0"
+-  dataset_version: "clean_19972"
+-  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
+-  source_version_dir: "dataset/processed/clean_19972"
+-  source_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
+-  source_cv_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation"
+-  output_preprocessing_root: "dataset/processed/preprocessing"
+-  output_pipeline_dir: "dataset/processed/preprocessing/clean_19972/P0_raw_baseline"
+-  pipelines_config_path: "Configuration/preprocessing_pipelines.yaml"
+-  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+-  expected_split_fingerprint: "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a"
+-  expected_cv_fingerprint: "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6"
+-  expected_foundation_fingerprint: "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b"
+-  input:
+-    width: 24
+-    height: 40
+-    channels: 1
+-    dtype: "uint8"
+-  raw_baseline:
+-    enabled: true
+-    output_dtype: "float32"
+-    preserve_pixel_values: true
+-    preserve_resolution: true
+-    preserve_channels: true
+-  normalization:
+-    enabled: false
+-  contrast_enhancement:
+-    enabled: false
+-  noise_reduction:
+-    enabled: false
+-  background_correction:
+-    enabled: false
+-  anomaly_region_extraction:
+-    enabled: false
+-  resizing:
+-    enabled: false
+-  augmentation:
+-    enabled: false
+-  partition_access:
+-    train: true
+-    validation: true
+-    test: false
+-  enforce_test_set_lock: true
+-  generate_visualizations: true
+-  strict_integrity_verification: true
+-  allow_incompatible_overwrite: false
+-  visualization_settings:
+-    figure_dpi: 150
+-    figure_style: "seaborn-v0_8-whitegrid"
+-normalization:
+-  enabled: true
+-  dataset_version: "clean_19972"
+-  split_version: "clean_19972_group_stratified_70_15_15_seed42_v1"
+-  source_version_dir: "dataset/processed/clean_19972"
+-  source_split_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1"
+-  source_cv_dir: "dataset/processed/splits/clean_19972_group_stratified_70_15_15_seed42_v1/cross_validation"
+-  source_baseline_dir: "dataset/processed/preprocessing/clean_19972/P0_raw_baseline"
+-  output_preprocessing_root: "dataset/processed/preprocessing"
+-  comparison_output_dir: "dataset/processed/preprocessing/clean_19972/normalization_comparison"
+-  pipelines_config_path: "Configuration/preprocessing_pipelines.yaml"
+-  expected_dataset_version_fingerprint: "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4"
+-  expected_split_fingerprint: "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a"
+-  expected_cv_fingerprint: "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6"
+-  expected_foundation_fingerprint: "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b"
+-  expected_p0_pipeline_fingerprint: "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c"
+-  expected_p0_preprocessing_fingerprint: "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba"
+-  active_pipelines:
+-    - "N1_fixed_scale"
+-    - "N2_image_minmax"
+-    - "N3_image_zscore"
+-    - "N4_global_zscore"
+-    - "N5_global_robust"
+-    - "N6_global_percentile"
+-    - "N7_image_percentile"
+-  input:
+-    width: 24
+-    height: 40
+-    channels: 1
+-    dtype: "uint8"
+-  output_dtype: "float32"
+-  fixed_scale_divisor: 255.0
+-  epsilon: 1.0e-8
+-  std_ddof: 0
+-  percentile_low: 2.0
+-  percentile_high: 98.0
+-  quantile_interpolation: "linear"
+-  constant_image_policy: "zero"
+-  fit_cv_fold_states: true
+-  partition_access:
+-    train: true
+-    validation: true
+-    test: false
+-  contrast_enhancement:
+-    enabled: false
+-  noise_reduction:
+-    enabled: false
+-  background_correction:
+-    enabled: false
+-  anomaly_region_extraction:
+-    enabled: false
+-  resizing:
+-    enabled: false
+-  augmentation:
+-    enabled: false
+-  enforce_test_set_lock: true
+-  generate_visualizations: true
+-  strict_integrity_verification: true
+-  allow_incompatible_overwrite: false
+-  visualization_settings:
+-    figure_dpi: 150
+-    figure_style: "seaborn-v0_8-whitegrid"

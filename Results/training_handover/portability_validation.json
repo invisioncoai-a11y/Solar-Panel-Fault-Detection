@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-12-16T00:40:01.257749+00:00",
+  "registry_paths_portable": true,
+  "runtime_hardcoded_workstation_paths_in_code": 0,
+  "split_manifest_sample_paths_relative": true,
+  "path_resolver": "Utilities.io_utils.resolve_portable_path",
+  "hardware_profiles": [
+    "development_cpu",
+    "training_cpu",
+    "training_cuda",
+    "training_auto"
+  ]
+}

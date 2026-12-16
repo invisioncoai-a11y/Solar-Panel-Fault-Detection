@@ -1,0 +1,58 @@
+feature_groups:
+  F1_raw_960:
+    dim: 960
+    enabled_in_core: false
+  F2_global_stats:
+    dim: 18
+    enabled_in_core: true
+  F3_hist_features:
+    dim: 19
+    nbins: 16
+    enabled_in_core: true
+  F4_spatial_zoning:
+    dim: 52
+    grid: [5, 3]
+    col_strips: 3
+    row_strips: 5
+    enabled_in_core: true
+  F5_texture:
+    dim: 56
+    glcm_levels: 16
+    lbp_radii: [1, 2]
+    gabor_wavelengths: [4, 8]
+    enabled_in_core: true
+  F6_gradient_hog:
+    dim: 208
+    hog_orientations: 6
+    pixels_per_cell: [8, 8]
+    cells_per_block: [2, 2]
+    enabled_in_core: true
+  F7_thermal_blob:
+    dim: 26
+    hot_z_thresholds: [1.5, 2.0, 2.5]
+    cold_z_threshold: -1.5
+    enabled_in_core: true
+  F8_frequency_optional:
+    dim: 32
+    enabled_in_core: false
+canonical_sets:
+  F_all_core:
+    groups: [F2_global_stats, F3_hist_features, F4_spatial_zoning, F5_texture, F6_gradient_hog, F7_thermal_blob]
+    expected_dim: 379
+reduction_presets:
+  R0_scale_only:
+    variance_threshold: 1.0e-8
+    scaler: "standard"
+  R1_corr_prune:
+    variance_threshold: 1.0e-8
+    scaler: "standard"
+    corr_threshold: 0.95
+  R2_mi_topk:
+    k_candidates: [50, 100, 150, 250]
+  R3_pca:
+    variance_targets: [0.90, 0.95, 0.99]
+  R4_lda:
+    solver: "lsqr"
+    shrinkage: "auto"
+    max_components_binary: 1
+    max_components_multiclass: 11

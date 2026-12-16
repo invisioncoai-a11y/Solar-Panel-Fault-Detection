@@ -1,0 +1,15 @@
+{
+  "dataset_name": "InfraredSolarModules",
+  "dataset_version": "original_20000",
+  "inspected_samples": 20000,
+  "valid_images": 20000,
+  "valid_annotations": 20000,
+  "confirmed_structural_errors": 0,
+  "image_quality_warning_count": 5,
+  "statistical_warning_count": 2,
+  "total_quality_issues": 10,
+  "manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+  "inspection_fingerprint": "424f03a86c75282dfdb44a76cff1b7737c9b254976eec68d97a9e8cfa60b6990",
+  "config_fingerprint": "2dafd588e79c12ffe1a960ea14ea3950957e0495398b49f29871bf8216533d2b",
+  "generated_visualizations_count": 18
+}

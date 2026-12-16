@@ -1,0 +1,9 @@
+D1_mean_3x3: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+D2A_gaussian_3x3_sigma0_5: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+D2B_gaussian_3x3_sigma0_8: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+D3_median_3x3: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+D4A_bilateral_d3_color10_space1: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+D4B_bilateral_d3_color20_space1: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+D5_wiener_3x3: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+D6_nlm_patch3_search7_h3: 16,970 stored hashes reproduced; 16,970 independent exact hashes; max error 0 DN
+PASS: 135,760 independent numerical comparisons; 135,760 exact independent hashes; max error 0 DN.

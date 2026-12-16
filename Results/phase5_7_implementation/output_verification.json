@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "outputs_verified": 84850,
+  "exact_reference_hashes": 50910,
+  "tolerance_only_outputs": 33940,
+  "maximum_absolute_error_dn": 1.52587890625e-05,
+  "absolute_tolerance_dn": 0.0005,
+  "relative_tolerance": 0.0,
+  "pipelines": [
+    {
+      "pipeline_id": "S1_nearest_80x48_v1",
+      "production_hashes_recomputed": 16970,
+      "independent_reference_hashes_recomputed": 16970,
+      "exact_reference_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "preprocessing_fingerprint": "a9d08f97c1ae82272697960a5a5dd0a6e53a1137d4ffd05ca4ad5d32e50fb3ba"
+    },
+    {
+      "pipeline_id": "S2_bilinear_80x48_v1",
+      "production_hashes_recomputed": 16970,
+      "independent_reference_hashes_recomputed": 16970,
+      "exact_reference_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "preprocessing_fingerprint": "dacd0a23cd08a171706d1c6e04e5ae13f5be9758ad0a290472b8596a5a322218"
+    },
+    {
+      "pipeline_id": "S3_bicubic_80x48_v1",
+      "production_hashes_recomputed": 16970,
+      "independent_reference_hashes_recomputed": 16970,
+      "exact_reference_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "preprocessing_fingerprint": "432410bb4c26578bebefe2018f6f48f975618b35d10fe63f310cfae449d39aea"
+    },
+    {
+      "pipeline_id": "S4_bilinear_224square_v1",
+      "production_hashes_recomputed": 16970,
+      "independent_reference_hashes_recomputed": 16970,
+      "exact_reference_hashes": 0,
+      "tolerance_only_outputs": 16970,
+      "maximum_absolute_error_dn": 1.52587890625e-05,
+      "preprocessing_fingerprint": "e763663e07f4cce3cddf548d7793553bc15341bec2c6a4356dc002c16afd4f82"
+    },
+    {
+      "pipeline_id": "S5_bilinear_224pad_v1",
+      "production_hashes_recomputed": 16970,
+      "independent_reference_hashes_recomputed": 16970,
+      "exact_reference_hashes": 0,
+      "tolerance_only_outputs": 16970,
+      "maximum_absolute_error_dn": 1.52587890625e-05,
+      "preprocessing_fingerprint": "b3379122ca4e81a50d826a72faaca079a3e3d7ababca52b849e81f748fa03c19"
+    }
+  ],
+  "runtime_seconds": 590.618980499974,
+  "peak_traced_mib": 246.0219373703003,
+  "authorized_native_image_decodes": 16970,
+  "experimental_test_image_decodes": 0,
+  "source_integrity": {
+    "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+    "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+    "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+    "foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+    "original_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+    "original_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+    "source_images_verified_administratively": 20000,
+    "source_images_modified": 0,
+    "original_labels_modified": 0,
+    "test_pixels_decoded": 0,
+    "p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+    "p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+    "passed": true,
+    "normalization_pipelines_verified": 7,
+    "normalization_fitted_states_verified": 18,
+    "contrast_pipelines_verified": 9,
+    "original_manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+    "denoising_pipelines_verified": 8,
+    "background_pipelines_verified": 6,
+    "candidate_pipelines_verified": 7
+  },
+  "method": "Separate execution re-decodes authorized native images, recomputes production hashes and independent float64 interpolation references, then verifies all persisted bindings and validity-mask metadata."
+}

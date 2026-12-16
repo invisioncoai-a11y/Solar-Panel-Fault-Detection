@@ -1,0 +1,13 @@
+assigned_class_id,original_class_name,number_of_images,documented_readme_count,matches_readme,percentage,normal_or_anomaly,mean_intensity,std_of_image_means,mean_image_std,mean_intensity_range,mean_michelson_contrast
+0,Cell,1877,1877,True,9.385,Anomaly,156.7228,29.9135,19.1826,125.2019,0.434025
+1,Cell-Multi,1288,1288,True,6.44,Anomaly,167.7648,25.9819,21.9414,134.347,0.431983
+2,Cracking,940,941,False,4.7,Anomaly,166.9056,31.5777,27.9449,157.3596,0.492253
+3,Hot-Spot,249,251,False,1.245,Anomaly,164.6495,24.881,17.6644,95.4217,0.337588
+4,Hot-Spot-Multi,246,247,False,1.23,Anomaly,183.6459,24.6852,24.2056,119.0041,0.379689
+5,Shadowing,1056,1056,True,5.28,Anomaly,148.7548,40.808,16.6654,84.4991,0.312797
+6,Diode,1499,1499,True,7.495,Anomaly,168.5081,26.065,21.394,112.2989,0.38582
+7,Diode-Multi,175,175,True,0.875,Anomaly,177.2987,25.8943,23.8647,120.9029,0.398757
+8,Vegetation,1639,1639,True,8.195,Anomaly,168.8603,22.5278,22.2874,141.1714,0.465535
+9,Soiling,204,205,False,1.02,Anomaly,170.2741,26.6006,21.9942,136.9167,0.407234
+10,Offline-Module,827,828,False,4.135,Anomaly,173.1993,30.3947,23.3801,118.0133,0.425681
+11,No-Anomaly,10000,10000,True,50.0,Normal,150.9049,35.6324,16.4279,84.7965,0.336599

@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETED_AND_VERIFIED",
+  "dataset_version": "clean_19972",
+  "split_version": "clean_19972_group_stratified_70_15_15_seed42_v1",
+  "original_samples": 20000,
+  "eligible_samples": 19972,
+  "excluded_samples": 28,
+  "train_count": 13965,
+  "validation_count": 3005,
+  "test_count": 3002,
+  "cv_folds_verified": 5,
+  "gates": {
+    "source_integrity_passed": true,
+    "cleaning_integrity_passed": true,
+    "grouping_integrity_passed": true,
+    "splitting_integrity_passed": true,
+    "cv_integrity_passed": true,
+    "test_lock_active": true,
+    "reproducibility_verified": true,
+    "all_checks_passed": true
+  },
+  "fingerprints": {
+    "original_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+    "original_manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+    "exact_audit_fingerprint": "74997a60375b108a440dc015c55336a43d39b67496c3a5da082cbef70e7cb7c7",
+    "cleaning_policy_fingerprint": "b0ad4780f6ec07e23838f0e67c53edf7fbcf9f271a239440da687b21cbe38578",
+    "near_audit_fingerprint": "d33793a058ac56c7d641d7cc9a7e2384c28bf5476f50f4be5ce54ca4c6092fa6",
+    "candidate_grouping_fingerprint": "559e78ca3faa86dd7f50772a3f4541e93a0aa5f701c1997e1af6afa882bf3836",
+    "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+    "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+    "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+    "foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b"
+  }
+}

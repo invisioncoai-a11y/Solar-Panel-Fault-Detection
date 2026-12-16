@@ -1,0 +1,50 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# IDE, OS, Secrets & Temp Files
+.vscode/
+.idea/
+*.swp
+*.bak*
+tmp_*/
+.env
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Raw Dataset Archive & Extracted Images (Restored via Scripts/download_dataset.ps1 or external transfer)
+dataset/InfraredSolarModules/
+
+# Large Regenerable Processing & Feature Caches (track only pipeline_integration/states/*.json for UI/Inference)
+dataset/processed/preprocessing/*
+!dataset/processed/preprocessing/clean_19972/
+dataset/processed/preprocessing/clean_19972/*
+!dataset/processed/preprocessing/clean_19972/pipeline_integration/
+dataset/processed/preprocessing/clean_19972/pipeline_integration/*
+!dataset/processed/preprocessing/clean_19972/pipeline_integration/states/
+dataset/processed/duplicate_audit/
+dataset/processed/features/
+
+# Literature Review PDFs (keep synthesized Markdown & CSV literature tables)
+research/literature_review/**/*.pdf
+
+# Large Model Binary Checkpoints & Caches (transfer separately via transfer_manifest.csv)
+*.pth
+*.pt
+*.onnx
+*.joblib
+*.pkl
+*.parquet
+*.npz
+
+# Keep E0, experiment_registry.{csv,json}, E1 *_summary.json, project_completion & training_handover metadata; exclude huge zips & logs
+Results/**/source_before.zip
+Results/figures/*.png
+Logs/*.log

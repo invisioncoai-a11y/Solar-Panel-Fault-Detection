@@ -1,0 +1,28 @@
+[Phase 5.3] Verifying original sources, P0, seven normalization bundles and eighteen fitted states...
+[Phase 5.3] Loading verified training and validation uint8 images once; test decoding remains blocked...
+[Phase 5.3] C1_histogram_equalization: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C2A_clahe_grid2x2_clip2: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C2B_clahe_grid3x5_clip2: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C2C_clahe_grid2x2_clip4: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C3A_gamma_0_7: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C3B_gamma_1_3: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C4A_local_contrast_3x3: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C4B_local_contrast_5x5: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] C4C_local_contrast_7x7: reusing verified output manifests and diagnostics (zero new transformations).
+[Phase 5.3] Rendering fourteen deterministic training-only contrast comparisons...
+PHASE 5.3 INDEPENDENT CONTRAST ENHANCEMENT
+Status: COMPLETED_AND_VERIFIED
+Configurations: 9; new transformations: 0; coverage: 152,730; reused: 9
+Test accesses: 0; fitted states: 0
+C1_histogram_equalization: train=13965, validation=3005, range=[0.0, 1.0], invalid=0, reused=True
+C2A_clahe_grid2x2_clip2: train=13965, validation=3005, range=[0.007843, 1.0], invalid=0, reused=True
+C2B_clahe_grid3x5_clip2: train=13965, validation=3005, range=[0.023529, 1.0], invalid=0, reused=True
+C2C_clahe_grid2x2_clip4: train=13965, validation=3005, range=[0.007843, 1.0], invalid=0, reused=True
+C3A_gamma_0_7: train=13965, validation=3005, range=[0.0, 1.0], invalid=0, reused=True
+C3B_gamma_1_3: train=13965, validation=3005, range=[0.0, 1.0], invalid=0, reused=True
+C4A_local_contrast_3x3: train=13965, validation=3005, range=[-2.828427, 2.828427], invalid=0, reused=True
+C4B_local_contrast_5x5: train=13965, validation=3005, range=[-4.89898, 4.89898], invalid=0, reused=True
+C4C_local_contrast_7x7: train=13965, validation=3005, range=[-6.928203, 4.13803], invalid=0, reused=True
+Comparison fingerprint: b5f375a0a5504581c7a485cafced648175c83f46be6bfd5bf22811a369482ac5
+Runtime: 195.227s; process peak traced memory: 246.780 MiB
+Artifacts: A:\first semester 2027\pattern recognition\project\dataset\processed\preprocessing\clean_19972\contrast_enhancement_comparison

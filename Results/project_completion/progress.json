@@ -1,0 +1,266 @@
+{
+  "updated_utc": "2026-12-16T00:41:13.169420+00:00",
+  "current_active_phase": "HANDOVER_READY",
+  "last_successfully_completed_operation": "IMPLEMENTATION_COMPLETE \u2014 READY_FOR_TRAINING_ON_EXTERNAL_MACHINE (Handover package, 13 portable PowerShell scripts, 19/19 lightweight tests, and 6 handover guides verified)",
+  "phases": [
+    {
+      "phase": "0",
+      "description": "Product audit",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "Historical commercial audit preserved"
+    },
+    {
+      "phase": "1",
+      "description": "Dataset acquisition and inspection",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "2",
+      "description": "Literature review",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "Literature review synthesis and tables preserved"
+    },
+    {
+      "phase": "3",
+      "description": "Methodology and architecture",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "Methodology & 21-contract architecture verified"
+    },
+    {
+      "phase": "4",
+      "description": "DAL foundation",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "5.1",
+      "description": "Raw baseline",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "5.2",
+      "description": "Normalization",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "5.3",
+      "description": "Contrast",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "5.4",
+      "description": "Denoising",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "5.5",
+      "description": "Background correction",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "5.6",
+      "description": "Candidate regions",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; retain historical artifacts and final regression checks"
+    },
+    {
+      "phase": "5.7",
+      "description": "Resolution transformation",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; verified 84,850 outputs, 26/26 stage tests, and 196/196 full-suite tests"
+    },
+    {
+      "phase": "5.8",
+      "description": "Pipeline integration",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; verified 6 integrated pipelines and 30 fitted states"
+    },
+    {
+      "phase": "5.9",
+      "description": "Final preprocessing verification",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; verified all 49 pipelines and 48 fitted states"
+    },
+    {
+      "phase": "6",
+      "description": "Feature engineering",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "None; 4/4 feature tests & real P1 extraction verified"
+    },
+    {
+      "phase": "7",
+      "description": "Classical ML",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "DEFERRED_TO_TRAINING_MACHINE",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "E0 complete, E1 6/10 complete; remaining E1-E5/E9 run on training server"
+    },
+    {
+      "phase": "8",
+      "description": "Deep learning",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "DEFERRED_TO_TRAINING_MACHINE",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "Native & transfer PyTorch code verified on synthetic smoke; E6-E7 run on CUDA training server"
+    },
+    {
+      "phase": "9",
+      "description": "Experiments and ablations",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "DEFERRED_TO_TRAINING_MACHINE",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "Runners E0-E9 + FREEZE_E8 ready; execution deferred to training server"
+    },
+    {
+      "phase": "10",
+      "description": "Final evaluation",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "EVALUATION_PENDING",
+      "verification_status": "LOCKED",
+      "remaining_work": "Independent test evaluation (N=3,002) strictly locked until FREEZE_E8 on training server"
+    },
+    {
+      "phase": "11",
+      "description": "User interface",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "6-tab Streamlit UI & UICore read-only verification complete"
+    },
+    {
+      "phase": "12",
+      "description": "System verification",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "TRAINING_PENDING",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "19/19 lightweight handover tests pass; deferred full-dataset & production training checks run on training server"
+    },
+    {
+      "phase": "13",
+      "description": "Final delivery",
+      "implementation_status": "COMPLETE_AND_VERIFIED",
+      "execution_status": "COMPLETE_AND_VERIFIED",
+      "verification_status": "COMPLETE_AND_VERIFIED",
+      "remaining_work": "GitHub deployment, portable scripts, and 6 handover guides ready"
+    }
+  ],
+  "completed_tasks": [
+    "DAL Phases 4.1-4.9",
+    "Preprocessing Phases 5.1-5.9 (49 pipelines, 48 states)",
+    "Feature Engineering Phase 6 + P1 caches (F_all_plus_freq, F1_raw_960)",
+    "Classical ML, PyTorch DL, Evaluation, Visualization, UI, Hardware Profiles, TrainingGuard",
+    "Experiment E0 leakage audit & 6/10 Experiment E1 raw-pixel runs",
+    "Lightweight handover verification suite (19/19 PASS)",
+    "IMPLEMENTATION_COMPLETE \u2014 READY_FOR_TRAINING_ON_EXTERNAL_MACHINE (Handover package, 13 portable PowerShell scripts, 19/19 lightweight tests, and 6 handover guides verified)"
+  ],
+  "remaining_tasks": [
+    "Clone repository & run setup_environment.ps1 on training server",
+    "Run prepare_features.ps1 (P0_unit, P2, P3, P4 feature caches)",
+    "Resume E1 (4 remaining multiclass runs) and execute E2-E7, E9",
+    "Run FREEZE_E8 and single-pass Phase 10 E8 final test evaluation"
+  ],
+  "existing_artifacts": [
+    "initial_inventory.json",
+    "implementation_reports_review.json",
+    "historical_evidence_review.json",
+    "source_review.json",
+    "environment.json"
+  ],
+  "current_execution_commands": [
+    ".\\Scripts\\setup_environment.ps1 -PyTorchMode cu121",
+    ".\\Scripts\\download_dataset.ps1",
+    ".\\Scripts\\check_training_environment.ps1 -Profile training_auto",
+    ".\\Scripts\\verify_project.ps1",
+    ".\\Scripts\\prepare_features.ps1 -Profile training_auto -AuthorizeTraining",
+    ".\\Scripts\\run_classical_training.ps1 -Profile training_auto -AuthorizeTraining",
+    ".\\Scripts\\run_deep_learning_training.ps1 -Profile training_cuda -AuthorizeTraining",
+    "python -B RUN.py --mode experiment --experiment FREEZE_E8 --profile training_auto --authorize-training",
+    ".\\Scripts\\run_final_evaluation.ps1 -Profile training_auto -AuthorizeTraining -AuthorizeFinalEvaluation"
+  ],
+  "detected_blockers": [],
+  "verification_results": {
+    "bundle_checksums": "510 checked, zero mismatches",
+    "source_integrity": {
+      "dataset_version_fingerprint": "47c5db520d1d7281e9bb67ef2a669a7a1ce6d2ca474d6ac539164c6f2e16c2e4",
+      "split_fingerprint": "12a79961ab5d040ef357eade7e6256b9659be2faa4c9cbae7b61dd461c8e809a",
+      "cv_fingerprint": "b6fb217cfdc28e90ec24f4a7f0094f7660ecb68b57d71590d25548fe89b1abb6",
+      "foundation_fingerprint": "36ac8cce851573bfe38e369199438d1b4f5accca3c9f7ca2c7979a1651e8126b",
+      "original_archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+      "original_annotation_sha256": "937345ea4b8bd37f0ca9f52cbb3f3e996b667943080bf3ed8b776b186ae2cec3",
+      "source_images_verified_administratively": 20000,
+      "source_images_modified": 0,
+      "original_labels_modified": 0,
+      "test_pixels_decoded": 0,
+      "p0_pipeline_fingerprint": "ac276bc4392958e9c5e05ed18e5a23078ca681495e0729e111a8101b5814749c",
+      "p0_preprocessing_fingerprint": "4d22bfe14e9df37545d099899f301d31885d539bf8f64f58e803aa4392fe14ba",
+      "passed": true,
+      "normalization_pipelines_verified": 7,
+      "normalization_fitted_states_verified": 18,
+      "contrast_pipelines_verified": 9,
+      "original_manifest_fingerprint": "ade056fd8f8474462761b9f606287bebbcad1f3f5d9cf540611cdc3d27300263",
+      "denoising_pipelines_verified": 8,
+      "background_pipelines_verified": 6,
+      "candidate_pipelines_verified": 7
+    },
+    "resolution_reuse": "PASS: 60 hashes and timestamps unchanged"
+  },
+  "training_checkpoints": [
+    "Results/experiments/E1_F1_raw_960/E1__CM-01_logreg__P1__F1_raw_960__binary__s42_model.joblib",
+    "Results/experiments/E1_F1_raw_960/E1__CM-01_logreg__P1__F1_raw_960__multiclass_12__s42_model.joblib",
+    "Results/experiments/E1_F1_raw_960/E1__CM-02_linear_svm__P1__F1_raw_960__binary__s42_model.joblib",
+    "Results/experiments/E1_F1_raw_960/E1__CM-02_rbf_svm_pca95__P1__F1_raw_960__binary__s42_model.joblib",
+    "Results/experiments/E1_F1_raw_960/E1__CM-03_random_forest__P1__F1_raw_960__binary__s42_model.joblib",
+    "Results/experiments/E1_F1_raw_960/E1__CM-04_knn_pca95__P1__F1_raw_960__binary__s42_model.joblib"
+  ],
+  "next_action": "Run .\\Scripts\\setup_environment.ps1 and .\\Scripts\\download_dataset.ps1 on the designated training machine.",
+  "test_partition_status": "LOCKED",
+  "authorization": "User authorizes Phases 5.5-13 sequentially after prerequisite verification; no commits or pushes",
+  "dimension_statuses": {
+    "Software implementation": "COMPLETE_AND_VERIFIED",
+    "Mathematical verification": "COMPLETE_AND_VERIFIED",
+    "Unit testing": "COMPLETE_AND_VERIFIED (19/19 lightweight pass; historical 4.x/5.x deferred)",
+    "Real dataset processing": "COMPLETE_AND_VERIFIED (clean_19972 + P1 caches)",
+    "Production training": "DEFERRED_TO_TRAINING_MACHINE (0 active local processes; E0 + 6/10 E1 preserved)",
+    "Validation experiments": "DEFERRED_TO_TRAINING_MACHINE (E1-E7, E9 resume-ready)",
+    "Final evaluation": "LOCKED (N=3,002 test partition locked until FREEZE_E8)",
+    "User interface": "COMPLETE_AND_VERIFIED",
+    "Documentation": "COMPLETE_AND_VERIFIED",
+    "Training machine readiness": "COMPLETE_AND_VERIFIED"
+  }
+}

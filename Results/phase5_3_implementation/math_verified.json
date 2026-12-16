@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "Tests.test_phase5_3_contrast.TestContrastMath",
+    "Tests.test_preprocessing_and_features",
+    "-v"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 7.980981100001372,
+  "tests_discovered": 17,
+  "runner_seconds": 5.37,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 17
+}

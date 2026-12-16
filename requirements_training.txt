@@ -1,0 +1,12 @@
+# Training machine dependencies (Classical ML + Deep Learning)
+-r requirements_core.txt
+scikit-learn==1.5.2
+
+# Deep Learning (PyTorch + TorchVision)
+# NOTE: On a CUDA GPU training machine, install matching CUDA wheels BEFORE or INSTEAD OF CPU wheels:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   (or cu118 / cu124 depending on your NVIDIA driver via `nvidia-smi`).
+# On a CPU-only machine:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.5.0
+torchvision>=0.20.0

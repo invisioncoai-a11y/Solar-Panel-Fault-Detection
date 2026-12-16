@@ -1,0 +1,52 @@
+[
+  {
+    "component": "Original archive, annotation and 20000 source images",
+    "initial_status": "COMPLETE_AND_VERIFIED",
+    "evidence": "Independent source audit matched archive, annotation and all image hashes"
+  },
+  {
+    "component": "Canonical dataset, splits, five CV folds, foundation",
+    "initial_status": "COMPLETE_AND_VERIFIED",
+    "evidence": "Recomputed canonical fingerprint chain matches user references"
+  },
+  {
+    "component": "P0 baseline",
+    "initial_status": "COMPLETE_AND_VERIFIED",
+    "evidence": "Recomputed pipeline and preprocessing fingerprints; 16970 exact-preservation records"
+  },
+  {
+    "component": "N1-N7 mathematical operations",
+    "initial_status": "IMPLEMENTED_BUT_UNVERIFIED",
+    "evidence": "Seven operator files present; initial import failed before their tests"
+  },
+  {
+    "component": "Phase 5.2 orchestration and visualization",
+    "initial_status": "FAILED",
+    "evidence": "Circular import; undefined Tuple; heterogeneous fitted-parameter CSV defect found in audit"
+  },
+  {
+    "component": "Configuration integration",
+    "initial_status": "PARTIALLY_IMPLEMENTED",
+    "evidence": "Three identical normalization YAML sections; six identical validator methods; execution ignored pipeline step parameters"
+  },
+  {
+    "component": "Real N1-N7 outputs and 18 fitted states",
+    "initial_status": "MISSING",
+    "evidence": "Only P0_raw_baseline directory existed"
+  },
+  {
+    "component": "Artifact reuse and actual output fingerprints",
+    "initial_status": "MISSING",
+    "evidence": "Original canonical fingerprint omitted output bytes; no completed-bundle reuse"
+  },
+  {
+    "component": "Phase 5.2 technical and recovery reports",
+    "initial_status": "MISSING",
+    "evidence": "No Phase 5.2 reports in Documentation/Implementation"
+  },
+  {
+    "component": "Phase 5.3-5.9 and 6-13",
+    "initial_status": "LOCKED",
+    "evidence": "Phase guard, disabled pipeline entries, and placeholder tests"
+  }
+]

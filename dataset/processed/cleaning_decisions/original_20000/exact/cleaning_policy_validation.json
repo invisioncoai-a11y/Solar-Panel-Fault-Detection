@@ -1,0 +1,18 @@
+{
+  "total_decisions_match_original": true,
+  "unique_sample_coverage": true,
+  "retained_excluded_disjoint": true,
+  "all_same_class_one_representative": true,
+  "all_conflicts_zero_retained": true,
+  "representatives_belong_to_groups": true,
+  "no_unaffected_excluded": true,
+  "all_exclusions_have_reasons": true,
+  "all_conflicts_in_ambiguity_manifest": true,
+  "original_labels_and_paths_preserved": true,
+  "all_classes_represented": true,
+  "counts_reconcile": true,
+  "class_counts_reconcile": true,
+  "remaining_exact_duplicates_in_eligible": 0,
+  "passed": true,
+  "violations": []
+}

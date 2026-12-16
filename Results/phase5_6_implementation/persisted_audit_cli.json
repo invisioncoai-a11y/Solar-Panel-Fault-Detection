@@ -1,0 +1,11 @@
+{
+  "command": [
+    "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-m",
+    "Results.phase5_6_implementation.execute_real_runs",
+    "audit"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 98.58067380008288
+}

@@ -1,0 +1,25 @@
+test_all_independent_masks_random_and_synthetic (Tests.test_phase5_6_candidates.TestCandidateMath.test_all_independent_masks_random_and_synthetic) ... ok
+test_all_tiny_components_retained (Tests.test_phase5_6_candidates.TestCandidateMath.test_all_tiny_components_retained) ... ok
+test_component_administrative_extent_and_mask (Tests.test_phase5_6_candidates.TestCandidateMath.test_component_administrative_extent_and_mask) ... ok
+test_component_references_random_dense_sparse (Tests.test_phase5_6_candidates.TestCandidateMath.test_component_references_random_dense_sparse) ... ok
+test_connectivity_diagonal_and_raster_ids (Tests.test_phase5_6_candidates.TestCandidateMath.test_connectivity_diagonal_and_raster_ids) ... ok
+test_constants_empty (Tests.test_phase5_6_candidates.TestCandidateMath.test_constants_empty) ... ok
+test_immutable_repeatable_and_no_dataset_fit (Tests.test_phase5_6_candidates.TestCandidateMath.test_immutable_repeatable_and_no_dataset_fit) ... ok
+test_later_phase_locks_and_import_order (Tests.test_phase5_6_candidates.TestCandidateMath.test_later_phase_locks_and_import_order) ... ok
+test_local_floor_handles_zero_background (Tests.test_phase5_6_candidates.TestCandidateMath.test_local_floor_handles_zero_background) ... ok
+test_local_relative_deviation_strict_boundary (Tests.test_phase5_6_candidates.TestCandidateMath.test_local_relative_deviation_strict_boundary) ... ok
+test_lossless_packed_masks (Tests.test_phase5_6_candidates.TestCandidateMath.test_lossless_packed_masks) ... ok
+test_morphology_strict_boundary_and_polarity (Tests.test_phase5_6_candidates.TestCandidateMath.test_morphology_strict_boundary_and_polarity) ... ok
+test_native_geometry_and_polarity_complements_not_assumed (Tests.test_phase5_6_candidates.TestCandidateMath.test_native_geometry_and_polarity_complements_not_assumed) ... ok
+test_otsu_exact_tie_smallest (Tests.test_phase5_6_candidates.TestCandidateMath.test_otsu_exact_tie_smallest) ... ok
+test_parameters_fingerprints_and_registered_metadata (Tests.test_phase5_6_candidates.TestCandidateMath.test_parameters_fingerprints_and_registered_metadata) ... ok
+test_percentile_linear_independent (Tests.test_phase5_6_candidates.TestCandidateMath.test_percentile_linear_independent) ... ok
+test_percentile_strict_ties_not_forced (Tests.test_phase5_6_candidates.TestCandidateMath.test_percentile_strict_ties_not_forced) ... ok
+test_reject_masks_as_intensity_and_bad_shapes (Tests.test_phase5_6_candidates.TestCandidateMath.test_reject_masks_as_intensity_and_bad_shapes) ... ok
+test_seven_masks_six_requested_methods (Tests.test_phase5_6_candidates.TestCandidateMath.test_seven_masks_six_requested_methods) ... ok
+test_synthetic_outputs_isolated_and_no_real_metrics (Tests.test_phase5_6_candidates.TestCandidateMath.test_synthetic_outputs_isolated_and_no_real_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 2.904s
+
+OK

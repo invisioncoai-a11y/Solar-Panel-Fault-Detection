@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "pipelines": {
+    "S1_nearest_80x48_v1": {
+      "status": "PASS",
+      "outputs_verified": 16970,
+      "exact_reference_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "absolute_tolerance_dn": 0.0005,
+      "relative_tolerance": 0.0,
+      "exact_repeatability_checks": 16970
+    },
+    "S2_bilinear_80x48_v1": {
+      "status": "PASS",
+      "outputs_verified": 16970,
+      "exact_reference_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "absolute_tolerance_dn": 0.0005,
+      "relative_tolerance": 0.0,
+      "exact_repeatability_checks": 16970
+    },
+    "S3_bicubic_80x48_v1": {
+      "status": "PASS",
+      "outputs_verified": 16970,
+      "exact_reference_hashes": 16970,
+      "tolerance_only_outputs": 0,
+      "maximum_absolute_error_dn": 0.0,
+      "absolute_tolerance_dn": 0.0005,
+      "relative_tolerance": 0.0,
+      "exact_repeatability_checks": 16970
+    },
+    "S4_bilinear_224square_v1": {
+      "status": "PASS",
+      "outputs_verified": 16970,
+      "exact_reference_hashes": 0,
+      "tolerance_only_outputs": 16970,
+      "maximum_absolute_error_dn": 1.52587890625e-05,
+      "absolute_tolerance_dn": 0.0005,
+      "relative_tolerance": 0.0,
+      "exact_repeatability_checks": 16970
+    },
+    "S5_bilinear_224pad_v1": {
+      "status": "PASS",
+      "outputs_verified": 16970,
+      "exact_reference_hashes": 0,
+      "tolerance_only_outputs": 16970,
+      "maximum_absolute_error_dn": 1.52587890625e-05,
+      "absolute_tolerance_dn": 0.0005,
+      "relative_tolerance": 0.0,
+      "exact_repeatability_checks": 16970
+    }
+  }
+}

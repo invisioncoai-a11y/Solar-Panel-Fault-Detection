@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "pipelines": {
+    "R1_bright_p95_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 19,
+      "component_label_references": 38,
+      "dataset_images_added": 0,
+      "real_localization_metrics": 0
+    },
+    "R2_dark_p5_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 19,
+      "component_label_references": 38,
+      "dataset_images_added": 0,
+      "real_localization_metrics": 0
+    },
+    "R3_positive_local_median9_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 19,
+      "component_label_references": 38,
+      "dataset_images_added": 0,
+      "real_localization_metrics": 0
+    },
+    "R4_negative_local_median9_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 19,
+      "component_label_references": 38,
+      "dataset_images_added": 0,
+      "real_localization_metrics": 0
+    },
+    "R5_otsu_high_partition_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 19,
+      "component_label_references": 38,
+      "dataset_images_added": 0,
+      "real_localization_metrics": 0
+    },
+    "R6B_white_tophat_candidates_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 19,
+      "component_label_references": 38,
+      "dataset_images_added": 0,
+      "real_localization_metrics": 0
+    },
+    "R6D_black_tophat_candidates_v1": {
+      "status": "PASS",
+      "synthetic_outputs": 19,
+      "component_label_references": 38,
+      "dataset_images_added": 0,
+      "real_localization_metrics": 0
+    }
+  }
+}

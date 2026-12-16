@@ -1,0 +1,30 @@
+id,group,year,features,dim_red,input_shape,pretrain
+Millendorf2020,A,2020,None,None,24x40x1,Not Applicable
+Duranay2023,A,2023,Deep EfficientNet-B0 FC features (17x1000=17000),Supervised NCA feature selection,224x224x3,ImageNet (MATLAB)
+SuarezGomez2024,A,2024,Learned CNN features,None,Not Reported,No (scratch)
+Nichida2024,A,2024,Learned CNN features,None,Not Reported,No (scratch)
+Ayunts2025,A,2025,2D Slant Transform orthogonal basis conv filters,None,1x40x40,No (all from scratch)
+Qader2025,A,2025,CNN + Channel & Spatial Attention (CBAM-like),None,224x224,No (scratch)
+Azimidokht2026,A,2026,StoP-JEPA ViT-B/16 + EfficientNetV2-S dual fusion,Linear+LayerNorm+GELU projection,224x224x3,ImageNet-1k (StoP-JEPA)
+Rahman2026,A,2026,MobileNetV3-Large deep features,None,1x24x40 (GAN),ImageNet-1k (classifier)
+Herve2026,A,2026,Not Reported,None,24x40,TensorFlow pretrained
+Acikgoz2022,B,2022,CNN transfer features,None,227x227x3 / 224x224x3,ImageNet (MATLAB)
+Bharathi2022,B,2022,Learned CNN features,UMAP (visualization only),62x62,No (scratch)
+Dhamale2023,B,2023,VGG16 deep features,None,224x224x3,ImageNet
+Lee2023,B,2023,Dilated/Gabor + Inception + Residual CNN,K-means class merging,Not Reported,No (scratch)
+Pamungkas2023,B,2023,Coupled U-Net + DenseNet features,None,24x40x1,No (scratch)
+Bharathi2023,B,2023,Swin Transformer patch embeddings,None,32x32x3,No (scratch)
+Zhang2023,B,2023,CNN-AF (Adaptive Coord Attention + FFM),None,3x24x40,No (scratch)
+Ayunts2024,B,2024,CNN/Swin deep features,None,224x224 / 227x227,Not Reported
+Eristi2024,B,2024,CNN transfer features,None,Not Reported,ImageNet (MATLAB)
+Aksoy2025,B,2025,ViT / Swin / CNN features + XRAI XAI,None,128x128x3 / 224x224x3,ImageNet
+Dekhandji2025,B,2025,Custom CNN features,None,24x40x1,No (scratch)
+Kim2025,B,2025,AlexNet conv1-conv3 frozen features,None,227x227,ImageNet
+Silveira2025,B,2025,Custom 3-conv CNN,None,40x24x1,No (scratch)
+Abdulkhaleq2026,B,2026,CNN / CNN-LSTM,AE+SVM / AE+KNN baselines,24x40x3,No (scratch)
+Agbonifo2026,B,2026,Inception + BiLSTM + Multi-Head Attention,GAP,128x213,Not Reported
+Ayunts2026,B,2026,SlantNet orthogonal transform + Swin-T,None (HOG/LBP for similarity audit only),80x80x1 / 224x224x3,Not Reported
+Disken2026,B,2026,Fixed 4-direction Differential Convolution filters,128-D FC embedding,1x40x24,No (scratch)
+Khaleeq2026,B,2026,CNN transfer features,None,224x224x3,ImageNet
+Wang2026,B,2026,Shallow thermal stats (RBF gate) + NAS resolution-preserving conv features,None,Not Reported,Not Reported
+Yu2026,B,2026,EfficientNetV2 + Multi-Scale Spatial Attention (MSA) + SimAM,None,Not Reported,Not Reported

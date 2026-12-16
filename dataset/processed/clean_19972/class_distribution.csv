@@ -1,0 +1,13 @@
+class_id,original_class_name,clean_count,clean_share_percentage
+0,Cell,1876,9.3932
+1,Cell-Multi,1286,6.439
+2,Cracking,937,4.6916
+3,Hot-Spot,248,1.2417
+4,Hot-Spot-Multi,246,1.2317
+5,Shadowing,1045,5.2323
+6,Diode,1496,7.4905
+7,Diode-Multi,175,0.8762
+8,Vegetation,1638,8.2015
+9,Soiling,204,1.0214
+10,Offline-Module,821,4.1108
+11,No-Anomaly,10000,50.0701

@@ -1,0 +1,28 @@
+{
+  "previous_methods": 65,
+  "current_methods": 86,
+  "removed_methods": {},
+  "added_methods": [
+    "Tests/test_phase5_3_contrast.py::test_all_outputs_native_finite_immutable_and_repeatable",
+    "Tests/test_phase5_3_contrast.py::test_atomic_json_failed_replace_preserves_previous_file",
+    "Tests/test_phase5_3_contrast.py::test_clahe_independent_reference_all_prespecified_grids",
+    "Tests/test_phase5_3_contrast.py::test_clahe_padding_and_small_tile_counts",
+    "Tests/test_phase5_3_contrast.py::test_corruption_and_incompatible_overwrite_rejected_before_decode",
+    "Tests/test_phase5_3_contrast.py::test_diagnostics_entropy_scale_and_signed_michelson",
+    "Tests/test_phase5_3_contrast.py::test_equalization_cdf_min_and_constant_policy",
+    "Tests/test_phase5_3_contrast.py::test_forbidden_config_and_chained_pipeline_rejected",
+    "Tests/test_phase5_3_contrast.py::test_gamma_formula_identity_and_endpoints",
+    "Tests/test_phase5_3_contrast.py::test_gamma_strict_monotonicity_without_quantization",
+    "Tests/test_phase5_3_contrast.py::test_import_order_fresh_process",
+    "Tests/test_phase5_3_contrast.py::test_invalid_inputs_and_parameters_fail",
+    "Tests/test_phase5_3_contrast.py::test_local_mean_and_population_variance_against_explicit_neighborhoods",
+    "Tests/test_phase5_3_contrast.py::test_local_uniform_near_uniform_and_negative_outputs",
+    "Tests/test_phase5_3_contrast.py::test_missing_compatible_artifact_is_repaired_without_fitted_states",
+    "Tests/test_phase5_3_contrast.py::test_nine_independent_pipelines_coverage_hashes_and_visualizations",
+    "Tests/test_phase5_3_contrast.py::test_previous_pipeline_definitions_and_normalization_config_unchanged",
+    "Tests/test_phase5_3_contrast.py::test_registry_ids_and_later_phase_locks",
+    "Tests/test_phase5_3_contrast.py::test_reuse_core_and_cli_preserve_bundles",
+    "Tests/test_phase5_3_contrast.py::test_test_loader_and_tampered_source_block_before_decode",
+    "Tests/test_phase5_3_contrast.py::test_variant_parameters_are_independent"
+  ]
+}

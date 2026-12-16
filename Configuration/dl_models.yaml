@@ -1,0 +1,43 @@
+mandatory_models:
+  DL-A_pv_native_cnn:
+    input_shape: [1, 40, 24]
+    pretrained: false
+    optimizer: "adamw"
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+    batch_size: 64
+    max_epochs: 60
+    patience: 12
+  DL-B1_resnet18_warp:
+    backbone: "resnet18"
+    input_shape: [3, 224, 224]
+    preserve_aspect_ratio: false
+    pretrained: true
+    optimizer: "adamw"
+    lr: 3.0e-4
+    weight_decay: 1.0e-4
+    batch_size: 32
+    max_epochs: 40
+    patience: 10
+  DL-B2_resnet18_aspect_pad:
+    backbone: "resnet18"
+    input_shape: [3, 224, 224]
+    preserve_aspect_ratio: true
+    pretrained: true
+    optimizer: "adamw"
+    lr: 3.0e-4
+    weight_decay: 1.0e-4
+    batch_size: 32
+    max_epochs: 40
+    patience: 10
+optional_models:
+  DL-C_mobilenetv3:
+    backbone: "mobilenet_v3_small"
+    pretrained: true
+  DL-D_solar_attn_approx:
+    note: "Paper-inspired approximate comparator only; not exact SolarAttnNet replication"
+    input_shape: [3, 224, 224]
+    pretrained: false
+  DL-E_pv_native_cbam:
+    input_shape: [1, 40, 24]
+    pretrained: false
