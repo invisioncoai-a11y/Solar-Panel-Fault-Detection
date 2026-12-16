@@ -1,0 +1,2 @@
+# Preserve exact byte-for-byte line endings across Windows & Linux so SHA-256 integrity checks match everywhere
+* -text
