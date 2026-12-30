@@ -1,24 +1,29 @@
 {
   "run_id": "E1__CM-04_knn_pca95__P1__F1_raw_960__binary__s42",
+  "status": "COMPLETED",
   "model_id": "CM-04_knn_pca95",
   "estimator_name": "KNeighborsClassifier",
   "task_type": "binary",
   "best_hyperparameters": {
     "n_neighbors": 5,
     "metric": "cosine",
-    "weights": "distance"
+    "weights": "distance",
+    "n_jobs": -1
   },
   "best_cv_macro_f1": 0.686653,
   "cv_search": [
     {
+      "candidate_index": 0,
       "hyperparameters": {
         "n_neighbors": 5,
         "metric": "cosine",
-        "weights": "distance"
+        "weights": "distance",
+        "n_jobs": -1
       },
       "cv_macro_f1": 0.686653305998174,
       "cv_balanced_accuracy": 0.6870461539054772,
-      "cv_overall_accuracy": 0.6871464375223774
+      "cv_overall_accuracy": 0.6871464375223774,
+      "completed_folds": 5
     }
   ],
   "reduced_dim": 8,
@@ -31,10 +36,10 @@
     "weighted_f1": 0.7017528833980524,
     "mcc": 0.40561851551986206,
     "roc_auc": 0.774589877093804,
-    "pr_auc": 0.7602987677746389,
+    "pr_auc": 0.7602987148644382,
     "top2_accuracy": null,
-    "ece": 0.09115610629088612,
-    "brier_score": 0.20301699895673642,
+    "ece": 0.09115605448135092,
+    "brier_score": 0.2030170174008099,
     "per_class_metrics": {
       "Normal": {
         "precision": 0.6871127633209417,
@@ -60,8 +65,8 @@
       ]
     ]
   },
-  "train_wall_time_sec": 40.9742,
-  "infer_b1_ms": 15.7953,
-  "infer_b64_ms": 0.35702,
+  "train_wall_time_sec": 23.9591,
+  "infer_b1_ms": 57.53394,
+  "infer_b64_ms": 1.04965,
   "disk_size_mb": 0.5338
 }

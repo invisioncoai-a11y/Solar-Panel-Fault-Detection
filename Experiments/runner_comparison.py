@@ -167,7 +167,10 @@ def _load_test_partition_raw(ctx: ExperimentContext, gate_token: Optional[Dict[s
     ybin: List[int] = []
     for r in rows:
         fp = extracted_root / r["original_filepath"]
-        arr, _ = load_native_image(fp)
+        loaded = load_native_image(fp)
+        if not loaded.decoded_ok or loaded.array is None:
+            raise RuntimeError(loaded.errors)
+        arr = loaded.array
         arr.setflags(write=False)
         imgs.append(arr)
         sids.append(r["original_sample_id"])
@@ -283,6 +286,7 @@ def run_phase10_independent_test_evaluation(
                 )
                 net, _ = ModelsCore().create_deep_model(model_id, num_classes=num_classes, in_channels=in_ch, pretrained=False)
                 net.load_state_dict(ckpt["state_dict"])
+                net = net.to(device)
                 loader_test = DataLoader(ds_test, batch_size=64, shuffle=False, num_workers=0)
                 _, y_pred, y_prob = evaluate_torch_loader(net, loader_test, num_classes, device=device)
                 total_p, _, macs_cnt = estimate_torch_macs_and_params(net, input_shape=in_shape)

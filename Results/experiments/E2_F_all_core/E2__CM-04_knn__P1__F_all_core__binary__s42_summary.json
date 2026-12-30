@@ -1,0 +1,85 @@
+{
+  "run_id": "E2__CM-04_knn__P1__F_all_core__binary__s42",
+  "status": "COMPLETED",
+  "model_id": "CM-04_knn",
+  "estimator_name": "KNeighborsClassifier",
+  "task_type": "binary",
+  "best_hyperparameters": {
+    "n_neighbors": 5,
+    "metric": "cosine",
+    "weights": "distance",
+    "n_jobs": -1
+  },
+  "best_cv_macro_f1": 0.876707,
+  "cv_search": [
+    {
+      "candidate_index": 0,
+      "hyperparameters": {
+        "n_neighbors": 5,
+        "metric": "cosine",
+        "weights": "distance",
+        "n_jobs": -1
+      },
+      "cv_macro_f1": 0.8767065184788527,
+      "cv_balanced_accuracy": 0.8771530115374508,
+      "cv_overall_accuracy": 0.8773361976369495,
+      "completed_folds": 5
+    },
+    {
+      "candidate_index": 1,
+      "hyperparameters": {
+        "n_neighbors": 11,
+        "metric": "euclidean",
+        "weights": "distance",
+        "n_jobs": -1
+      },
+      "cv_macro_f1": 0.8515796775919956,
+      "cv_balanced_accuracy": 0.8533283605747304,
+      "cv_overall_accuracy": 0.8536340852130326,
+      "completed_folds": 5
+    }
+  ],
+  "reduced_dim": 379,
+  "val_metrics": {
+    "task_type": "binary",
+    "split_role": "val",
+    "macro_f1": 0.8974524600416022,
+    "balanced_accuracy": 0.8979844464702896,
+    "overall_accuracy": 0.8978369384359401,
+    "weighted_f1": 0.8974378331461653,
+    "mcc": 0.8022378883925313,
+    "roc_auc": 0.9610386561381778,
+    "pr_auc": 0.9617504896178182,
+    "top2_accuracy": null,
+    "ece": 0.04392487931427609,
+    "brier_score": 0.07670230520854428,
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.8526627218934911,
+        "recall": 0.9613075383589059,
+        "f1": 0.9037315772969583,
+        "support": 1499
+      },
+      "Anomaly": {
+        "precision": 0.955893536121673,
+        "recall": 0.8346613545816733,
+        "f1": 0.891173342786246,
+        "support": 1506
+      }
+    },
+    "confusion_matrix": [
+      [
+        1441,
+        58
+      ],
+      [
+        249,
+        1257
+      ]
+    ]
+  },
+  "train_wall_time_sec": 7.0963,
+  "infer_b1_ms": 82.02495,
+  "infer_b64_ms": 1.59215,
+  "disk_size_mb": 20.2978
+}

@@ -42,4 +42,4 @@
 
 - **Python:** `3.12.10` (`CPython`)
 - **OS:** `Windows 11` (`AMD64`)
-- **Device:** `cpu` (CPUs: `8`)
+- **Device:** `cuda` (CPUs: `24`)

@@ -1,5 +1,6 @@
 {
   "run_id": "E1__CM-02_linear_svm__P1__F1_raw_960__binary__s42",
+  "status": "COMPLETED",
   "model_id": "CM-02_linear_svm",
   "estimator_name": "LinearSVC_Calibrated",
   "task_type": "binary",
@@ -10,22 +11,26 @@
   "best_cv_macro_f1": 0.650227,
   "cv_search": [
     {
+      "candidate_index": 0,
       "hyperparameters": {
         "C": 0.1,
         "class_weight": "balanced"
       },
       "cv_macro_f1": 0.6502269382932482,
       "cv_balanced_accuracy": 0.6503554079129256,
-      "cv_overall_accuracy": 0.6504117436448263
+      "cv_overall_accuracy": 0.6504117436448263,
+      "completed_folds": 5
     },
     {
+      "candidate_index": 1,
       "hyperparameters": {
         "C": 1.0,
         "class_weight": "balanced"
       },
       "cv_macro_f1": 0.643882734218433,
       "cv_balanced_accuracy": 0.6440478245456196,
-      "cv_overall_accuracy": 0.6441102756892231
+      "cv_overall_accuracy": 0.6441102756892231,
+      "completed_folds": 5
     }
   ],
   "reduced_dim": 960,
@@ -41,7 +46,7 @@
     "pr_auc": 0.7295289749970764,
     "top2_accuracy": null,
     "ece": 0.07075136400482905,
-    "brier_score": 0.22423606174706648,
+    "brier_score": 0.22423606174706645,
     "per_class_metrics": {
       "Normal": {
         "precision": 0.6565726083964212,
@@ -67,8 +72,8 @@
       ]
     ]
   },
-  "train_wall_time_sec": 261.2711,
-  "infer_b1_ms": 0.99393,
-  "infer_b64_ms": 0.01987,
+  "train_wall_time_sec": 281.7007,
+  "infer_b1_ms": 0.45834,
+  "infer_b64_ms": 0.00835,
   "disk_size_mb": 0.0243
 }

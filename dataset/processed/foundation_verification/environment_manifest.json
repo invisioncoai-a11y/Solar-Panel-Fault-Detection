@@ -1,14 +1,14 @@
 {
   "python_version": "3.12.10",
   "python_implementation": "CPython",
-  "python_executable": "C:\\Users\\seyas\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "python_executable": "C:\\Yaser\\Pattern-Recognition\\Solar-Panel-Fault-Detection\\.venv\\Scripts\\python.exe",
   "os": "Windows",
   "os_release": "11",
   "machine": "AMD64",
-  "processor": "Intel64 Family 6 Model 142 Stepping 11, GenuineIntel",
-  "cpu_count": 8,
-  "gpu_cuda_available": false,
-  "execution_device": "cpu",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "cpu_count": 24,
+  "gpu_cuda_available": true,
+  "execution_device": "cuda",
   "packages": {
     "numpy": {
       "installed": true,
@@ -43,12 +43,12 @@
       "version": "3.7"
     },
     "scikit-image": {
-      "installed": false,
-      "version": null
+      "installed": true,
+      "version": "0.26.0"
     },
     "torch": {
-      "installed": false,
-      "version": null
+      "installed": true,
+      "version": "2.11.0+cu128"
     }
   }
 }

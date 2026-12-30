@@ -1,0 +1,79 @@
+{
+  "run_id": "E2__CM-02_linear_svm__P1__F_all_core__binary__s42",
+  "status": "COMPLETED",
+  "model_id": "CM-02_linear_svm",
+  "estimator_name": "LinearSVC_Calibrated",
+  "task_type": "binary",
+  "best_hyperparameters": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "best_cv_macro_f1": 0.860484,
+  "cv_search": [
+    {
+      "candidate_index": 0,
+      "hyperparameters": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.859824305275876,
+      "cv_balanced_accuracy": 0.8599719199874705,
+      "cv_overall_accuracy": 0.8600787683494451,
+      "completed_folds": 5
+    },
+    {
+      "candidate_index": 1,
+      "hyperparameters": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.860484237117643,
+      "cv_balanced_accuracy": 0.8606196181377552,
+      "cv_overall_accuracy": 0.8607232366630863,
+      "completed_folds": 5
+    }
+  ],
+  "reduced_dim": 379,
+  "val_metrics": {
+    "task_type": "binary",
+    "split_role": "val",
+    "macro_f1": 0.8611987559910053,
+    "balanced_accuracy": 0.8612716135679652,
+    "overall_accuracy": 0.8612312811980033,
+    "weighted_f1": 0.8611938065029837,
+    "mcc": 0.7229337018132127,
+    "roc_auc": 0.9300932804251086,
+    "pr_auc": 0.9389888060998225,
+    "top2_accuracy": null,
+    "ece": 0.045269773070666125,
+    "brier_score": 0.10495728338774032,
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.8485824742268041,
+        "recall": 0.8785857238158773,
+        "f1": 0.8633235004916421,
+        "support": 1499
+      },
+      "Anomaly": {
+        "precision": 0.874741913282863,
+        "recall": 0.8439575033200531,
+        "f1": 0.8590740114903683,
+        "support": 1506
+      }
+    },
+    "confusion_matrix": [
+      [
+        1317,
+        182
+      ],
+      [
+        235,
+        1271
+      ]
+    ]
+  },
+  "train_wall_time_sec": 52.7048,
+  "infer_b1_ms": 0.39203,
+  "infer_b64_ms": 0.00804,
+  "disk_size_mb": 0.011
+}

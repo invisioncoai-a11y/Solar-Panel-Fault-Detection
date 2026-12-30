@@ -1,0 +1,70 @@
+{
+  "run_id": "E2__CM-07_lda_classifier__P1__F_all_core__binary__s42",
+  "status": "COMPLETED",
+  "model_id": "CM-07_lda_classifier",
+  "estimator_name": "LinearDiscriminantAnalysis",
+  "task_type": "binary",
+  "best_hyperparameters": {
+    "solver": "lsqr",
+    "shrinkage": "auto",
+    "class_weight": "balanced"
+  },
+  "best_cv_macro_f1": 0.855227,
+  "cv_search": [
+    {
+      "candidate_index": 0,
+      "hyperparameters": {
+        "solver": "lsqr",
+        "shrinkage": "auto",
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.8552268714643826,
+      "cv_balanced_accuracy": 0.8556242088497901,
+      "cv_overall_accuracy": 0.85578231292517,
+      "completed_folds": 5
+    }
+  ],
+  "reduced_dim": 379,
+  "val_metrics": {
+    "task_type": "binary",
+    "split_role": "val",
+    "macro_f1": 0.854343431542461,
+    "balanced_accuracy": 0.854673367902639,
+    "overall_accuracy": 0.8545757071547421,
+    "weighted_f1": 0.8543298821317447,
+    "mcc": 0.7117532734879837,
+    "roc_auc": 0.9266184096170356,
+    "pr_auc": 0.9356491439527608,
+    "top2_accuracy": null,
+    "ece": 0.016871764633255425,
+    "brier_score": 0.1067762400318234,
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.8265682656826568,
+        "recall": 0.8965977318212142,
+        "f1": 0.86016,
+        "support": 1499
+      },
+      "Anomaly": {
+        "precision": 0.8875997099347354,
+        "recall": 0.8127490039840638,
+        "f1": 0.848526863084922,
+        "support": 1506
+      }
+    },
+    "confusion_matrix": [
+      [
+        1344,
+        155
+      ],
+      [
+        282,
+        1224
+      ]
+    ]
+  },
+  "train_wall_time_sec": 4.1087,
+  "infer_b1_ms": 0.05354,
+  "infer_b64_ms": 0.00074,
+  "disk_size_mb": 1.1015
+}

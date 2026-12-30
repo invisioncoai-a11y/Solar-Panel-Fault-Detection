@@ -44,7 +44,6 @@ research/literature_review/**/*.pdf
 *.parquet
 *.npz
 
-# Keep E0, experiment_registry.{csv,json}, E1 *_summary.json, project_completion & training_handover metadata; exclude huge zips & logs
+# Keep E0, experiment_registry.{csv,json}, E1-E9 summaries & figures, project_completion & training_handover metadata; exclude huge zips & logs
 Results/**/source_before.zip
-Results/figures/*.png
 Logs/*.log

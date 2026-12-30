@@ -1,0 +1,82 @@
+{
+  "run_id": "E2__CM-02_rbf_svm__P1__F_all_core__binary__s42",
+  "status": "COMPLETED",
+  "model_id": "CM-02_rbf_svm",
+  "estimator_name": "SVC_RBF",
+  "task_type": "binary",
+  "best_hyperparameters": {
+    "C": 5.0,
+    "gamma": "scale",
+    "class_weight": "balanced"
+  },
+  "best_cv_macro_f1": 0.911269,
+  "cv_search": [
+    {
+      "candidate_index": 0,
+      "hyperparameters": {
+        "C": 5.0,
+        "gamma": "scale",
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.9112691618951909,
+      "cv_balanced_accuracy": 0.911276326652605,
+      "cv_overall_accuracy": 0.9113498030791264,
+      "completed_folds": 5
+    },
+    {
+      "candidate_index": 1,
+      "hyperparameters": {
+        "C": 20.0,
+        "gamma": "scale",
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.9105905177536844,
+      "cv_balanced_accuracy": 0.910581874288739,
+      "cv_overall_accuracy": 0.9106337271750805,
+      "completed_folds": 5
+    }
+  ],
+  "reduced_dim": 379,
+  "val_metrics": {
+    "task_type": "binary",
+    "split_role": "val",
+    "macro_f1": 0.9257758498563566,
+    "balanced_accuracy": 0.9258279313256204,
+    "overall_accuracy": 0.9257903494176373,
+    "weighted_f1": 0.9257734332628097,
+    "mcc": 0.8520443259301289,
+    "roc_auc": 0.9767027066295636,
+    "pr_auc": 0.977895841480687,
+    "top2_accuracy": null,
+    "ece": 0.011739241636897185,
+    "brier_score": 0.05674301914509451,
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.9121447028423773,
+        "recall": 0.9419613075383589,
+        "f1": 0.9268132589432229,
+        "support": 1499
+      },
+      "Anomaly": {
+        "precision": 0.9402882635552505,
+        "recall": 0.9096945551128818,
+        "f1": 0.9247384407694904,
+        "support": 1506
+      }
+    },
+    "confusion_matrix": [
+      [
+        1412,
+        87
+      ],
+      [
+        136,
+        1370
+      ]
+    ]
+  },
+  "train_wall_time_sec": 374.2293,
+  "infer_b1_ms": 1.51579,
+  "infer_b64_ms": 1.79936,
+  "disk_size_mb": 16.6594
+}

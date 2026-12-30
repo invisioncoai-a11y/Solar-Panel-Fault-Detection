@@ -1,5 +1,6 @@
 {
   "run_id": "E1__CM-02_rbf_svm_pca95__P1__F1_raw_960__binary__s42",
+  "status": "COMPLETED",
   "model_id": "CM-02_rbf_svm_pca95",
   "estimator_name": "SVC_RBF",
   "task_type": "binary",
@@ -11,6 +12,7 @@
   "best_cv_macro_f1": 0.712279,
   "cv_search": [
     {
+      "candidate_index": 0,
       "hyperparameters": {
         "C": 5.0,
         "gamma": "scale",
@@ -18,7 +20,8 @@
       },
       "cv_macro_f1": 0.7122792964986381,
       "cv_balanced_accuracy": 0.7163962319816296,
-      "cv_overall_accuracy": 0.7167203723594701
+      "cv_overall_accuracy": 0.7167203723594701,
+      "completed_folds": 5
     }
   ],
   "reduced_dim": 8,
@@ -60,8 +63,8 @@
       ]
     ]
   },
-  "train_wall_time_sec": 90.7833,
-  "infer_b1_ms": 0.84455,
-  "infer_b64_ms": 0.69724,
+  "train_wall_time_sec": 67.3697,
+  "infer_b1_ms": 0.38648,
+  "infer_b64_ms": 0.40471,
   "disk_size_mb": 0.7649
 }

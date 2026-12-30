@@ -1,0 +1,90 @@
+{
+  "run_id": "E2__CM-01_logreg__P1__F_all_core__binary__s42",
+  "status": "COMPLETED",
+  "model_id": "CM-01_logreg",
+  "estimator_name": "LogisticRegression",
+  "task_type": "binary",
+  "best_hyperparameters": {
+    "C": 10.0,
+    "class_weight": "balanced"
+  },
+  "best_cv_macro_f1": 0.860184,
+  "cv_search": [
+    {
+      "candidate_index": 0,
+      "hyperparameters": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.8589385109151753,
+      "cv_balanced_accuracy": 0.8590518290609341,
+      "cv_overall_accuracy": 0.8591478696741854,
+      "completed_folds": 5
+    },
+    {
+      "candidate_index": 1,
+      "hyperparameters": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.8595377777375246,
+      "cv_balanced_accuracy": 0.8596311444307496,
+      "cv_overall_accuracy": 0.8597207303974221,
+      "completed_folds": 5
+    },
+    {
+      "candidate_index": 2,
+      "hyperparameters": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.8601838094568777,
+      "cv_balanced_accuracy": 0.8602758069926992,
+      "cv_overall_accuracy": 0.8603651987110634,
+      "completed_folds": 5
+    }
+  ],
+  "reduced_dim": 379,
+  "val_metrics": {
+    "task_type": "binary",
+    "split_role": "val",
+    "macro_f1": 0.860513760292981,
+    "balanced_accuracy": 0.860615354902383,
+    "overall_accuracy": 0.8605657237936772,
+    "weighted_f1": 0.8605074888360003,
+    "mcc": 0.7218336903898982,
+    "roc_auc": 0.9290398999953045,
+    "pr_auc": 0.9396062907161931,
+    "top2_accuracy": null,
+    "ece": 0.017720735047462074,
+    "brier_score": 0.10258131742141338,
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.8452685421994884,
+        "recall": 0.8819212808539026,
+        "f1": 0.8632060071825008,
+        "support": 1499
+      },
+      "Anomaly": {
+        "precision": 0.8771686328938237,
+        "recall": 0.8393094289508632,
+        "f1": 0.8578215134034611,
+        "support": 1506
+      }
+    },
+    "confusion_matrix": [
+      [
+        1322,
+        177
+      ],
+      [
+        242,
+        1264
+      ]
+    ]
+  },
+  "train_wall_time_sec": 16.233,
+  "infer_b1_ms": 0.21295,
+  "infer_b64_ms": 0.00287,
+  "disk_size_mb": 0.004
+}

@@ -1,5 +1,6 @@
 {
   "run_id": "E1__CM-03_random_forest__P1__F1_raw_960__binary__s42",
+  "status": "COMPLETED",
   "model_id": "CM-03_random_forest",
   "estimator_name": "RandomForestClassifier",
   "task_type": "binary",
@@ -7,20 +8,24 @@
     "n_estimators": 200,
     "max_depth": 20,
     "min_samples_leaf": 2,
+    "n_jobs": -1,
     "class_weight": "balanced"
   },
   "best_cv_macro_f1": 0.794601,
   "cv_search": [
     {
+      "candidate_index": 0,
       "hyperparameters": {
         "n_estimators": 200,
         "max_depth": 20,
         "min_samples_leaf": 2,
+        "n_jobs": -1,
         "class_weight": "balanced"
       },
       "cv_macro_f1": 0.7946011474535074,
       "cv_balanced_accuracy": 0.7961759134926241,
-      "cv_overall_accuracy": 0.7964196204797709
+      "cv_overall_accuracy": 0.7964196204797709,
+      "completed_folds": 5
     }
   ],
   "reduced_dim": 960,
@@ -62,8 +67,8 @@
       ]
     ]
   },
-  "train_wall_time_sec": 66.4666,
-  "infer_b1_ms": 45.21735,
-  "infer_b64_ms": 0.64426,
+  "train_wall_time_sec": 12.9028,
+  "infer_b1_ms": 59.59701,
+  "infer_b64_ms": 1.01168,
   "disk_size_mb": 18.6616
 }

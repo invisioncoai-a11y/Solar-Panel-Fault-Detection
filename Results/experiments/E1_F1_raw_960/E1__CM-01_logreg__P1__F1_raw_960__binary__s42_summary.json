@@ -1,5 +1,6 @@
 {
   "run_id": "E1__CM-01_logreg__P1__F1_raw_960__binary__s42",
+  "status": "COMPLETED",
   "model_id": "CM-01_logreg",
   "estimator_name": "LogisticRegression",
   "task_type": "binary",
@@ -7,68 +8,72 @@
     "C": 0.1,
     "class_weight": "balanced"
   },
-  "best_cv_macro_f1": 0.650962,
+  "best_cv_macro_f1": 0.651752,
   "cv_search": [
     {
+      "candidate_index": 0,
       "hyperparameters": {
         "C": 0.1,
         "class_weight": "balanced"
       },
-      "cv_macro_f1": 0.6509615343928302,
-      "cv_balanced_accuracy": 0.6510171456592604,
-      "cv_overall_accuracy": 0.6510562119584676
+      "cv_macro_f1": 0.6517518804563351,
+      "cv_balanced_accuracy": 0.6518054038559028,
+      "cv_overall_accuracy": 0.651843895452918,
+      "completed_folds": 5
     },
     {
+      "candidate_index": 1,
       "hyperparameters": {
         "C": 1.0,
         "class_weight": "balanced"
       },
-      "cv_macro_f1": 0.6508993736426436,
-      "cv_balanced_accuracy": 0.6510046238573779,
-      "cv_overall_accuracy": 0.6510562119584676
+      "cv_macro_f1": 0.6511525393570505,
+      "cv_balanced_accuracy": 0.6512853645015511,
+      "cv_overall_accuracy": 0.6513426423200859,
+      "completed_folds": 5
     }
   ],
   "reduced_dim": 960,
   "val_metrics": {
     "task_type": "binary",
     "split_role": "val",
-    "macro_f1": 0.6631652493524837,
-    "balanced_accuracy": 0.6632633353621316,
-    "overall_accuracy": 0.6632279534109817,
-    "weighted_f1": 0.6631545437815206,
-    "mcc": 0.32666909080214857,
-    "roc_auc": 0.7178694605611355,
-    "pr_auc": 0.7402782470278753,
+    "macro_f1": 0.6617994236229516,
+    "balanced_accuracy": 0.6619399652889443,
+    "overall_accuracy": 0.6618968386023294,
+    "weighted_f1": 0.6617860529395075,
+    "mcc": 0.3240923296700662,
+    "roc_auc": 0.7171062248670428,
+    "pr_auc": 0.7399002210432971,
     "top2_accuracy": null,
-    "ece": 0.027677899200065272,
-    "brier_score": 0.21542422843221054,
+    "ece": 0.029478820753209643,
+    "brier_score": 0.21553056202873302,
     "per_class_metrics": {
       "Normal": {
-        "precision": 0.6574014221073045,
-        "recall": 0.6784523015343562,
-        "f1": 0.6677609980302035,
+        "precision": 0.6551059730250481,
+        "recall": 0.6804536357571714,
+        "f1": 0.6675392670157068,
         "support": 1499
       },
       "Anomaly": {
-        "precision": 0.6694101508916324,
-        "recall": 0.648074369189907,
-        "f1": 0.6585695006747638,
+        "precision": 0.6691988950276243,
+        "recall": 0.6434262948207171,
+        "f1": 0.6560595802301964,
         "support": 1506
       }
     },
     "confusion_matrix": [
       [
-        1017,
-        482
+        1020,
+        479
       ],
       [
-        530,
-        976
+        537,
+        969
       ]
     ]
   },
-  "train_wall_time_sec": 40.1849,
-  "infer_b1_ms": 0.12973,
-  "infer_b64_ms": 0.00389,
+  "train_wall_time_sec": 22.6994,
+  "infer_b1_ms": 0.05133,
+  "infer_b64_ms": 0.00275,
   "disk_size_mb": 0.0085
 }
